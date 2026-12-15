@@ -45,7 +45,6 @@ jobs:
 
       - name: build lite
         run: |
-          python aggregate.py hasnone 2>/dev/null || true
           python - <<'PY'
           import yaml, datetime as dt, os
           d = yaml.safe_load(open("clash/latest.yaml", encoding="utf-8"))
@@ -88,7 +87,7 @@ jobs:
           now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
           os.makedirs("clash", exist_ok=True)
           with open("clash/lite.yaml", "w", encoding="utf-8") as f:
-              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)\\n# {len(sel)} nodes\\n")
+              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)\n# {len(sel)} nodes\n")
               yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
           print("lite nodes:", len(sel))
           PY
