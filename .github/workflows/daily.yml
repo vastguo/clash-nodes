@@ -4,11 +4,15 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 22 * * *"   # 每天 06:00 (UTC+8)
+    - cron: "0 22 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-nodes
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -16,6 +20,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -29,13 +35,13 @@ jobs:
           tag=$(curl -sL https://github.com/MetaCubeX/mihomo/releases.atom | grep -oE 'Repository/[0-9]+/[^<]+' | head -1 | sed 's|.*/||')
           echo "tag=$tag"
           url=$(curl -sL "https://github.com/MetaCubeX/mihomo/releases/expanded_assets/$tag" | grep -oE 'href="[^"]*mihomo-linux-amd64-[^"]*\.gz"' | head -1 | cut -d'"' -f2)
-          echo "内核=$url"
+          echo "core=$url"
           curl -sL "https://github.com$url" -o mihomo.gz
           gunzip -f mihomo.gz
           chmod +x mihomo
           ./mihomo -v
 
-      - name: 聚合 + 测速
+      - name: 聚合 + 校验
         run: python aggregate.py
 
       - name: 提交结果
@@ -44,4 +50,5 @@ jobs:
           git config user.email "nodes-bot@users.noreply.github.com"
           git add clash/latest.yaml
           git commit -m "chore: 更新节点 $(date -u +%Y-%m-%d)" || echo "无变化"
-          git push
+          git pull --rebase origin main || true
+          git push || (sleep 5 && git pull --rebase origin main && git push)
