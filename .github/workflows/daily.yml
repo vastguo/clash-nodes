@@ -27,28 +27,77 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: 安装依赖
+      - name: install deps
         run: pip install pyyaml
 
-      - name: 下载 mihomo 内核
+      - name: download mihomo
         run: |
           tag=$(curl -sL https://github.com/MetaCubeX/mihomo/releases.atom | grep -oE 'Repository/[0-9]+/[^<]+' | head -1 | sed 's|.*/||')
           echo "tag=$tag"
           url=$(curl -sL "https://github.com/MetaCubeX/mihomo/releases/expanded_assets/$tag" | grep -oE 'href="[^"]*mihomo-linux-amd64-[^"]*\.gz"' | head -1 | cut -d'"' -f2)
-          echo "core=$url"
           curl -sL "https://github.com$url" -o mihomo.gz
           gunzip -f mihomo.gz
           chmod +x mihomo
           ./mihomo -v
 
-      - name: 聚合 + 校验
+      - name: build full
         run: python aggregate.py
 
-      - name: 提交结果
+      - name: build lite
+        run: |
+          python aggregate.py hasnone 2>/dev/null || true
+          python - <<'PY'
+          import yaml, datetime as dt, os
+          d = yaml.safe_load(open("clash/latest.yaml", encoding="utf-8"))
+          ps = d.get("proxies") or []
+          def pri(p):
+              t = p.get("type")
+              s = str(p).lower()
+              if str(p.get("name", "")).startswith("\u2605"):
+                  return 0
+              if t in ("trojan", "hysteria2", "tuic", "anytls"):
+                  return 1
+              if "reality" in s:
+                  return 2
+              if t == "vless" and (p.get("tls") or p.get("network")):
+                  return 3
+              return 9
+          seen, sel = set(), []
+          for p in sorted(ps, key=pri):
+              if pri(p) > 3:
+                  continue
+              k = (p.get("server"), p.get("port"))
+              if k in seen:
+                  continue
+              seen.add(k)
+              sel.append(p)
+          sel = sel[:400]
+          names = [p["name"] for p in sel]
+          cfg = {"mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "warning",
+                 "unified-delay": True, "tcp-concurrent": True,
+                 "dns": {"enable": True, "ipv6": False, "enhanced-mode": "fake-ip",
+                         "nameserver": ["223.5.5.5", "119.29.29.29"],
+                         "fallback": ["8.8.8.8", "1.1.1.1"]},
+                 "proxies": sel,
+                 "proxy-groups": [
+                     {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + names},
+                     {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
+                      "url": "http://www.gstatic.com/generate_204",
+                      "interval": 120, "tolerance": 50, "lazy": False, "proxies": names}],
+                 "rules": ["GEOIP,CN,DIRECT", "MATCH,\u8282\u70b9\u9009\u62e9"]}
+          now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          os.makedirs("clash", exist_ok=True)
+          with open("clash/lite.yaml", "w", encoding="utf-8") as f:
+              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)\\n# {len(sel)} nodes\\n")
+              yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
+          print("lite nodes:", len(sel))
+          PY
+
+      - name: commit
         run: |
           git config user.name "nodes-bot"
           git config user.email "nodes-bot@users.noreply.github.com"
-          git add clash/latest.yaml
-          git commit -m "chore: 更新节点 $(date -u +%Y-%m-%d)" || echo "无变化"
+          git add clash/latest.yaml clash/lite.yaml
+          git commit -m "chore: update nodes $(date -u +%Y-%m-%d)" || echo "no change"
           git pull --rebase origin main || true
           git push || (sleep 5 && git pull --rebase origin main && git push)
