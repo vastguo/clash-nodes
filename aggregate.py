@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""全网免费 Clash 节点聚合 + 真实可用性测速。
+"""全网免费 Clash 节点聚合。
 
-1. 从多个公开源（clashshare + GitHub 日更仓库）抓取节点
-2. 去重、规范化
-3. 用 mihomo 内核做真实代理测速（HTTP 204 探测，不是简单 ping）
-4. 只保留能真正跑通的节点，按延迟排序输出 Clash/Mihomo 配置
+v2 思路：服务端只负责「聚合 + 去重 + 语法校验」，不再用海外机器做速度筛选
+（海外能连 != 国内能连），筛选交给手机端 FlClash 自己测，那才是真实视角。
+
+用法：
+  python aggregate.py                  # 只校验语法，输出全量（默认）
+  python aggregate.py clash/latest.yaml 2000     # 指定输出与上限
+  python aggregate.py clash/latest.yaml 2000 1   # 额外做真实测速（在海外跑会被误杀）
 """
 import datetime as dt
 import json
@@ -58,13 +61,13 @@ def clashshare_sources():
         print("clashshare 首页失败:", e, file=sys.stderr)
         return []
     raw = re.findall(r'href="((?:https://clashshare\.cc)?/free-node/[^"]+\.htm)"', html)
-    links = sorted({(u if u.startswith("http") else "https://clashshare.cc" + u) for u in raw})
+    links = {(u if u.startswith("http") else "https://clashshare.cc" + u) for u in raw}
 
     def dkey(u):
         m = re.search(r"(\d{4}-\d{2}-\d{2})", u)
         return m.group(1) if m else "0000-00-00"
 
-    links.sort(key=dkey, reverse=True)
+    links = sorted(links, key=dkey, reverse=True)
     for art_url in links[:5]:
         try:
             art = http_get(art_url).decode("utf-8", "ignore")
@@ -165,14 +168,15 @@ def _delay(name, timeout=4000):
         return 0
 
 
-def test_delays(proxies, workers=32):
+def start_mihomo(proxies):
+    """把节点写进主配置启动 mihomo：只做语法/合法性校验，不测速。
+    遇到非法节点就剔除后重试，保证输出给客户端的配置能被正常加载。"""
     work = os.path.join(WORK, "_test")
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work, exist_ok=True)
-
     logf = os.path.join(work, "run.log")
     proc = None
-    for _attempt in range(200):
+    for _attempt in range(400):
         cfg = {"mixed-port": 7899, "allow-lan": False, "mode": "rule", "log-level": "info",
                "external-controller": "127.0.0.1:9090", "secret": SECRET,
                "proxies": proxies,
@@ -185,8 +189,8 @@ def test_delays(proxies, workers=32):
         proc = subprocess.Popen([MIHOMO, "-d", work, "-f", os.path.join(work, "config.yaml")],
                                 stdout=logf_h, stderr=logf_h, preexec_fn=os.setsid)
         ok = False
-        for _ in range(30):
-            time.sleep(0.3)
+        for _ in range(40):
+            time.sleep(0.25)
             if proc.poll() is not None:
                 break
             try:
@@ -196,56 +200,59 @@ def test_delays(proxies, workers=32):
             except Exception:
                 continue
         if ok:
-            break
-        bad = None
+            return proc
         txt = open(logf, encoding="utf-8", errors="ignore").read()
-        m = re.search(r"Parse config error: proxy (\d+)", txt)
-        if m:
-            bad = int(m.group(1))
         try:
             if proc.poll() is None:
                 os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
                 proc.wait(timeout=5)
         except Exception:
             pass
-        # 重名节点：把重名的那条改个名字，不再整体失败
         if "duplicate name" in txt:
-            names, used = {}, set()
+            used = set()
             for p in proxies:
                 base = p["name"]
-                if base in used:
-                    i = names.get(base, 1)
-                    while f"{base}#{i}" in used:
-                        i += 1
+                i = 2
+                while p["name"] in used:
                     p["name"] = f"{base}#{i}"
-                    names[base] = i + 1
+                    i += 1
                 used.add(p["name"])
             continue
-        if bad is not None and bad < len(proxies):
+        m = re.search(r"Parse config error: proxy (\d+)", txt)
+        if m and int(m.group(1)) < len(proxies):
+            bad = int(m.group(1))
             print(f"剔除非法节点 #{bad}: {proxies[bad].get('name')}", file=sys.stderr)
             proxies.pop(bad)
-        else:
-            print(txt[-400:], file=sys.stderr)
-            raise SystemExit("mihomo 启动失败且无法定位非法节点")
+            continue
+        print(txt[-500:], file=sys.stderr)
+        raise SystemExit("mihomo 启动失败且无法定位非法节点")
+    raise SystemExit("校验重试次数耗尽")
 
-    result = {}
+
+def stop_mihomo(proc):
     try:
-        time.sleep(2)
-        names = [p["name"] for p in proxies]
-        with ThreadPoolExecutor(max_workers=workers) as ex:
-            delays = list(ex.map(_delay, names))
-        result = {n: d for n, d in zip(names, delays) if d > 0}
-        print(f"实测通 {len(result)}/{len(names)}", file=sys.stderr)
-    finally:
-        try:
-            os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
-        except Exception:
-            pass
-        try:
-            proc.wait(timeout=10)
-        except Exception:
-            proc.kill()
-    return result
+        os.killpg(os.getpgid(proc.pid), signal.SIGTERM)
+    except Exception:
+        return
+    try:
+        proc.wait(timeout=10)
+    except Exception:
+        proc.kill()
+
+
+def _priority(p):
+    """抗封锁类型优先，让手机端测速前先碰到更可能通的节点"""
+    t = p.get("type")
+    txt = json.dumps(p, ensure_ascii=False).lower()
+    if t in ("trojan", "hysteria2", "tuic", "anytls"):
+        return 0
+    if "reality" in txt:
+        return 1
+    if '"tls": true' in txt or "ws-opts" in txt or "grpc-opts" in txt or "h2-opts" in txt:
+        return 2
+    if t in ("vmess", "vless"):
+        return 3
+    return 4
 
 
 def build(proxies):
@@ -257,44 +264,64 @@ def build(proxies):
         "log-level": "warning",
         "unified-delay": True,
         "tcp-concurrent": True,
+        "dns": {"enable": True, "ipv6": False, "enhanced-mode": "fake-ip",
+                "nameserver": ["223.5.5.5", "119.29.29.29"], "fallback": ["8.8.8.8", "1.1.1.1"]},
         "proxies": proxies,
         "proxy-groups": [
             {"name": "节点选择", "type": "select", "proxies": ["自动选择"] + names},
             {"name": "自动选择", "type": "url-test", "url": "http://www.gstatic.com/generate_204",
-             "interval": 300, "tolerance": 80, "proxies": names},
+             "interval": 120, "tolerance": 50, "lazy": False, "proxies": names},
         ],
         "rules": ["GEOIP,CN,DIRECT", "MATCH,节点选择"],
     }
 
 
-def main(out="clash/latest.yaml", limit=150):
+def main(out="clash/latest.yaml", limit=2000, do_test="0"):
     raw = collect()
     ps = clean(raw)
     print(f"抓取 {len(raw)} 条，去重后 {len(ps)} 条", file=sys.stderr)
     if not ps:
         raise SystemExit("没抓到节点")
 
-    delays = test_delays(ps)
-    alive = [(p, delays[p["name"]]) for p in ps if delays.get(p["name"], 0) > 0]
-    alive.sort(key=lambda x: x[1])
-    alive = alive[:int(limit)]
-    if not alive:
-        raise SystemExit("没有测通任何节点")
+    probe_only = str(do_test) != "1"
+    proc = start_mihomo(ps)
+    try:
+        print(f"语法校验通过，剩 {len(ps)} 条", file=sys.stderr)
+        delays = {}
+        if not probe_only:
+            time.sleep(2)
+            names = [p["name"] for p in ps]
+            with ThreadPoolExecutor(max_workers=32) as ex:
+                d = list(ex.map(_delay, names))
+            delays = {n: v for n, v in zip(names, d) if v > 0}
+            print(f"实测通 {len(delays)}/{len(names)}", file=sys.stderr)
+    finally:
+        stop_mihomo(proc)
 
-    final = []
-    for i, (p, d) in enumerate(alive, 1):
-        p = dict(p)
-        p["name"] = f"{i:02d} {p.get('name', '')} [{d}ms]"
-        final.append(p)
+    if probe_only:
+        ps.sort(key=_priority)
+        sel = ps[:int(limit)]
+        note = f"全量输出 {len(sel)} 条（未按海外视角筛选，请在手机端测速挑选）"
+    else:
+        alive = [(p, delays[p["name"]]) for p in ps if delays.get(p["name"], 0) > 0]
+        alive.sort(key=lambda x: x[1])
+        alive = alive[:int(limit)]
+        if not alive:
+            raise SystemExit("没有测通任何节点")
+        sel = [p for p, _ in alive]
+        note = f"实测可用 {len(sel)} 条"
+        for i, (p, dl) in enumerate(alive, 1):
+            p["name"] = f"{i:02d} {p.get('name', '')} [{dl}ms]"
 
-    cfg = build(final)
-    head = (f"# 自动生成 {dt.datetime.now(dt.timezone(dt.timedelta(hours=8))):%Y-%m-%d %H:%M} (UTC+8)\n"
-            f"# 全网聚合 {len(ps)} 条 -> 实测可用 {len(final)} 条\n")
+    cfg = build(sel)
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+    head = (f"# 自动生成 {now:%Y-%m-%d %H:%M} (UTC+8)\n"
+            f"# 聚合 {len(ps)} 条 -> {note}\n")
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(head)
         yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
-    print(f"已写入 {out}：{len(final)} 个可用节点", file=sys.stderr)
+    print(f"已写入 {out}：{len(sel)} 个节点", file=sys.stderr)
 
 
 if __name__ == "__main__":
