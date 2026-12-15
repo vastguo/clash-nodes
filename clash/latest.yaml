@@ -1,5 +1,5 @@
-# 自动生成 2026-12-15 22:47 (UTC+8)
-# 聚合 3973 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
+# 自动生成 2026-12-16 00:04 (UTC+8)
+# 聚合 4007 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,27 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
+- name: ★IT_1
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★IT_2
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★NL_1
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
 - type: anytls
   name: 🇹🇼TW台湾丨yoyapai.com
   server: a54ge.df6h451rh.xin
@@ -1640,21 +1661,23 @@ proxies:
   password: 75b593ba-6001-450e-a285-d8abf427beb7
   udp: true
   skip-cert-verify: true
-- name: 🇭🇰 香港2|@ripaojiedian
-  server: f01.fzvip1.com
+- name: 香港2|@ripaojiedian
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   port: 27120
-  type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇰🇷 韩国2|@ripaojiedian
   server: f01.fzvip1.com
-  port: 27190
-  type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
   skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: 韩国2|@ripaojiedian
+  network: tcp
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
 - name: 美国 069
   type: trojan
@@ -21898,50 +21921,200 @@ proxies:
     headers:
       Host: senflarelink-node-6w75nm.pages.dev
     v2ray-http-upgrade: false
-- name: 🇸🇬 新加坡|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡|@ripaojiedian
+  port: 11371
   server: 178.83.114.96
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-- name: 🇸🇬 新加坡2|@ripaojiedian
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡2|@ripaojiedian
+  port: 1270
   server: 178.83.114.62
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-- name: 🇭🇰 香港3|@ripaojiedian
-  server: 151.247.44.6
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港3|@ripaojiedian
   port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
+  server: 151.247.44.6
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-- name: 🇭🇰 香港1|@ripaojiedian
-  server: 151.247.44.8
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港1|@ripaojiedian
   port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: TJ_155
+  port: 1270
+  server: 186.241.190.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  name: 🇧🇪 比利时 | BEL
+  port: 1270
+  server: 195.86.42.144
   servername: xmfhlpy.com
-  udp: true
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇬 保加利亚 | BGR
+  port: 11371
+  server: 82.22.99.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西 | BRA
+  port: 1270
+  server: 103.14.27.239
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR
+  port: 1270
+  server: 161.123.241.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 意大利 | ITA 3
+  port: 1270
+  server: 149.22.91.238
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | KOR 2
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇱🇻 拉脱维亚 | LVA#2
+  port: 1270
+  server: 87.82.206.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇱🇻 拉脱维亚 | LVA 2
+  port: 11371
+  server: 87.82.206.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇵🇭 菲律宾 | PHL
+  port: 1270
+  server: 217.119.143.10
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇵🇱 波兰 | POL
+  port: 11371
+  server: 178.95.224.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇵🇱 波兰 | POL 2
+  port: 1270
+  server: 178.95.224.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇵🇱 波兰 | POL 3
+  port: 11371
+  server: 147.136.86.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇹🇷 土耳其 | TUR
+  port: 11371
+  server: 168.222.66.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 10#2
+  port: 1270
+  server: 23.157.40.85
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 美国 002
   type: vmess
   network: ws
@@ -29804,256 +29977,14 @@ proxies:
   tls: true
   udp: true
   tfo: false
-- name: 美国 594
-  type: vless
-  network: ws
-  server: 162.159.137.54
-  port: 443
-  uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
-  servername: support.zoom.us.yxls.eu.cc
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
-    path: /sg-melbi
-- name: 美国 595
-  type: vless
-  network: ws
-  server: 172.66.44.97
-  port: 443
-  uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
-  servername: support.zoom.us.yxls.eu.cc
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
-    path: /sg-melbi
-- name: 巴西 023
-  type: vless
-  network: ws
-  server: 188.114.96.3
-  port: 443
-  uuid: 4d6d8e9b-0738-43c6-994f-ab475a7b3381
-  servername: cxrolvpn.vipserver4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: cxrolvpn.vipserver4.workers.dev
-    path: /0pfMXxNJIk81fSwG?ed=2560
-- name: 巴西 024
-  type: vless
-  network: ws
-  server: 188.114.96.3
-  port: 80
-  uuid: 4d6d8e9b-0738-43c6-994f-ab475a7b3381
-  servername: cxrolvpn.vipserver4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: cxrolvpn.vipserver4.workers.dev
-    path: /c6L2QcfPLGJiqj1c?ed=2560
-- name: 巴西 025
-  type: vless
-  network: ws
-  server: 188.114.97.3
-  port: 443
-  uuid: 4d6d8e9b-0738-43c6-994f-ab475a7b3381
-  servername: cxrolvpn.vipserver4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: cxrolvpn.vipserver4.workers.dev
-    path: /WJwsI9Rdz0wyh3rH?ed=2560
-- name: 巴西 026
-  type: vless
-  network: ws
-  server: 188.114.97.3
-  port: 80
-  uuid: 4d6d8e9b-0738-43c6-994f-ab475a7b3381
-  servername: cxrolvpn.vipserver4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: cxrolvpn.vipserver4.workers.dev
-    path: /I7f6VOnkgtdCosoK?ed=2560
-- name: 英国 046
-  type: vless
-  network: ws
-  server: sinavm6.soft10.ir
-  port: 8443
-  uuid: 4dabfe50-f825-46ed-9bdd-04d72cd5e1dc
-  servername: sinavm6.soft10.ir
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: sinavm6.soft10.ir
-    path: /SiNAVM-SiNAVM
-- name: 美国 596
-  type: vless
-  network: ws
-  server: 103.219.195.65
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: unsafe
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: 美国 597
-  type: vless
-  network: tcp
-  server: ao7ntq71fb04.dop72.com
-  port: 8080
-  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 598
-  type: vless
-  network: tcp
-  server: buds.samesung.tr
-  port: 8080
-  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 599
-  type: vless
-  network: tcp
-  server: laptop.samesung.tr
-  port: 16400
-  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 德国 038
-  type: vless
-  network: tcp
-  server: nokia.samesung.tr
-  port: 8080
-  uuid: 4eb6facf-58d3-4fd9-8fe7-e98f24e47c55
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 美国 600
-  type: vless
-  network: tcp
-  server: 13.51.238.84
-  port: 42316
-  uuid: 4f160454-fbf5-4e61-9d83-78f6b6c25d80
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 伊朗 090
-  type: vless
-  network: tcp
-  server: b2a6d3eacf6cf285.5z6.ir
-  port: 8133
-  uuid: 4fa06c4f-b8ca-4361-9222-11814ca91486
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-- name: 荷兰 028
-  type: vless
-  network: ws
-  server: 45.142.120.9
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3a16f3365f2c
-  servername: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
-    path: /stream/PANEL_ZEUS/3a16f3365f2c
-- name: 中国 026
-  type: vless
-  network: ws
-  server: 45.194.53.197
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-3a16f3365f2c
-  servername: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: exzomne9uess.ssegfsgvfetgsvbherbsderhsbehwh.workers.dev
-    path: /stream/PANEL_ZEUS/3a16f3365f2c
-- name: 斯洛文尼亚 001
-  type: vless
-  network: ws
-  server: 92.53.189.245
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-548f3d923efa
-  servername: j8zyajexutxs.gdzliieyu01s.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: unsafe
-  ws-opts:
-    headers:
-      Host: j8zyajexutxs.gdzliieyu01s.workers.dev
-    path: /stream/PANEL_ZEUS/548f3d923efa/loc-1
-- name: 斯洛文尼亚 002
-  type: vless
-  network: ws
-  server: 92.53.190.14
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-b0daec02dad9
-  servername: ykzsv4etucrs.b12092415.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: ykzsv4etucrs.b12092415.workers.dev
-    path: /stream/PANEL_ZEUS/b0daec02dad9
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
+  - ★IT_1
+  - ★IT_2
+  - ★NL_1
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com (2)
@@ -30206,8 +30137,8 @@ proxy-groups:
   - 🇺🇸 美国 | USA 19
   - 🇻🇳 越南 | VNM
   - 🇻🇳 越南 | VNM 2
-  - 🇭🇰 香港2|@ripaojiedian
-  - 🇰🇷 韩国2|@ripaojiedian
+  - 香港2|@ripaojiedian
+  - 韩国2|@ripaojiedian
   - 美国 069
   - 乌克兰 001
   - 其他 016
@@ -31477,6 +31408,21 @@ proxy-groups:
   - 🇸🇬 新加坡2|@ripaojiedian
   - 🇭🇰 香港3|@ripaojiedian
   - 🇭🇰 香港1|@ripaojiedian
+  - TJ_155
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇬 保加利亚 | BGR
+  - 🇧🇷 巴西 | BRA
+  - 🇬🇧 英国 | GBR
+  - 🇮🇹 意大利 | ITA 3
+  - 🇰🇷 韩国 | KOR 2
+  - 🇱🇻 拉脱维亚 | LVA#2
+  - 🇱🇻 拉脱维亚 | LVA 2
+  - 🇵🇭 菲律宾 | PHL
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
+  - 🇹🇷 土耳其 | TUR
+  - 🇺🇸 美国 | USA 10#2
   - 美国 002
   - 美国 003
   - 美国 006
@@ -32036,24 +31982,6 @@ proxy-groups:
   - 美国 593
   - 瑞典 006
   - 德国 037
-  - 美国 594
-  - 美国 595
-  - 巴西 023
-  - 巴西 024
-  - 巴西 025
-  - 巴西 026
-  - 英国 046
-  - 美国 596
-  - 美国 597
-  - 美国 598
-  - 美国 599
-  - 德国 038
-  - 美国 600
-  - 伊朗 090
-  - 荷兰 028
-  - 中国 026
-  - 斯洛文尼亚 001
-  - 斯洛文尼亚 002
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -32061,6 +31989,9 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
+  - ★IT_1
+  - ★IT_2
+  - ★NL_1
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com (2)
@@ -32213,8 +32144,8 @@ proxy-groups:
   - 🇺🇸 美国 | USA 19
   - 🇻🇳 越南 | VNM
   - 🇻🇳 越南 | VNM 2
-  - 🇭🇰 香港2|@ripaojiedian
-  - 🇰🇷 韩国2|@ripaojiedian
+  - 香港2|@ripaojiedian
+  - 韩国2|@ripaojiedian
   - 美国 069
   - 乌克兰 001
   - 其他 016
@@ -33484,6 +33415,21 @@ proxy-groups:
   - 🇸🇬 新加坡2|@ripaojiedian
   - 🇭🇰 香港3|@ripaojiedian
   - 🇭🇰 香港1|@ripaojiedian
+  - TJ_155
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇬 保加利亚 | BGR
+  - 🇧🇷 巴西 | BRA
+  - 🇬🇧 英国 | GBR
+  - 🇮🇹 意大利 | ITA 3
+  - 🇰🇷 韩国 | KOR 2
+  - 🇱🇻 拉脱维亚 | LVA#2
+  - 🇱🇻 拉脱维亚 | LVA 2
+  - 🇵🇭 菲律宾 | PHL
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
+  - 🇹🇷 土耳其 | TUR
+  - 🇺🇸 美国 | USA 10#2
   - 美国 002
   - 美国 003
   - 美国 006
@@ -34043,24 +33989,6 @@ proxy-groups:
   - 美国 593
   - 瑞典 006
   - 德国 037
-  - 美国 594
-  - 美国 595
-  - 巴西 023
-  - 巴西 024
-  - 巴西 025
-  - 巴西 026
-  - 英国 046
-  - 美国 596
-  - 美国 597
-  - 美国 598
-  - 美国 599
-  - 德国 038
-  - 美国 600
-  - 伊朗 090
-  - 荷兰 028
-  - 中国 026
-  - 斯洛文尼亚 001
-  - 斯洛文尼亚 002
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
