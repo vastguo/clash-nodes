@@ -3,12 +3,8 @@
 """全网免费 Clash 节点聚合。
 
 v2 思路：服务端只负责「聚合 + 去重 + 语法校验」，不再用海外机器做速度筛选
-（海外能连 != 国内能连），筛选交给手机端 FlClash 自己测，那才是真实视角。
-
-用法：
-  python aggregate.py                  # 只校验语法，输出全量（默认）
-  python aggregate.py clash/latest.yaml 2000     # 指定输出与上限
-  python aggregate.py clash/latest.yaml 2000 1   # 额外做真实测速（在海外跑会被误杀）
+（海外能连 != 国内能连），筛选交给手机端自行测速。
+另外会把 manual/nodes.yaml 里的手工节点（名字带 ★）合并进来并排在最前。
 """
 import datetime as dt
 import json
@@ -90,8 +86,23 @@ def parse_proxies(text):
     return []
 
 
+def load_manual():
+    """手工维护的节点（小火箭/单个分享链接转过来的），优先保留"""
+    p = os.path.join(WORK, "manual", "nodes.yaml")
+    if not os.path.exists(p):
+        return []
+    try:
+        data = yaml.safe_load(open(p, encoding="utf-8")) or {}
+        ps = [x for x in (data.get("proxies") or []) if isinstance(x, dict)]
+        print(f"手工节点 {len(ps)} 条", file=sys.stderr)
+        return ps
+    except Exception as e:
+        print("手工节点读取失败:", e, file=sys.stderr)
+        return []
+
+
 def collect():
-    all_p = []
+    all_p = load_manual()
     for u in clashshare_sources() + STATIC_SOURCES:
         try:
             text = http_get(u).decode("utf-8", "ignore")
@@ -169,8 +180,7 @@ def _delay(name, timeout=4000):
 
 
 def start_mihomo(proxies):
-    """把节点写进主配置启动 mihomo：只做语法/合法性校验，不测速。
-    遇到非法节点就剔除后重试，保证输出给客户端的配置能被正常加载。"""
+    """只做语法/合法性校验：非法节点剔除后重试，保证下发配置能被客户端加载"""
     work = os.path.join(WORK, "_test")
     shutil.rmtree(work, ignore_errors=True)
     os.makedirs(work, exist_ok=True)
@@ -241,7 +251,10 @@ def stop_mihomo(proc):
 
 
 def _priority(p):
-    """抗封锁类型优先，让手机端测速前先碰到更可能通的节点"""
+    """手工节点永远最前；其余拉封锁类型优先"""
+    name = str(p.get("name") or "")
+    if name.startswith("★"):
+        return -1
     t = p.get("type")
     txt = json.dumps(p, ensure_ascii=False).lower()
     if t in ("trojan", "hysteria2", "tuic", "anytls"):
