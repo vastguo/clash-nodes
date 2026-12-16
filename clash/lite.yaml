@@ -1,4 +1,4 @@
-# lite 2026-12-16 14:24 (UTC+8)
+# lite 2026-12-16 14:54 (UTC+8)
 # 400 nodes
 mixed-port: 7890
 allow-lan: false
@@ -17,27 +17,6 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: ★IT_1
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ★IT_2
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ★IT_3
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: anytls
   name: 🇭🇰HK香港丨yoyapai.com
   server: ibsdsf.df6h451rh.xin
@@ -4286,14 +4265,38 @@ proxies:
     headers:
       Host: www.calmloud.com
     path: /assignment
+- name: 立陶宛 002
+  type: trojan
+  network: ws
+  server: 86.38.214.205
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: 中国 007
+  type: trojan
+  network: tcp
+  server: 119.246.1.143
+  port: 443
+  password: BxceQaOe
+  skip-cert-verify: true
+  sni: t.me/ripaojiedian
+- name: 英国 015
+  type: trojan
+  network: tcp
+  server: 185.137.157.135
+  port: 443
+  password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
+  skip-cert-verify: true
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - ★IT_1
-  - ★IT_2
-  - ★IT_3
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (3)
@@ -4691,6 +4694,9 @@ proxy-groups:
   - 美国 202
   - 美国 203
   - 美国 204
+  - 立陶宛 002
+  - 中国 007
+  - 英国 015
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -4698,9 +4704,6 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - ★IT_1
-  - ★IT_2
-  - ★IT_3
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (3)
@@ -5098,6 +5101,9 @@ proxy-groups:
   - 美国 202
   - 美国 203
   - 美国 204
+  - 立陶宛 002
+  - 中国 007
+  - 英国 015
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择

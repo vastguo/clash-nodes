@@ -1,4 +1,4 @@
-# 自动生成 2026-12-16 14:24 (UTC+8)
+# 自动生成 2026-12-16 14:54 (UTC+8)
 # 聚合 3656 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
@@ -17,27 +17,6 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: ★IT_1
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ★IT_2
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ★IT_3
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: anytls
   name: 🇭🇰HK香港丨yoyapai.com
   server: ibsdsf.df6h451rh.xin
@@ -26822,14 +26801,41 @@ proxies:
   tls: true
   udp: true
   tfo: false
+- name: 其他 164
+  type: vless
+  network: grpc
+  server: 638732516883232709.rome-mpl-dr.info
+  port: 8880
+  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: 其他 165
+  type: vless
+  network: grpc
+  server: 638927678654211750.rasht-drc-tusabn.info
+  port: 8880
+  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+- name: 其他 166
+  type: vless
+  network: grpc
+  server: 638928668169310838.rasht-drc-tusabp.info
+  port: 8880
+  uuid: df0680ca-e43c-498d-ed86-8e196eedd012
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - ★IT_1
-  - ★IT_2
-  - ★IT_3
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (3)
@@ -28827,6 +28833,9 @@ proxy-groups:
   - 荷兰 033
   - 荷兰 034
   - 荷兰 035
+  - 其他 164
+  - 其他 165
+  - 其他 166
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -28834,9 +28843,6 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - ★IT_1
-  - ★IT_2
-  - ★IT_3
   - 🇭🇰HK香港丨yoyapai.com
   - 🇹🇼TW台湾丨yoyapai.com
   - 🇭🇰HK香港丨yoyapai.com (3)
@@ -30834,6 +30840,9 @@ proxy-groups:
   - 荷兰 033
   - 荷兰 034
   - 荷兰 035
+  - 其他 164
+  - 其他 165
+  - 其他 166
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
