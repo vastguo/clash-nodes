@@ -121,13 +121,12 @@ jobs:
               "geo-auto-update": False,
               "profile": {"store-selected": True, "store-fake-ip": False},
               "dns": {"enable": True, "listen": "0.0.0.0:1053", "ipv6": False,
-                      "enhanced-mode": "fake-ip", "fake-ip-range": "198.18.0.1/16",
-                      "fake-ip-filter": ["*.lan", "*.local", "*.localdomain", "*.home.arpa",
-                                         "+.msftconnecttest.com", "+.msftncsi.com"],
+                      "enhanced-mode": "redir-host",
                       "default-nameserver": ["223.5.5.5", "119.29.29.29"],
                       "nameserver": ["223.5.5.5", "119.29.29.29", "180.76.76.76"]},
-              "rule-providers": {"cn": {"type": "file", "behavior": "classical",
-                                        "path": "/etc/mihomo/cn.txt"}},
+              # ipcidr + YAML payload 才能被 mihomo 正确解析；classical + 纯文本行实测加载为 0 条
+              "rule-providers": {"cn": {"type": "file", "behavior": "ipcidr",
+                                        "path": "/etc/mihomo/cn.yaml"}},
               "proxies": rt,
               "proxy-groups": [
                   {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + rnames},
