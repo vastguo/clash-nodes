@@ -1,4 +1,4 @@
-# lite 2026-12-17 06:30 (UTC+8)
+# lite 2026-12-17 20:11 (UTC+8)
 # 400 nodes
 mixed-port: 7890
 allow-lan: false
@@ -631,6 +631,446 @@ proxies:
     path: /tr
     early-data-header-name: Sec-WebSocket-Protocol
     max-early-data: 2560
+- name: 🇭🇰HK_24|156KB/s|A004-260618 [098712a0db1c]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+  sni: peaceful-lamprey.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇵🇱PL_15|651KB/s|M003-260806 [0ee15d6d119e]
+  client-fingerprint: chrome
+  network: tcp
+  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
+  port: 443
+  server: 151.115.101.137
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇦🇺AU_1|183KB/s|A004-260618 [15621c062e56]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 87.121.33.206
+  skip-cert-verify: false
+  sni: inviting-serval.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_71|822KB/s|B004-260618 [17e133ab3bb3]
+  client-fingerprint: chrome
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 164.92.228.56
+  skip-cert-verify: true
+  sni: 666-4sd.pages.dev
+  sub_tag: B004-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /
+- name: 🇵🇭PH_1|245KB/s|A004-260618 [195b3cc067b3]
+  client-fingerprint: chrome
+  network: tcp
+  password: 38208e6f-9957-403d-a363-ab64e9664262
+  port: 11000
+  server: op.bcv1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇫🇷FR_63|295KB/s|M003-260806 [382077d3750b]
+  alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 443
+  server: 188.114.98.0
+  skip-cert-verify: false
+  sni: jiangjc.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/58.0.3029.81 Safari/537.36
+    path: /
+- name: 🇸🇬SG_16|475KB/s|A004-260618 [490f7ed7697d]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_76|203KB/s|M003-260806 [69d19853bcf9]
+  client-fingerprint: chrome
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 217.217.222.230
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  network: tcp
+- name: 🇵🇱PL_12|635KB/s|A004-260618 [8c57f014cab2]
+  client-fingerprint: chrome
+  network: tcp
+  password: GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1
+  port: 443
+  server: 151.115.101.142
+  skip-cert-verify: true
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: ❓Other_98|205KB/s|M003-260806 [96499ba5aa39]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 172.67.71.122
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇺🇸US_177|85KB/s|M003-260806 [a518c4439f59]
+  client-fingerprint: chrome
+  password: 7791bb300c8e7840b29e95b062148425
+  port: 8444
+  server: 154.23.160.126
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  network: tcp
+- name: 🇯🇵JP_16|288KB/s|B007-260618 [afc3e1f35c84]
+  client-fingerprint: chrome
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  network: tcp
+- name: 🇫🇷FR_61|237KB/s|M003-260806 [b51c553c1a85]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 104.26.5.57
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇫🇷FR_8|484KB/s|M003-260806 [e7838015d398]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 104.26.4.57
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇦🇺AU_3|103KB/s|B007-260618 [e93e29758807]
+  client-fingerprint: chrome
+  password: UX82473651
+  port: 443
+  server: liked-doe.otter826.click
+  skip-cert-verify: true
+  sni: liked-doe.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  network: tcp
+- type: trojan
+  name: 🇩🇪_DE_德国_IPV4
+  server: 191.44.112.170
+  port: 443
+  password: 46d221fa-e9b4-748c-4eae-019a88e42991
+  tls: true
+  servername: orbylume.my.to
+  sni: orbylume.my.to
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tvpn-trojan/bg
+    headers:
+      Host: orbylume.my.to
+- name: 🇫🇷FR_184|319KB/s|M003-260806 [0be0b2011c66]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: xhl549341
+  port: 443
+  server: 104.18.42.98
+  skip-cert-verify: false
+  sni: tro.baiyi.cloudns.org
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇦🇺AU_3|188KB/s|A004-260618 [14cf89a4352a]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 87.121.33.34
+  skip-cert-verify: false
+  sni: liked-doe.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇯🇵JP_48|344KB/s|M003-260806 [194163c5a712]
+  client-fingerprint: chrome
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27160
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  network: tcp
+- name: 🇫🇷FR_181|954KB/s|M003-260806 [1f303449d9d6]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /tr/K6yFgCX8e93ySqOO4K?ed
+- name: 🇸🇬SG_63|406KB/s|A004-260618 [2d6b72605590]
+  client-fingerprint: chrome
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇫🇷FR_165|573KB/s|B007-260618 [2f5350e9a0a8]
+  client-fingerprint: chrome
+  network: ws
+  password: GanNiNiangJiBai-Gun
+  port: 443
+  server: 190.93.246.83
+  skip-cert-verify: false
+  sni: ganniniang-hahaha.pages.dev
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /
+- name: 🇫🇷FR_183|479KB/s|M003-260806 [381c5fcc2916]
+  client-fingerprint: chrome
+  network: ws
+  password: pH[]S[Bh:_:D6T4k
+  port: 443
+  server: 185.158.133.107
+  skip-cert-verify: false
+  sni: AZaDneT-692.PagEs.DEv
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /trsVu9Ualb1DOfGjpw
+- name: ❓Other_40|80KB/s|A004-260618 [47d1a6644dad]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇫🇷FR_73|1.6MB/s|M003-260806 [4c1101aa24b5]
+  alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  password: f808e7f9-ec34-43df-8ef1-e6945a0cd61a
+  port: 2096
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: x-ui.proton13851377.workers.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.75 Safari/537.36
+    path: /files/readme/proxyip=188.166.27.250
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇫🇷FR_177|585KB/s|M003-260806 [4dcfb1796ac1]
+  client-fingerprint: chrome
+  network: ws
+  password: 70756c73-0000-4000-8000-650000000000
+  port: 443
+  server: 199.181.197.99
+  skip-cert-verify: false
+  sni: parsa-panel-u48we.wotic15356.workers.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /pulse
+- name: 🇫🇷FR_15|722KB/s|M003-260806 [97be5abf6bd9]
+  client-fingerprint: chrome
+  network: ws
+  password: pH[]S[Bh:_:D6T4k
+  port: 443
+  server: 104.19.45.195
+  skip-cert-verify: false
+  sni: AZaDneT-692.PagEs.DEv
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /trsVu9Ualb1DOfGjpw
+- name: 🇫🇷FR_16|1.0MB/s|M003-260806 [b8d4a68a56e1]
+  client-fingerprint: chrome
+  network: ws
+  password: trojan
+  port: 8443
+  server: 172.64.153.61
+  skip-cert-verify: false
+  sni: longwanghen.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /
+- name: 🇦🇺AU_8|111KB/s|B007-260618 [d1ac6d230f74]
+  client-fingerprint: chrome
+  password: UX82473651
+  port: 443
+  server: inviting-serval.otter826.click
+  skip-cert-verify: true
+  sni: inviting-serval.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  network: tcp
+- name: 🇸🇬SG_20|456KB/s|M003-260806 [d9f55048f304]
+  client-fingerprint: chrome
+  network: tcp
+  password: sshs8_6481354771
+  port: 2087
+  server: 86.38.247.109
+  skip-cert-verify: true
+  sni: ul-singapore1.09vpn.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_157|134KB/s|M003-260806 [ddbd2e91dd1a]
+  client-fingerprint: chrome
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 144.48.80.235
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇸🇬 16@exclavevpn
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  port: 443
+  server: 66.42.62.253
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -647,21 +1087,6 @@ proxies:
   server: hhhhh.apruxdomain.lol
   skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
-- name: '@VPsave'
-  password: 0b396097d052915ef304b40d2bda6a2d
-  port: 8443
-  server: 179.254.94.184
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: ❇️97@oneclickvpnkeys
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  port: 443
-  server: 188.225.39.176
-  skip-cert-verify: true
-  sni: www.godotengine.org
   tls: false
   type: hysteria2
 - name: '@B2Hub'
@@ -687,14 +1112,6 @@ proxies:
   port: 443
   server: 45.133.210.40
   sni: hys25.aidating.am
-  tls: false
-  type: hysteria2
-- name: '@VPsave #1'
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  port: 8443
-  server: 47.89.232.46
-  skip-cert-verify: true
-  sni: hysteria2.local
   tls: false
   type: hysteria2
 - name: Telegram:@v2rayng3
@@ -735,13 +1152,6 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 📤11@oneclickvpnkeys
-  password: 956be5ef-acf8-4597-8277-f503293df5be
-  port: 54183
-  server: 189.74.114.170
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
 - name: 🚹100@v2ray_configs_pools
   password: AJ02ZEa6nTedX4HpVsdk
   port: 8444
@@ -756,13 +1166,6 @@ proxies:
   server: 38.207.136.9
   skip-cert-verify: true
   sni: jp.fuxe-source.top
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
-  port: 443
-  server: 31.76.21.209
-  sni: pine60.gazette.help
   tls: false
   type: hysteria2
 - name: 🩵+@Azarakhsh_Proxy+🩷
@@ -817,7 +1220,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #2'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -845,21 +1248,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 📤2@oneclickvpnkeys
-  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
-  port: 54183
-  server: 189.74.114.201
-  sni: api.willowferry.top
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 217.60.94.247
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #3'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -867,24 +1256,25 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
+- name: '@OutlineReleasedKey #4'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #5'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #9'
+- alpn:
+  - h3
+  name: '@OutlineReleasedKey #7'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
-  skip-cert-verify: true
   sni: app.streamru30.net
   tls: false
   type: hysteria2
@@ -898,18 +1288,6 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
-  network: ws
-  password: '123456'
-  port: 2096
-  server: 104.18.35.86
-  skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-    path: /
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
@@ -931,13 +1309,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 🇯🇵[www.v2nodes.com] trojan-JP-...
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27160
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - name: 🇰🇷[www.v2nodes.com] trojan-KR-...
   password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   port: 27190
@@ -949,13 +1320,6 @@ proxies:
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
-  type: trojan
-- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27200
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
   type: trojan
 - name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
@@ -1005,89 +1369,18 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- name: 🇭🇰 香港 | HKG
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  port: 49999
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: hkan.5560721.xyz
-  type: anytls
-  udp: true
-- name: 🇯🇵 日本 | JPN
-  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-  port: 35404
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇯🇵 日本 | JPN 2
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  port: 60000
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: jpan.5560721.xyz
-  type: anytls
-  udp: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #2'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 43.201.49.181
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 🇰🇷 韩国 | KOR 3
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  port: 55014
-  server: h1.woyaosongwaimai.top
-  skip-cert-verify: true
-  sni: atlkr1.jueduibupao.top
-  type: anytls
-- name: 🇰🇷 韩国 | KOR 4
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  port: 20000
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: mlaws.5560721.xyz
-  type: anytls
-  udp: true
-- name: 🇺🇸 美国 | USA 4
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  port: 55008
-  server: h1.woyaosongwaimai.top
-  skip-cert-verify: true
-  sni: atlus2.jueduibupao.top
-  type: anytls
-- name: 🇺🇸 美国 | USA 5
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  port: 49994
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: usan.5560721.xyz
-  type: anytls
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  network: ws
-  password: SvCfTrojanbcdd0a945ddc
-  port: 443
-  server: proxy.csctvawtfagent.com
-  skip-cert-verify: true
-  sni: proxy.csctvawtfagent.com
+- name: 美国 029
   type: trojan
-  udp: true
+  network: ws
+  server: 104.18.35.86
+  port: 2096
+  password: '123456'
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
   ws-opts:
     headers:
-      Host: proxy.csctvawtfagent.com
-    path: /trojan-cf
-- name: 🇻🇳 越南 | VNM 2
-  password: 2d4cc9df-494c-4d12-9d14-0bacf9829aba
-  port: 12344
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
 - name: 美国 076
   type: trojan
   network: ws
@@ -4147,118 +4440,6 @@ proxies:
   password: 4f4d1167-ef14-4304-9bce-0740472503ef
   skip-cert-verify: true
   sni: ch.01.naiun.bilibili.com
-- name: 伊朗 046
-  type: trojan
-  network: tcp
-  server: 188.253.12.92
-  port: 46424
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: de.01.naiun.bilibili.com
-- name: 伊朗 047
-  type: trojan
-  network: tcp
-  server: 188.253.12.15
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 048
-  type: trojan
-  network: tcp
-  server: 188.253.12.97
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 049
-  type: trojan
-  network: tcp
-  server: 188.253.12.99
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 050
-  type: trojan
-  network: tcp
-  server: 188.253.12.95
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 051
-  type: trojan
-  network: tcp
-  server: 188.253.12.98
-  port: 45553
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: ch.01.naiun.bilibili.com
-- name: 伊朗 052
-  type: trojan
-  network: tcp
-  server: 188.253.12.94
-  port: 46424
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: de.01.naiun.bilibili.com
-- name: 美国 267
-  type: trojan
-  network: tcp
-  server: d1.catcat321.com
-  port: 50009
-  password: 7e70223b-f331-41d5-9313-02b8d2df2885
-  skip-cert-verify: true
-  sni: d.usj1.cat.bilibili.com
-- name: 伊朗 053
-  type: trojan
-  network: tcp
-  server: 188.253.12.15
-  port: 46424
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: de.01.naiun.bilibili.com
-- name: 美国 268
-  type: trojan
-  network: tcp
-  server: d1.catcat321.com
-  port: 44304
-  password: 7e70223b-f331-41d5-9313-02b8d2df2885
-  skip-cert-verify: true
-  sni: d.usj1.cat.bilibili.com
-- name: 美国 269
-  type: trojan
-  network: ws
-  server: 104.18.152.229
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: 美国 270
-  type: trojan
-  network: ws
-  server: 172.67.155.199
-  port: 443
-  password: humanity
-  sni: www.calmloud.com
-  client-fingerprint: ios
-  ws-opts:
-    headers:
-      Host: www.calmloud.com
-    path: /assignment
-- name: 中国 009
-  type: trojan
-  network: tcp
-  server: 119.246.1.143
-  port: 443
-  password: BxceQaOe
-  skip-cert-verify: true
-  sni: t.me/ripaojiedian
 proxy-groups:
 - name: 节点选择
   type: select
@@ -4316,59 +4497,72 @@ proxy-groups:
   - 🇩🇪DE_11|275KB/s|A004-260618 [cd7c40fcb926]
   - 🇫🇷FR_26|801KB/s|M003-260806 [d91b1b3ec8b8]
   - 🇫🇷FR_46|718KB/s|B004-260618 [fbd74336103e]
+  - 🇭🇰HK_24|156KB/s|A004-260618 [098712a0db1c]
+  - 🇵🇱PL_15|651KB/s|M003-260806 [0ee15d6d119e]
+  - 🇦🇺AU_1|183KB/s|A004-260618 [15621c062e56]
+  - 🇩🇪DE_71|822KB/s|B004-260618 [17e133ab3bb3]
+  - 🇵🇭PH_1|245KB/s|A004-260618 [195b3cc067b3]
+  - 🇫🇷FR_63|295KB/s|M003-260806 [382077d3750b]
+  - 🇸🇬SG_16|475KB/s|A004-260618 [490f7ed7697d]
+  - 🇩🇪DE_76|203KB/s|M003-260806 [69d19853bcf9]
+  - 🇵🇱PL_12|635KB/s|A004-260618 [8c57f014cab2]
+  - ❓Other_98|205KB/s|M003-260806 [96499ba5aa39]
+  - 🇺🇸US_177|85KB/s|M003-260806 [a518c4439f59]
+  - 🇯🇵JP_16|288KB/s|B007-260618 [afc3e1f35c84]
+  - 🇫🇷FR_61|237KB/s|M003-260806 [b51c553c1a85]
+  - 🇫🇷FR_8|484KB/s|M003-260806 [e7838015d398]
+  - 🇦🇺AU_3|103KB/s|B007-260618 [e93e29758807]
+  - 🇩🇪_DE_德国_IPV4
+  - 🇫🇷FR_184|319KB/s|M003-260806 [0be0b2011c66]
+  - 🇦🇺AU_3|188KB/s|A004-260618 [14cf89a4352a]
+  - 🇯🇵JP_48|344KB/s|M003-260806 [194163c5a712]
+  - 🇫🇷FR_181|954KB/s|M003-260806 [1f303449d9d6]
+  - 🇸🇬SG_63|406KB/s|A004-260618 [2d6b72605590]
+  - 🇫🇷FR_165|573KB/s|B007-260618 [2f5350e9a0a8]
+  - 🇫🇷FR_183|479KB/s|M003-260806 [381c5fcc2916]
+  - ❓Other_40|80KB/s|A004-260618 [47d1a6644dad]
+  - 🇫🇷FR_73|1.6MB/s|M003-260806 [4c1101aa24b5]
+  - 🇫🇷FR_177|585KB/s|M003-260806 [4dcfb1796ac1]
+  - 🇫🇷FR_15|722KB/s|M003-260806 [97be5abf6bd9]
+  - 🇫🇷FR_16|1.0MB/s|M003-260806 [b8d4a68a56e1]
+  - 🇦🇺AU_8|111KB/s|B007-260618 [d1ac6d230f74]
+  - 🇸🇬SG_20|456KB/s|M003-260806 [d9f55048f304]
+  - 🇩🇪DE_157|134KB/s|M003-260806 [ddbd2e91dd1a]
+  - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - 📤41@oneclickvpnkeys
-  - '@VPsave'
-  - ❇️97@oneclickvpnkeys
   - '@B2Hub'
   - 🚹97@v2ray_configs_pools
   - 📤63@oneclickvpnkeys
-  - '@VPsave #1'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - '@OutlineReleasedKey'
-  - 📤11@oneclickvpnkeys
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 📤2@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@OutlineReleasedKey #7'
-  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
-  - '🇸🇬[www.v2nodes.com] trojan-SG #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇯🇵[www.v2nodes.com] trojan-JP-...
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇸🇬[www.v2nodes.com] trojan-SG-...
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇭🇰 香港 | HKG
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - '🇰🇷 韩国 | KOR #2'
-  - 🇰🇷 韩国 | KOR 3
-  - 🇰🇷 韩国 | KOR 4
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 8
-  - 🇻🇳 越南 | VNM 2
+  - 美国 029
   - 美国 076
   - 乌克兰 001
   - 其他 016
@@ -4651,19 +4845,6 @@ proxy-groups:
   - 英国 017
   - 伊朗 044
   - 伊朗 045
-  - 伊朗 046
-  - 伊朗 047
-  - 伊朗 048
-  - 伊朗 049
-  - 伊朗 050
-  - 伊朗 051
-  - 伊朗 052
-  - 美国 267
-  - 伊朗 053
-  - 美国 268
-  - 美国 269
-  - 美国 270
-  - 中国 009
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -4723,59 +4904,72 @@ proxy-groups:
   - 🇩🇪DE_11|275KB/s|A004-260618 [cd7c40fcb926]
   - 🇫🇷FR_26|801KB/s|M003-260806 [d91b1b3ec8b8]
   - 🇫🇷FR_46|718KB/s|B004-260618 [fbd74336103e]
+  - 🇭🇰HK_24|156KB/s|A004-260618 [098712a0db1c]
+  - 🇵🇱PL_15|651KB/s|M003-260806 [0ee15d6d119e]
+  - 🇦🇺AU_1|183KB/s|A004-260618 [15621c062e56]
+  - 🇩🇪DE_71|822KB/s|B004-260618 [17e133ab3bb3]
+  - 🇵🇭PH_1|245KB/s|A004-260618 [195b3cc067b3]
+  - 🇫🇷FR_63|295KB/s|M003-260806 [382077d3750b]
+  - 🇸🇬SG_16|475KB/s|A004-260618 [490f7ed7697d]
+  - 🇩🇪DE_76|203KB/s|M003-260806 [69d19853bcf9]
+  - 🇵🇱PL_12|635KB/s|A004-260618 [8c57f014cab2]
+  - ❓Other_98|205KB/s|M003-260806 [96499ba5aa39]
+  - 🇺🇸US_177|85KB/s|M003-260806 [a518c4439f59]
+  - 🇯🇵JP_16|288KB/s|B007-260618 [afc3e1f35c84]
+  - 🇫🇷FR_61|237KB/s|M003-260806 [b51c553c1a85]
+  - 🇫🇷FR_8|484KB/s|M003-260806 [e7838015d398]
+  - 🇦🇺AU_3|103KB/s|B007-260618 [e93e29758807]
+  - 🇩🇪_DE_德国_IPV4
+  - 🇫🇷FR_184|319KB/s|M003-260806 [0be0b2011c66]
+  - 🇦🇺AU_3|188KB/s|A004-260618 [14cf89a4352a]
+  - 🇯🇵JP_48|344KB/s|M003-260806 [194163c5a712]
+  - 🇫🇷FR_181|954KB/s|M003-260806 [1f303449d9d6]
+  - 🇸🇬SG_63|406KB/s|A004-260618 [2d6b72605590]
+  - 🇫🇷FR_165|573KB/s|B007-260618 [2f5350e9a0a8]
+  - 🇫🇷FR_183|479KB/s|M003-260806 [381c5fcc2916]
+  - ❓Other_40|80KB/s|A004-260618 [47d1a6644dad]
+  - 🇫🇷FR_73|1.6MB/s|M003-260806 [4c1101aa24b5]
+  - 🇫🇷FR_177|585KB/s|M003-260806 [4dcfb1796ac1]
+  - 🇫🇷FR_15|722KB/s|M003-260806 [97be5abf6bd9]
+  - 🇫🇷FR_16|1.0MB/s|M003-260806 [b8d4a68a56e1]
+  - 🇦🇺AU_8|111KB/s|B007-260618 [d1ac6d230f74]
+  - 🇸🇬SG_20|456KB/s|M003-260806 [d9f55048f304]
+  - 🇩🇪DE_157|134KB/s|M003-260806 [ddbd2e91dd1a]
+  - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - 📤41@oneclickvpnkeys
-  - '@VPsave'
-  - ❇️97@oneclickvpnkeys
   - '@B2Hub'
   - 🚹97@v2ray_configs_pools
   - 📤63@oneclickvpnkeys
-  - '@VPsave #1'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - '@OutlineReleasedKey'
-  - 📤11@oneclickvpnkeys
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - '@OutlineReleasedKey #3'
+  - '@OutlineReleasedKey #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 📤2@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@OutlineReleasedKey #7'
-  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
-  - '🇸🇬[www.v2nodes.com] trojan-SG #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇯🇵[www.v2nodes.com] trojan-JP-...
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇸🇬[www.v2nodes.com] trojan-SG-...
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇭🇰 香港 | HKG
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - '🇰🇷 韩国 | KOR #2'
-  - 🇰🇷 韩国 | KOR 3
-  - 🇰🇷 韩国 | KOR 4
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 8
-  - 🇻🇳 越南 | VNM 2
+  - 美国 029
   - 美国 076
   - 乌克兰 001
   - 其他 016
@@ -5058,19 +5252,6 @@ proxy-groups:
   - 英国 017
   - 伊朗 044
   - 伊朗 045
-  - 伊朗 046
-  - 伊朗 047
-  - 伊朗 048
-  - 伊朗 049
-  - 伊朗 050
-  - 伊朗 051
-  - 伊朗 052
-  - 美国 267
-  - 伊朗 053
-  - 美国 268
-  - 美国 269
-  - 美国 270
-  - 中国 009
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
