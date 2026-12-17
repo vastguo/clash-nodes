@@ -46,7 +46,7 @@ jobs:
       - name: build lite
         run: |
           python - <<'PY'
-          import yaml, datetime as dt, os
+          import yaml, datetime as dt, os, json
           d = yaml.safe_load(open("clash/latest.yaml", encoding="utf-8"))
           ps = d.get("proxies") or []
           def pri(p):
@@ -71,6 +71,25 @@ jobs:
               seen.add(k)
               sel.append(p)
           sel = sel[:400]
+          # 保底配额：clashshare.cc 每天那批节点以 vless/ss 为主，单独留一批给客户端
+          try:
+              cs = set((json.load(open("clash/sources.json", encoding="utf-8")) or {}).get("clashshare") or [])
+          except Exception:
+              cs = set()
+          have = {p["name"] for p in sel}
+          quota = 0
+          for p in ps:
+              if quota >= 120:
+                  break
+              if p.get("name") not in cs or p.get("name") in have:
+                  continue
+              k = (p.get("server"), p.get("port"))
+              if k in seen:
+                  continue
+              seen.add(k)
+              sel.append(p)
+              have.add(p.get("name"))
+              quota += 1
           names = [p["name"] for p in sel]
           cfg = {"mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "warning",
                  "unified-delay": True, "tcp-concurrent": True,
@@ -81,8 +100,8 @@ jobs:
                  "proxy-groups": [
                      {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + names},
                      {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
-                      "url": "http://www.gstatic.com/generate_204",
-                      "interval": 120, "tolerance": 50, "lazy": False, "proxies": names}],
+                      "url": "https://www.google.com/generate_204",
+                      "interval": 600, "tolerance": 80, "lazy": False, "proxies": names}],
                  "rules": ["GEOIP,CN,DIRECT", "MATCH,\u8282\u70b9\u9009\u62e9"]}
           now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
           os.makedirs("clash", exist_ok=True)
@@ -90,13 +109,51 @@ jobs:
               f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)\n# {len(sel)} nodes\n")
               yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
           print("lite nodes:", len(sel))
+
+          # 路由器专用：去掉老版本内核不认识的 anytls，配好透明代理与国内直连
+          rt = [p for p in sel if p.get("type") not in ("anytls",)]
+          rnames = [p["name"] for p in rt]
+          rcfg = {
+              "mixed-port": 7890, "redir-port": 7892, "allow-lan": True, "bind-address": "*",
+              "mode": "rule", "log-level": "warning", "ipv6": False,
+              "unified-delay": True, "tcp-concurrent": True,
+              "external-controller": "0.0.0.0:9090", "secret": "gmxixi9090",
+              "geo-auto-update": False,
+              "profile": {"store-selected": True, "store-fake-ip": False},
+              "dns": {"enable": True, "listen": "0.0.0.0:1053", "ipv6": False,
+                      "enhanced-mode": "fake-ip", "fake-ip-range": "198.18.0.1/16",
+                      "fake-ip-filter": ["*.lan", "*.local", "*.localdomain", "*.home.arpa",
+                                         "+.msftconnecttest.com", "+.msftncsi.com"],
+                      "default-nameserver": ["223.5.5.5", "119.29.29.29"],
+                      "nameserver": ["223.5.5.5", "119.29.29.29", "180.76.76.76"]},
+              "rule-providers": {"cn": {"type": "file", "behavior": "classical",
+                                        "path": "/etc/mihomo/cn.txt"}},
+              "proxies": rt,
+              "proxy-groups": [
+                  {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + rnames},
+                  {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
+                   "url": "https://www.google.com/generate_204",
+                   "interval": 600, "tolerance": 80, "lazy": False, "proxies": rnames}],
+              "rules": ["IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+                        "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+                        "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+                        "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+                        "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve",
+                        "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+                        "DOMAIN-SUFFIX,lan,DIRECT", "DOMAIN-SUFFIX,local,DIRECT",
+                        "RULE-SET,cn,DIRECT", "MATCH,\u81ea\u52a8\u9009\u62e9"],
+          }
+          with open("clash/router.yaml", "w", encoding="utf-8") as f:
+              f.write(f"# router {now:%Y-%m-%d %H:%M} (UTC+8)\n# {len(rt)} nodes\n")
+              yaml.safe_dump(rcfg, f, allow_unicode=True, sort_keys=False)
+          print("router nodes:", len(rt))
           PY
 
       - name: commit
         run: |
           git config user.name "nodes-bot"
           git config user.email "nodes-bot@users.noreply.github.com"
-          git add clash/latest.yaml clash/lite.yaml
+          git add clash/latest.yaml clash/lite.yaml clash/router.yaml clash/sources.json
           git commit -m "chore: update nodes $(date -u +%Y-%m-%d)" || echo "no change"
           git pull --rebase origin main || true
           git push || (sleep 5 && git pull --rebase origin main && git push)
