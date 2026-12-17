@@ -2,8 +2,10 @@
 # -*- coding: utf-8 -*-
 """全网免费 Clash 节点聚合。
 
-v2 思路：服务端只负责「聚合 + 去重 + 语法校验」，不再用海外机器做速度筛选
-（海外能连 != 国内能连），筛选交给手机端自行测速。
+v3 思路：服务端只负责「抓取 + 去重 + 语法校验」，绝不做速度筛选
+（海外能连 != 国内能连），测速与选优交给国内客户端/路由器自己做。
+clashshare.cc 每天更新，抓最近 3 天的全部 yaml；来源写进 clash/sources.json，
+供 lite.yaml/router.yaml 给它留保底配额。
 另外会把 manual/nodes.yaml 里的手工节点（名字带 ★）合并进来并排在最前。
 """
 import datetime as dt
@@ -40,6 +42,8 @@ STATIC_SOURCES = [
 
 SKIP_WORDS = ("剩余流量", "到期", "官网", "套餐", "重置", "过期", "流量", "订阅", "购买", "客服", "+++")
 
+SOURCE_OF = {}
+
 
 def http_get(url, timeout=30, headers=None):
     h = {"User-Agent": UA}
@@ -50,30 +54,47 @@ def http_get(url, timeout=30, headers=None):
         return r.read()
 
 
-def clashshare_sources():
+def clashshare_sources(days=3):
+    """clashshare.cc 每天发布一批节点文件：首页 + sitemap 双通道找最新几天，全部 yaml 都收"""
+    links = set()
     try:
         html = http_get("https://clashshare.cc/").decode("utf-8", "ignore")
+        links |= {(u if u.startswith("http") else "https://clashshare.cc" + u)
+                  for u in re.findall(r'href="((?:https://clashshare\.cc)?/free-node/[^"]+\.htm)"', html)}
     except Exception as e:
         print("clashshare 首页失败:", e, file=sys.stderr)
-        return []
-    raw = re.findall(r'href="((?:https://clashshare\.cc)?/free-node/[^"]+\.htm)"', html)
-    links = {(u if u.startswith("http") else "https://clashshare.cc" + u) for u in raw}
+    try:
+        sm = http_get("https://clashshare.cc/sitemap.xml").decode("utf-8", "ignore")
+        links |= set(re.findall(r"<loc>(https://clashshare\.cc/free-node/[^<]+\.htm)</loc>", sm))
+    except Exception as e:
+        print("clashshare sitemap 失败:", e, file=sys.stderr)
 
     def dkey(u):
         m = re.search(r"(\d{4}-\d{2}-\d{2})", u)
         return m.group(1) if m else "0000-00-00"
 
-    links = sorted(links, key=dkey, reverse=True)
-    for art_url in links[:5]:
+    arts = sorted(links, key=dkey, reverse=True)
+    seen_days, picked = set(), []
+    for a in arts:
+        d = dkey(a)
+        if d in seen_days:
+            continue
+        seen_days.add(d)
+        picked.append(a)
+        if len(picked) >= days:
+            break
+
+    out = []
+    for art_url in picked:
         try:
             art = http_get(art_url).decode("utf-8", "ignore")
         except Exception:
             continue
         urls = re.findall(r"https://node\.clashshare\.cc/uploads/[0-9/\-a-zA-Z_.]+\.yaml", art)
         if urls:
-            print(f"clashshare 文章: {art_url} ({len(urls)} 个源)", file=sys.stderr)
-            return list(dict.fromkeys(urls))
-    return []
+            print(f"clashshare 文章 {dkey(art_url)}: {len(urls)} 个源", file=sys.stderr)
+            out.extend(urls)
+    return list(dict.fromkeys(out))
 
 
 def parse_proxies(text):
@@ -101,6 +122,10 @@ def load_manual():
         return []
 
 
+def _ident(p):
+    return (p.get("type"), str(p.get("server", "")).lower(), p.get("port"))
+
+
 def collect():
     all_p = load_manual()
     for u in clashshare_sources() + STATIC_SOURCES:
@@ -110,6 +135,9 @@ def collect():
             print("拉取失败", u, e, file=sys.stderr)
             continue
         ps = parse_proxies(text)
+        if "clashshare.cc/uploads" in u:
+            for p in ps:
+                SOURCE_OF[_ident(p)] = "clashshare"
         print(f"  {len(ps):5d}  {u}", file=sys.stderr)
         all_p.extend(ps)
     return all_p
@@ -334,7 +362,10 @@ def main(out="clash/latest.yaml", limit=2000, do_test="0"):
     with open(out, "w", encoding="utf-8") as f:
         f.write(head)
         yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
-    print(f"已写入 {out}：{len(sel)} 个节点", file=sys.stderr)
+    cs = [p["name"] for p in sel if SOURCE_OF.get(_ident(p)) == "clashshare"]
+    with open(os.path.join(os.path.dirname(os.path.abspath(out)), "sources.json"), "w", encoding="utf-8") as f:
+        json.dump({"clashshare": cs}, f, ensure_ascii=False, indent=1)
+    print(f"已写入 {out}：{len(sel)} 个节点，其中 clashshare 来源 {len(cs)} 条", file=sys.stderr)
 
 
 if __name__ == "__main__":
