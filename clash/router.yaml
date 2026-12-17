@@ -1,4 +1,4 @@
-# router 2026-12-17 20:14 (UTC+8)
+# router 2026-12-17 20:20 (UTC+8)
 # 120 nodes
 mixed-port: 7890
 redir-port: 7892
@@ -19,15 +19,7 @@ dns:
   enable: true
   listen: 0.0.0.0:1053
   ipv6: false
-  enhanced-mode: fake-ip
-  fake-ip-range: 198.18.0.1/16
-  fake-ip-filter:
-  - '*.lan'
-  - '*.local'
-  - '*.localdomain'
-  - '*.home.arpa'
-  - +.msftconnecttest.com
-  - +.msftncsi.com
+  enhanced-mode: redir-host
   default-nameserver:
   - 223.5.5.5
   - 119.29.29.29
@@ -38,8 +30,8 @@ dns:
 rule-providers:
   cn:
     type: file
-    behavior: classical
-    path: /etc/mihomo/cn.txt
+    behavior: ipcidr
+    path: /etc/mihomo/cn.yaml
 proxies:
 - name: ★01 🇨🇳CN 85ms
   type: vmess
