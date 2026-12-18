@@ -1,4 +1,4 @@
-# lite 2026-12-18 02:29 (UTC+8)
+# lite 2026-12-18 08:36 (UTC+8)
 # 520 nodes
 mixed-port: 7890
 allow-lan: false
@@ -892,7 +892,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 📤41@oneclickvpnkeys
+- name: 🇩🇪15@exclavevpn
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -900,6 +900,13 @@ proxies:
   server: hhhhh.apruxdomain.lol
   skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
+- name: 🇺🇸245706 | ⚡️Telegram = t.me/S...
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '@B2Hub'
@@ -918,13 +925,6 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
-- name: 📤63@oneclickvpnkeys
-  password: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  port: 443
-  server: 45.133.210.40
-  sni: hys25.aidating.am
   tls: false
   type: hysteria2
 - name: Telegram:@v2rayng3
@@ -1041,6 +1041,15 @@ proxies:
   sni: sync.lvregina.top
   tls: false
   type: hysteria2
+- name: '@VPsave #1'
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+  password: aa1277571258a76e3274aa6bb30e38aa
+  port: 443
+  server: 48.102.166.185
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
 - name: '@KAFING_2'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -1099,6 +1108,21 @@ proxies:
   server: 130.49.161.70
   skip-cert-verify: false
   sni: hy2.aspidnet.xyz
+  tls: false
+  type: hysteria2
+- name: 🇺🇸245693 | ⚡️Telegram = t.me/S...
+  password: suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g
+  port: 8443
+  server: 159.223.157.129
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: 🇩🇪245692 | ⚡️Telegram = t.me/S...
+  password: zhangyang
+  port: 6443
+  server: 130.61.50.75
+  skip-cert-verify: true
+  sni: 130.61.50.75
   tls: false
   type: hysteria2
 - alpn:
@@ -4333,33 +4357,6 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: /assignment
-- name: 美国 203
-  type: trojan
-  network: ws
-  server: 172.67.155.199
-  port: 443
-  password: humanity
-  sni: www.calmloud.com
-  client-fingerprint: ios
-  ws-opts:
-    headers:
-      Host: www.calmloud.com
-    path: /assignment
-- name: 中国 006
-  type: trojan
-  network: tcp
-  server: 119.246.1.143
-  port: 443
-  password: BxceQaOe
-  skip-cert-verify: true
-  sni: t.me/ripaojiedian
-- name: 英国 015
-  type: trojan
-  network: tcp
-  server: 185.137.157.135
-  port: 443
-  password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
-  skip-cert-verify: true
 - type: vmess
   name: SG新加坡(mibei77.com 米贝节点分享) (6)
   server: 158.173.142.208
@@ -6182,10 +6179,10 @@ proxy-groups:
   - 🇫🇷FR_61|237KB/s|M003-260806 [b51c553c1a85]
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 📤41@oneclickvpnkeys
+  - 🇩🇪15@exclavevpn
+  - 🇺🇸245706 | ⚡️Telegram = t.me/S...
   - '@B2Hub'
   - 🚹97@v2ray_configs_pools
-  - 📤63@oneclickvpnkeys
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
@@ -6198,6 +6195,7 @@ proxy-groups:
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #3'
@@ -6205,6 +6203,8 @@ proxy-groups:
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #7'
   - '@confiig_hub #1'
+  - 🇺🇸245693 | ⚡️Telegram = t.me/S...
+  - 🇩🇪245692 | ⚡️Telegram = t.me/S...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
@@ -6507,9 +6507,6 @@ proxy-groups:
   - 伊朗 052
   - 美国 201
   - 美国 202
-  - 美国 203
-  - 中国 006
-  - 英国 015
   - SG新加坡(mibei77.com 米贝节点分享) (6)
   - CA加拿大(mibei77.com 米贝节点分享)
   - CA加拿大(mibei77.com 米贝节点分享) (2)
@@ -6709,10 +6706,10 @@ proxy-groups:
   - 🇫🇷FR_61|237KB/s|M003-260806 [b51c553c1a85]
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 📤41@oneclickvpnkeys
+  - 🇩🇪15@exclavevpn
+  - 🇺🇸245706 | ⚡️Telegram = t.me/S...
   - '@B2Hub'
   - 🚹97@v2ray_configs_pools
-  - 📤63@oneclickvpnkeys
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
@@ -6725,6 +6722,7 @@ proxy-groups:
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #3'
@@ -6732,6 +6730,8 @@ proxy-groups:
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #7'
   - '@confiig_hub #1'
+  - 🇺🇸245693 | ⚡️Telegram = t.me/S...
+  - 🇩🇪245692 | ⚡️Telegram = t.me/S...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
@@ -7034,9 +7034,6 @@ proxy-groups:
   - 伊朗 052
   - 美国 201
   - 美国 202
-  - 美国 203
-  - 中国 006
-  - 英国 015
   - SG新加坡(mibei77.com 米贝节点分享) (6)
   - CA加拿大(mibei77.com 米贝节点分享)
   - CA加拿大(mibei77.com 米贝节点分享) (2)
