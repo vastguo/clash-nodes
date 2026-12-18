@@ -110,8 +110,9 @@ jobs:
               yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
           print("lite nodes:", len(sel))
 
-          # 路由器专用（内存很紧的 ARM 路由）：去掉 anytls，只下发 120 条，避免 url-test 并发太多被 OOM
-          rt = [p for p in sel if p.get("type") not in ("anytls",)][:120]
+          # 路由器专用（184MB 内存的 ARM 路由）：去掉 anytls，只下发 60 条
+          # 120 条实测 RSS 蹿到 52MB、MemAvailable 只剩 7MB，内存吃紧会拖慢所有连接
+          rt = [p for p in sel if p.get("type") not in ("anytls",)][:60]
           rnames = [p["name"] for p in rt]
           # 国内常用 App 域名直连：光靠 IP 网段表会漏掉部分 CDN IP，踩到漏网就去境外绕一圈，抖音/豆包会明显变迟
           direct_domains = [
@@ -130,6 +131,8 @@ jobs:
           rcfg = {
               "mixed-port": 7890, "redir-port": 7892, "allow-lan": True, "bind-address": "*",
               "mode": "rule", "log-level": "warning", "ipv6": False,
+              # 关掉进程查找：没有 PROCESS-NAME 规则，开着只是每连接都去翻一次进程表，白白耗 CPU
+              "find-process-mode": "off",
               "unified-delay": True, "tcp-concurrent": True,
               "external-controller": "0.0.0.0:9090", "secret": "gmxixi9090",
               "geo-auto-update": False,
@@ -144,7 +147,7 @@ jobs:
               "proxies": rt,
               "proxy-groups": [
                   {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + rnames},
-                  # lazy: true + 半小时间隔：弱 CPU 路由器上频繁测 120 个节点会把 CPU 压满，整网卡颈
+                  # lazy: true + 半小时间隔：弱 CPU 路由器上频繁测速会把 CPU 压满，整网卡颈
                   {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
                    "url": "https://www.google.com/generate_204",
                    "interval": 1800, "tolerance": 150, "lazy": True, "proxies": rnames}],
