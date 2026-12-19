@@ -1,4 +1,4 @@
-# lite 2026-12-19 14:31 (UTC+8)
+# lite 2026-12-19 20:30 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1657,13 +1657,6 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
-  server: h1.woyaosongwaimai.top
-  port: 55005
-  type: anytls
-  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
-  sni: tw2.jueduibupao.top
-  skip-cert-verify: true
 - name: 美国 041
   type: trojan
   network: ws
@@ -4702,6 +4695,17 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: /assignment
+- name: 美国 250
+  type: trojan
+  network: ws
+  server: 104.16.89.120
+  port: 443
+  password: humanity
+  sni: www.creationlong.org
+  ws-opts:
+    headers:
+      Host: www.creationlong.org
+    path: /assignment
 - type: vmess
   name: US美国(mibei77.com 米贝节点分享) (16)
   server: 216.106.182.134
@@ -6458,7 +6462,6 @@ proxy-groups:
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇹🇼 🇨🇳 台湾 | TWN
   - 美国 041
   - 美国 060
   - 乌克兰 017
@@ -6738,6 +6741,7 @@ proxy-groups:
   - 美国 248
   - 韩国 013
   - 美国 249
+  - 美国 250
   - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
@@ -7014,7 +7018,6 @@ proxy-groups:
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇹🇼 🇨🇳 台湾 | TWN
   - 美国 041
   - 美国 060
   - 乌克兰 017
@@ -7294,6 +7297,7 @@ proxy-groups:
   - 美国 248
   - 韩国 013
   - 美国 249
+  - 美国 250
   - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
