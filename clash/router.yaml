@@ -1,5 +1,5 @@
 # router 2026-12-19 08:36 (UTC+8)
-# 60 nodes (含 TG 29 条)
+# 60 nodes
 mixed-port: 7890
 redir-port: 7892
 allow-lan: true
@@ -243,13 +243,483 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-PROXIES_TAIL
+- name: ★01 🇨🇳CN 85ms
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: ★03 🇨🇳CN 107ms
+  type: trojan
+  server: ja304.magiclampcloud.cn
+  port: 59443
+  udp: true
+  password: 06cf12a7fab279375e55e2f0cfdef381
+- name: ★04 🇨🇳CN 197ms
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: ★05 🇮🇹IT 459ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★06 🇮🇹IT 468ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★07 🇮🇹IT 481ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★08 🇮🇹IT 482ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★09 🇮🇹IT 482ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★10 🇮🇹IT 485ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★11 🇮🇹IT 500ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★12 🇮🇱IL 505ms
+  type: vless
+  server: 109.66.98.46
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  packet-encoding: xudp
+- name: ★13 🇮🇹IT 526ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★14 🇮🇹IT 536ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ★15 🇹🇼TW 571ms
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: ★16 🇮🇱IL 628ms
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: ★17 🇮🇱IL 698ms
+  type: vless
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: ★18 🇨🇦CA 700ms
+  type: vmess
+  server: 178.93.212.224
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: trojan
+  name: US美国(mibei77.com 米贝节点分享) (4)
+  server: 188.114.96.3
+  port: 2096
+  password: vP!XvZBNdw.e*ddSgmH!
+  udp: true
+  tls: true
+  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+- type: trojan
+  name: US美国(mibei77.com 米贝节点分享) (6)
+  server: 104.19.9.47
+  port: 2096
+  password: vP!XvZBNdw.e*ddSgmH!
+  udp: true
+  tls: true
+  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+- name: 🇯🇵JP_83|697KB/s|B007-260618 [0032af7b15b0]
+  client-fingerprint: chrome
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  network: tcp
+  sni: logical-kodiak.otter826.click
+- name: 🇺🇸US_1352|1.0MB/s|B004-260618 [053dc9ed168c]
+  alpn:
+  - h3
+  client-fingerprint: chrome
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 104.26.5.57
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: B004-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- name: 🇭🇰HK_61|457KB/s|A004-260618 [098712a0db1c]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+  sni: peaceful-lamprey.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇺🇸US_818|1.1MB/s|F003-260618 [0fb219986dc9]
+  client-fingerprint: chrome
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 172.66.0.118
+  skip-cert-verify: false
+  sni: 666-4sd.pages.dev
+  sub_tag: F003-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /
+- name: 🇺🇸US_1482|925KB/s|M003-260806 [13e99682db17]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  password: uFepQ5r4JSusbY
+  port: 8443
+  server: 104.17.147.22
+  skip-cert-verify: false
+  sni: floral-grass-aa1e.dianawpewpek1.workers.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2048
+- name: 🇦🇺AU_7|458KB/s|A004-260618 [15621c062e56]
+  client-fingerprint: chrome
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 87.121.33.206
+  skip-cert-verify: false
+  sni: inviting-serval.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_363|360KB/s|B004-260618 [1d4966000bcb]
+  client-fingerprint: chrome
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 164.92.228.56
+  skip-cert-verify: true
+  sni: 666-4sd.pages.dev
+  sub_tag: B004-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /
+- name: 🇩🇪DE_86|412KB/s|M003-260806 [1e74455b6e97]
+  client-fingerprint: chrome
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 157.254.38.210
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇲🇾MY_3|409KB/s|M003-260806 [276091bbc995]
+  client-fingerprint: chrome
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  port: 443
+  server: 47.250.84.25
+  skip-cert-verify: true
+  sni: 47.250.84.25
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇫🇷FR_121|363KB/s|B007-260618 [28dafa705f87]
+  client-fingerprint: unsafe
+  network: ws
+  password: 50414e45-4c5f-5a45-5553-0bc3065943fb
+  port: 443
+  server: knz9lvezu0ds.mooiieenn.workers.dev
+  skip-cert-verify: false
+  sni: knz9lvezu0ds.mooiieenn.workers.dev
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /stream/PANEL_ZEUS/0bc3065943fb
+- name: 🇩🇪DE_142|257KB/s|A004-260618 [2fe5e6a7be7b]
+  client-fingerprint: chrome
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: 45.129.228.124
+  skip-cert-verify: true
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_65|436KB/s|M003-260806 [34b25a27eb52]
+  client-fingerprint: chrome
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  network: tcp
+  sni: sclass-c2.catcat321.com
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-GROUPS_TAIL
+  - TG-01 GB 322ms
+  - TG-02 DE 333ms
+  - TG-03 GB 346ms
+  - TG-04 GB 349ms
+  - TG-05 KR 353ms
+  - TG-06 UA 366ms
+  - TG-07 AE 371ms
+  - TG-08 SG 372ms
+  - TG-09 AE 385ms
+  - TG-10 US 403ms
+  - TG-11 US 404ms
+  - TG-12 AE 426ms
+  - TG-13 TW 430ms
+  - TG-14 DE 430ms
+  - TG-15 GB 432ms
+  - TG-16 DE 432ms
+  - TG-17 US 433ms
+  - TG-18 CA 442ms
+  - TG-19 CA 442ms
+  - TG-20 IT 451ms
+  - TG-21 IT 452ms
+  - TG-22 GB 467ms
+  - TG-23 US 483ms
+  - TG-24 US 485ms
+  - TG-25 US 487ms
+  - TG-26 DE 507ms
+  - TG-27 US 541ms
+  - TG-28 US 554ms
+  - TG-29 ES 617ms
+  - ★01 🇨🇳CN 85ms
+  - ★03 🇨🇳CN 107ms
+  - ★04 🇨🇳CN 197ms
+  - ★05 🇮🇹IT 459ms
+  - ★06 🇮🇹IT 468ms
+  - ★07 🇮🇹IT 481ms
+  - ★08 🇮🇹IT 482ms
+  - ★09 🇮🇹IT 482ms
+  - ★10 🇮🇹IT 485ms
+  - ★11 🇮🇹IT 500ms
+  - ★12 🇮🇱IL 505ms
+  - ★13 🇮🇹IT 526ms
+  - ★14 🇮🇹IT 536ms
+  - ★15 🇹🇼TW 571ms
+  - ★16 🇮🇱IL 628ms
+  - ★17 🇮🇱IL 698ms
+  - ★18 🇨🇦CA 700ms
+  - US美国(mibei77.com 米贝节点分享) (4)
+  - US美国(mibei77.com 米贝节点分享) (6)
+  - 🇯🇵JP_83|697KB/s|B007-260618 [0032af7b15b0]
+  - 🇺🇸US_1352|1.0MB/s|B004-260618 [053dc9ed168c]
+  - 🇭🇰HK_61|457KB/s|A004-260618 [098712a0db1c]
+  - 🇺🇸US_818|1.1MB/s|F003-260618 [0fb219986dc9]
+  - 🇺🇸US_1482|925KB/s|M003-260806 [13e99682db17]
+  - 🇦🇺AU_7|458KB/s|A004-260618 [15621c062e56]
+  - 🇩🇪DE_363|360KB/s|B004-260618 [1d4966000bcb]
+  - 🇩🇪DE_86|412KB/s|M003-260806 [1e74455b6e97]
+  - 🇲🇾MY_3|409KB/s|M003-260806 [276091bbc995]
+  - 🇫🇷FR_121|363KB/s|B007-260618 [28dafa705f87]
+  - 🇩🇪DE_142|257KB/s|A004-260618 [2fe5e6a7be7b]
+  - 🇩🇪DE_65|436KB/s|M003-260806 [34b25a27eb52]
+- name: 自动选择
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 1800
+  tolerance: 150
+  lazy: true
+  proxies:
+  - TG-01 GB 322ms
+  - TG-02 DE 333ms
+  - TG-03 GB 346ms
+  - TG-04 GB 349ms
+  - TG-05 KR 353ms
+  - TG-06 UA 366ms
+  - TG-07 AE 371ms
+  - TG-08 SG 372ms
+  - TG-09 AE 385ms
+  - TG-10 US 403ms
+  - TG-11 US 404ms
+  - TG-12 AE 426ms
+  - TG-13 TW 430ms
+  - TG-14 DE 430ms
+  - TG-15 GB 432ms
+  - TG-16 DE 432ms
+  - TG-17 US 433ms
+  - TG-18 CA 442ms
+  - TG-19 CA 442ms
+  - TG-20 IT 451ms
+  - TG-21 IT 452ms
+  - TG-22 GB 467ms
+  - TG-23 US 483ms
+  - TG-24 US 485ms
+  - TG-25 US 487ms
+  - TG-26 DE 507ms
+  - TG-27 US 541ms
+  - TG-28 US 554ms
+  - TG-29 ES 617ms
+  - ★01 🇨🇳CN 85ms
+  - ★03 🇨🇳CN 107ms
+  - ★04 🇨🇳CN 197ms
+  - ★05 🇮🇹IT 459ms
+  - ★06 🇮🇹IT 468ms
+  - ★07 🇮🇹IT 481ms
+  - ★08 🇮🇹IT 482ms
+  - ★09 🇮🇹IT 482ms
+  - ★10 🇮🇹IT 485ms
+  - ★11 🇮🇹IT 500ms
+  - ★12 🇮🇱IL 505ms
+  - ★13 🇮🇹IT 526ms
+  - ★14 🇮🇹IT 536ms
+  - ★15 🇹🇼TW 571ms
+  - ★16 🇮🇱IL 628ms
+  - ★17 🇮🇱IL 698ms
+  - ★18 🇨🇦CA 700ms
+  - US美国(mibei77.com 米贝节点分享) (4)
+  - US美国(mibei77.com 米贝节点分享) (6)
+  - 🇯🇵JP_83|697KB/s|B007-260618 [0032af7b15b0]
+  - 🇺🇸US_1352|1.0MB/s|B004-260618 [053dc9ed168c]
+  - 🇭🇰HK_61|457KB/s|A004-260618 [098712a0db1c]
+  - 🇺🇸US_818|1.1MB/s|F003-260618 [0fb219986dc9]
+  - 🇺🇸US_1482|925KB/s|M003-260806 [13e99682db17]
+  - 🇦🇺AU_7|458KB/s|A004-260618 [15621c062e56]
+  - 🇩🇪DE_363|360KB/s|B004-260618 [1d4966000bcb]
+  - 🇩🇪DE_86|412KB/s|M003-260806 [1e74455b6e97]
+  - 🇲🇾MY_3|409KB/s|M003-260806 [276091bbc995]
+  - 🇫🇷FR_121|363KB/s|B007-260618 [28dafa705f87]
+  - 🇩🇪DE_142|257KB/s|A004-260618 [2fe5e6a7be7b]
+  - 🇩🇪DE_65|436KB/s|M003-260806 [34b25a27eb52]
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve

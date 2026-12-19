@@ -1,5 +1,5 @@
-# lite 2026-12-19 08:19 (UTC+8)
-# 520 nodes
+# lite 2026-12-19 08:36 (UTC+8)
+# 549 nodes
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -17,6 +17,215 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
+- name: TG-01 GB 322ms
+  type: ss
+  server: 82.153.62.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-02 DE 333ms
+  type: ss
+  server: 158.173.140.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-03 GB 346ms
+  type: ss
+  server: 82.153.62.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-04 GB 349ms
+  type: ss
+  server: 82.153.233.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-05 KR 353ms
+  type: trojan
+  server: 02a.seoulcitygovernment.com.ua
+  port: 2050
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  skip-cert-verify: true
+  sni: 45.32.28.232
+- name: TG-06 UA 366ms
+  type: ss
+  server: 188.191.111.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-07 AE 371ms
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-08 SG 372ms
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-09 AE 385ms
+  type: ss
+  server: 151.247.88.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-10 US 403ms
+  type: ss
+  server: 76.9.109.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-11 US 404ms
+  type: ss
+  server: 76.9.109.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-12 AE 426ms
+  type: ss
+  server: 151.242.31.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-13 TW 430ms
+  type: trojan
+  server: a04.taipeicitygovernment.com.ua
+  port: 3462
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  skip-cert-verify: true
+  sni: 45.32.28.232
+- name: TG-14 DE 430ms
+  type: ss
+  server: 64.204.147.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-15 GB 432ms
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-16 DE 432ms
+  type: ss
+  server: 64.204.147.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-17 US 433ms
+  type: ss
+  server: 158.173.6.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-18 CA 442ms
+  type: ss
+  server: 178.93.212.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-19 CA 442ms
+  type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-20 IT 451ms
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-21 IT 452ms
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-22 GB 467ms
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-23 US 483ms
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-24 US 485ms
+  type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-25 US 487ms
+  type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-26 DE 507ms
+  type: vless
+  server: 91.107.190.225
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: TG-27 US 541ms
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-28 US 554ms
+  type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-29 ES 617ms
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: ★01 🇨🇳CN 85ms
   type: vmess
   server: 120.48.133.162
@@ -1217,16 +1426,6 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '@B2Hub'
-  obfs: salamander
-  obfs-password: 03746726cde807abcdd8a9ec7865afab
-  password: 1028c3c4285a.ba256f2ad3bf32bb
-  port: 500
-  server: 201.24.112.77
-  skip-cert-verify: false
-  sni: hy2.milyvpn.com
-  tls: false
-  type: hysteria2
 - name: 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
@@ -1393,25 +1592,11 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #7'
+  name: '@OutlineReleasedKey #6'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  - h3
-  client-fingerprint: chrome
-  name: 🇺🇸245999 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: uc2o7jf2x4v7ftp7
-  password: nugyyys07r3jmobg
-  port: 49279
-  server: dehs5rob.easyiran.org
-  sni: dehs5rob.easyiran.org
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -1424,20 +1609,6 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: 🇭🇰[www.v2nodes.com] trojan-HK-...
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27120
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
@@ -1486,15 +1657,36 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- name: 🇺🇸 美国 | USA 3
-  network: ws
-  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
-  port: 443
-  server: us01.node.qixi.best
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  server: h1.woyaosongwaimai.top
+  port: 55005
+  type: anytls
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  sni: tw2.jueduibupao.top
   skip-cert-verify: true
-  sni: us01.node.qixi.best
+- name: 🇭🇰[www.v2nodes.com] trojan-HK-...
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
   type: trojan
+- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 美国 041
+  type: trojan
+  network: ws
+  server: us01.node.qixi.best
+  port: 443
+  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
+  skip-cert-verify: true
   udp: true
+  sni: us01.node.qixi.best
   ws-opts:
     headers:
       Host: us01.node.qixi.best
@@ -4488,6 +4680,18 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
+- name: 美国 248
+  type: trojan
+  network: ws
+  server: 104.16.174.117
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
 - type: vmess
   name: US美国(mibei77.com 米贝节点分享) (16)
   server: 216.106.182.134
@@ -6095,6 +6299,35 @@ proxy-groups:
   type: select
   proxies:
   - 自动选择
+  - TG-01 GB 322ms
+  - TG-02 DE 333ms
+  - TG-03 GB 346ms
+  - TG-04 GB 349ms
+  - TG-05 KR 353ms
+  - TG-06 UA 366ms
+  - TG-07 AE 371ms
+  - TG-08 SG 372ms
+  - TG-09 AE 385ms
+  - TG-10 US 403ms
+  - TG-11 US 404ms
+  - TG-12 AE 426ms
+  - TG-13 TW 430ms
+  - TG-14 DE 430ms
+  - TG-15 GB 432ms
+  - TG-16 DE 432ms
+  - TG-17 US 433ms
+  - TG-18 CA 442ms
+  - TG-19 CA 442ms
+  - TG-20 IT 451ms
+  - TG-21 IT 452ms
+  - TG-22 GB 467ms
+  - TG-23 US 483ms
+  - TG-24 US 485ms
+  - TG-25 US 487ms
+  - TG-26 DE 507ms
+  - TG-27 US 541ms
+  - TG-28 US 554ms
+  - TG-29 ES 617ms
   - ★01 🇨🇳CN 85ms
   - ★03 🇨🇳CN 107ms
   - ★04 🇨🇳CN 197ms
@@ -6190,7 +6423,6 @@ proxy-groups:
   - '@VPsave'
   - '@OutlineReleasedKey'
   - '@canfingV2rayNG'
-  - '@B2Hub'
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
@@ -6209,17 +6441,17 @@ proxy-groups:
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #7'
-  - 🇺🇸245999 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
-  - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇺🇸 美国 | USA 3
+  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - 🇰🇷[www.v2nodes.com] trojan-KR-...
+  - 美国 041
   - 美国 060
   - 乌克兰 017
   - 其他 016
@@ -6495,6 +6727,7 @@ proxy-groups:
   - 美国 246
   - 欧洲 001
   - 美国 247
+  - 美国 248
   - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
@@ -6622,6 +6855,35 @@ proxy-groups:
   tolerance: 80
   lazy: false
   proxies:
+  - TG-01 GB 322ms
+  - TG-02 DE 333ms
+  - TG-03 GB 346ms
+  - TG-04 GB 349ms
+  - TG-05 KR 353ms
+  - TG-06 UA 366ms
+  - TG-07 AE 371ms
+  - TG-08 SG 372ms
+  - TG-09 AE 385ms
+  - TG-10 US 403ms
+  - TG-11 US 404ms
+  - TG-12 AE 426ms
+  - TG-13 TW 430ms
+  - TG-14 DE 430ms
+  - TG-15 GB 432ms
+  - TG-16 DE 432ms
+  - TG-17 US 433ms
+  - TG-18 CA 442ms
+  - TG-19 CA 442ms
+  - TG-20 IT 451ms
+  - TG-21 IT 452ms
+  - TG-22 GB 467ms
+  - TG-23 US 483ms
+  - TG-24 US 485ms
+  - TG-25 US 487ms
+  - TG-26 DE 507ms
+  - TG-27 US 541ms
+  - TG-28 US 554ms
+  - TG-29 ES 617ms
   - ★01 🇨🇳CN 85ms
   - ★03 🇨🇳CN 107ms
   - ★04 🇨🇳CN 197ms
@@ -6717,7 +6979,6 @@ proxy-groups:
   - '@VPsave'
   - '@OutlineReleasedKey'
   - '@canfingV2rayNG'
-  - '@B2Hub'
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
@@ -6736,17 +6997,17 @@ proxy-groups:
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #7'
-  - 🇺🇸245999 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
-  - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
-  - 🇺🇸 美国 | USA 3
+  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - 🇰🇷[www.v2nodes.com] trojan-KR-...
+  - 美国 041
   - 美国 060
   - 乌克兰 017
   - 其他 016
@@ -7022,6 +7283,7 @@ proxy-groups:
   - 美国 246
   - 欧洲 001
   - 美国 247
+  - 美国 248
   - US美国(mibei77.com 米贝节点分享) (16)
   - US美国(mibei77.com 米贝节点分享) (18)
   - US美国(mibei77.com 米贝节点分享) (19)
