@@ -1,5 +1,5 @@
-# 自动生成 2026-12-19 08:36 (UTC+8)
-# 聚合 5424 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
+# 自动生成 2026-12-19 08:59 (UTC+8)
+# 聚合 5421 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1656,20 +1656,6 @@ proxies:
   password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
   sni: tw2.jueduibupao.top
   skip-cert-verify: true
-- name: 🇭🇰[www.v2nodes.com] trojan-HK-...
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27120
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - name: 美国 041
   type: trojan
   network: ws
@@ -31617,6 +31603,35 @@ proxies:
     path: /
     headers:
       Host: d2pwbkmfr5lxa4.cloudfront.net
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (5)
+  server: 91.193.58.93
+  port: 80
+  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram🇨🇳+@WangCai2
+    headers:
+      Host: plain-darkness-90ea.259.workers.dev
+- type: vless
+  name: 🇺🇸_US美國丨yoyapai.com
+  server: 199.232.78.159
+  port: 443
+  uuid: 6e2e03e2-4f66-479a-a186-a34d66ca8c91
+  udp: true
+  tls: true
+  servername: ssl.fastly.com
+  sni: ssl.fastly.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER?ed=2053
+    headers:
+      Host: pan11.global.ssl.fastly.net
 proxy-groups:
 - name: 节点选择
   type: select
@@ -31763,8 +31778,6 @@ proxy-groups:
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
   - 🇹🇼 🇨🇳 台湾 | TWN
-  - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 美国 041
   - 美国 060
   - 乌克兰 017
@@ -33622,6 +33635,8 @@ proxy-groups:
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇺🇸_US美國丨yoyapai.com
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -33770,8 +33785,6 @@ proxy-groups:
   - 🇷🇺RU_1|3.2MB/s
   - 🇪🇪EE_1|2.2MB/s
   - 🇹🇼 🇨🇳 台湾 | TWN
-  - 🇭🇰[www.v2nodes.com] trojan-HK-...
-  - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 美国 041
   - 美国 060
   - 乌克兰 017
@@ -35629,6 +35642,8 @@ proxy-groups:
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 美國節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇺🇸_US美國丨yoyapai.com
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
