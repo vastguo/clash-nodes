@@ -15,7 +15,7 @@ TMP=/tmp/dnscollect_$DAY
 mkdir -p "$DIR"
 
 logread 2>/dev/null \
-  | sed -n 's/.*dnsmasq\[[0-9]*\]: query\[[A-Za-z0-9]*\] \([^ ]*\) from .*/\1/p' \
+  | sed -n 's/.*query\[[A-Za-z0-9]*\] \([^ ]*\) from .*/\1/p' \
   | sed 's/\.$//' \
   | grep -E '^[A-Za-z0-9._-]+\.[A-Za-z]{2,}$' \
   | sort -u > "$TMP.domains"
