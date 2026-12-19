@@ -1,0 +1,245 @@
+# router 2026-12-19 08:36 (UTC+8)
+# 60 nodes
+mixed-port: 7890
+redir-port: 7892
+allow-lan: true
+bind-address: '*'
+mode: rule
+log-level: warning
+ipv6: false
+find-process-mode: 'off'
+unified-delay: true
+tcp-concurrent: true
+external-controller: 0.0.0.0:9090
+secret: gmxixi9090
+geo-auto-update: false
+profile:
+  store-selected: true
+  store-fake-ip: false
+dns:
+  enable: true
+  listen: 0.0.0.0:1053
+  ipv6: false
+  enhanced-mode: redir-host
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - 180.76.76.76
+rule-providers:
+  cn:
+    type: file
+    behavior: ipcidr
+    path: /etc/mihomo/cn.yaml
+proxies:
+- name: TG-01 GB 322ms
+  type: ss
+  server: 82.153.62.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-02 DE 333ms
+  type: ss
+  server: 158.173.140.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-03 GB 346ms
+  type: ss
+  server: 82.153.62.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-04 GB 349ms
+  type: ss
+  server: 82.153.233.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-05 KR 353ms
+  type: trojan
+  server: 02a.seoulcitygovernment.com.ua
+  port: 2050
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  skip-cert-verify: true
+  sni: 45.32.28.232
+- name: TG-06 UA 366ms
+  type: ss
+  server: 188.191.111.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-07 AE 371ms
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-08 SG 372ms
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-09 AE 385ms
+  type: ss
+  server: 151.247.88.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-10 US 403ms
+  type: ss
+  server: 76.9.109.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-11 US 404ms
+  type: ss
+  server: 76.9.109.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-12 AE 426ms
+  type: ss
+  server: 151.242.31.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-13 TW 430ms
+  type: trojan
+  server: a04.taipeicitygovernment.com.ua
+  port: 3462
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  skip-cert-verify: true
+  sni: 45.32.28.232
+- name: TG-14 DE 430ms
+  type: ss
+  server: 64.204.147.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-15 GB 432ms
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-16 DE 432ms
+  type: ss
+  server: 64.204.147.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-17 US 433ms
+  type: ss
+  server: 158.173.6.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-18 CA 442ms
+  type: ss
+  server: 178.93.212.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-19 CA 442ms
+  type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-20 IT 451ms
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-21 IT 452ms
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-22 GB 467ms
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-23 US 483ms
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-24 US 485ms
+  type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-25 US 487ms
+  type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-26 DE 507ms
+  type: vless
+  server: 91.107.190.225
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+- name: TG-27 US 541ms
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-28 US 554ms
+  type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: TG-29 ES 617ms
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
