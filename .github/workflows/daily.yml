@@ -90,6 +90,14 @@ jobs:
               sel.append(p)
               have.add(p.get("name"))
               quota += 1
+          # 合并 TG 频道导出、国内实测筛过的节点（clash/tg.yaml），排在前面优先进路由器 60 条配额
+          try:
+              tg = (yaml.safe_load(open("clash/tg.yaml", encoding="utf-8")) or {}).get("proxies") or []
+          except Exception:
+              tg = []
+          if tg:
+              hs = {(p.get("server"), p.get("port")) for p in sel}
+              sel = [p for p in tg if (p.get("server"), p.get("port")) not in hs] + sel
           names = [p["name"] for p in sel]
           cfg = {"mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "warning",
                  "unified-delay": True, "tcp-concurrent": True,
