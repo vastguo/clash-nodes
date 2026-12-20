@@ -1,4 +1,4 @@
-# lite 2026-12-20 14:35 (UTC+8)
+# lite 2026-12-20 20:32 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1684,7 +1684,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 台湾|@ripaojiedian
+  name: 🇹🇼 🇨🇳 台湾 | TWN
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1701,38 +1701,13 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_6|1019KB/s
-  network: ws
-  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
-  port: 443
-  server: 104.16.72.70
-  skip-cert-verify: false
-  sni: unnes.ac.id.r3xxe.eu.cc
-  type: trojan
+- name: 🇯🇵 日本 | JPN
+  password: 66a215f0-173b-4d85-9951-fad8140f3c5c
+  port: 55530
+  server: dnsjp.85s.me
+  skip-cert-verify: true
+  type: anytls
   udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/49.0.2623.112 Safari/537.36
-    path: /au-mt
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇳🇱NL_8|1.1MB/s
-  network: ws
-  password: e7TTceggMwUMg+aFN:F4
-  port: 443
-  server: 188.114.97.0
-  skip-cert-verify: false
-  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.81 Safari/537.36
-    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
 - name: 美国 009
   type: trojan
   network: ws
@@ -4734,6 +4709,18 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: /assignment
+- name: 韩国 013
+  type: trojan
+  network: ws
+  server: 54.180.151.15
+  port: 443
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  sni: hhcm.hhxaf.cc.cd
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: hhcm.hhxaf.cc.cd
+    path: /
 - type: vmess
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 151.247.78.15
@@ -6634,10 +6621,9 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@confiig_hub #1'
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
+  - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇭🇰 香港|@ripaojiedian
-  - 🇺🇸US_6|1019KB/s
-  - 🇳🇱NL_8|1.1MB/s
+  - 🇯🇵 日本 | JPN
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -6914,6 +6900,7 @@ proxy-groups:
   - 欧洲 001
   - 美国 196
   - 美国 197
+  - 韩国 013
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com (2)
   - 🇺🇸 US美國
@@ -7190,10 +7177,9 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@confiig_hub #1'
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
+  - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇭🇰 香港|@ripaojiedian
-  - 🇺🇸US_6|1019KB/s
-  - 🇳🇱NL_8|1.1MB/s
+  - 🇯🇵 日本 | JPN
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -7470,6 +7456,7 @@ proxy-groups:
   - 欧洲 001
   - 美国 196
   - 美国 197
+  - 韩国 013
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com (2)
   - 🇺🇸 US美國
