@@ -1,4 +1,4 @@
-# lite 2026-12-20 08:26 (UTC+8)
+# lite 2026-12-20 14:35 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1472,16 +1472,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇩🇪15@exclavevpn
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
 - name: '@VPsave'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -1496,11 +1486,18 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '@canfingV2rayNG'
+- name: '@VPsave #1'
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
   skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: 🇰🇷247293 | ⚡️Telegram = t.me/S...
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: 🚹97@v2ray_configs_pools
@@ -1557,6 +1554,14 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
+- name: 🇰🇷247294 | ⚡️Telegram = t.me/S...
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-kr-003.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-kr-003.fastervpn.world
+  tls: false
+  type: hysteria2
 - name: 🩵+@Azarakhsh_Proxy+🩷
   obfs: salamander
   obfs-password: KevinZakarian
@@ -1609,14 +1614,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: ZdckBHkteo9SFxcbcz7dVPw1
-  port: 34433
-  server: sync.lvregina.top
-  skip-cert-verify: true
-  sni: sync.lvregina.top
-  tls: false
-  type: hysteria2
 - name: '@VPsave #2'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
@@ -1646,21 +1643,13 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.58.118.183
-  skip-cert-verify: false
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #2'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #3'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -1669,7 +1658,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #6'
+  name: '@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -1712,28 +1701,38 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- auth: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_1|2.2MB/s
-  network: grpc
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+- client-fingerprint: chrome
+  name: 🇺🇸US_6|1019KB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
   port: 443
-  server: 31.77.138.59
+  server: 104.16.72.70
   skip-cert-verify: false
-  sni: fl.global-cdn.org
+  sni: unnes.ac.id.r3xxe.eu.cc
   type: trojan
   udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/49.0.2623.112 Safari/537.36
+    path: /au-mt
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇳🇱NL_8|1.1MB/s
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/58.0.3029.81 Safari/537.36
+    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
 - name: 美国 009
   type: trojan
   network: ws
@@ -4723,6 +4722,18 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
+- name: 美国 197
+  type: trojan
+  network: ws
+  server: 104.16.174.117
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
 - type: vmess
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 151.247.78.15
@@ -6599,35 +6610,34 @@ proxy-groups:
   - 🇩🇪_DE_德国_IPV4
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🇩🇪15@exclavevpn
   - '@VPsave'
   - '@OutlineReleasedKey'
-  - '@canfingV2rayNG'
+  - '@VPsave #1'
+  - 🇰🇷247293 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
+  - 🇰🇷247294 | ⚡️Telegram = t.me/S...
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - '@OutlineReleasedKey #2'
   - '@VPsave #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇷🇺RU_1|3.2MB/s
-  - 🇪🇪EE_1|2.2MB/s
+  - 🇺🇸US_6|1019KB/s
+  - 🇳🇱NL_8|1.1MB/s
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -6903,6 +6913,7 @@ proxy-groups:
   - 美国 195
   - 欧洲 001
   - 美国 196
+  - 美国 197
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com (2)
   - 🇺🇸 US美國
@@ -7155,35 +7166,34 @@ proxy-groups:
   - 🇩🇪_DE_德国_IPV4
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🇩🇪15@exclavevpn
   - '@VPsave'
   - '@OutlineReleasedKey'
-  - '@canfingV2rayNG'
+  - '@VPsave #1'
+  - 🇰🇷247293 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
+  - 🇰🇷247294 | ⚡️Telegram = t.me/S...
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - '@OutlineReleasedKey #2'
   - '@VPsave #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇷🇺RU_1|3.2MB/s
-  - 🇪🇪EE_1|2.2MB/s
+  - 🇺🇸US_6|1019KB/s
+  - 🇳🇱NL_8|1.1MB/s
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -7459,6 +7469,7 @@ proxy-groups:
   - 美国 195
   - 欧洲 001
   - 美国 196
+  - 美国 197
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com (2)
   - 🇺🇸 US美國

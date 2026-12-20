@@ -1,5 +1,5 @@
-# 自动生成 2026-12-20 08:26 (UTC+8)
-# 聚合 5301 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
+# 自动生成 2026-12-20 14:35 (UTC+8)
+# 聚合 5321 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1274,16 +1274,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 🇩🇪15@exclavevpn
-  obfs: salamander
-  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
-  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
-  port: 443
-  server: hhhhh.apruxdomain.lol
-  skip-cert-verify: true
-  sni: hhhhh.apruxdomain.lol
-  tls: false
-  type: hysteria2
 - name: '@VPsave'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -1298,11 +1288,18 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: '@canfingV2rayNG'
+- name: '@VPsave #1'
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
   skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: 🇰🇷247293 | ⚡️Telegram = t.me/S...
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: 🚹97@v2ray_configs_pools
@@ -1357,6 +1354,14 @@ proxies:
   server: 38.207.136.9
   skip-cert-verify: true
   sni: jp.fuxe-source.top
+  tls: false
+  type: hysteria2
+- name: 🇰🇷247294 | ⚡️Telegram = t.me/S...
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-kr-003.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-kr-003.fastervpn.world
   tls: false
   type: hysteria2
 - name: 🩵+@Azarakhsh_Proxy+🩷
@@ -1451,14 +1456,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: ZdckBHkteo9SFxcbcz7dVPw1
-  port: 34433
-  server: sync.lvregina.top
-  skip-cert-verify: true
-  sni: sync.lvregina.top
-  tls: false
-  type: hysteria2
 - name: '@VPsave #2'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
@@ -1488,21 +1485,13 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: 31.58.118.183
-  skip-cert-verify: false
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #2'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #3'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -1511,7 +1500,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #6'
+  name: '@OutlineReleasedKey #4'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -1704,28 +1693,38 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- auth: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_1|2.2MB/s
-  network: grpc
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+- client-fingerprint: chrome
+  name: 🇺🇸US_6|1019KB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
   port: 443
-  server: 31.77.138.59
+  server: 104.16.72.70
   skip-cert-verify: false
-  sni: fl.global-cdn.org
+  sni: unnes.ac.id.r3xxe.eu.cc
   type: trojan
   udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/49.0.2623.112 Safari/537.36
+    path: /au-mt
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇳🇱NL_8|1.1MB/s
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/58.0.3029.81 Safari/537.36
+    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
 - name: 美国 009
   type: trojan
   network: ws
@@ -6698,8 +6697,62 @@ proxies:
   reality-opts:
     public-key: aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY
     short-id: ed516450fce897dd
-- name: 🇧🇪 比利时 | BEL
-  server: 82.152.192.78
+- name: 🇧🇪 比利时 | BEL 2
+  server: 188.191.111.47
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇧🇪 比利时 | BEL 3
+  server: 188.191.111.27
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇨🇭 瑞士 | CHE 2
+  server: 82.153.233.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: ProxyPool | 🇨🇭 瑞士 | CHE 3
+  server: 82.153.233.43
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇩🇪 德国 | DEU 7
+  server: 64.204.147.178
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6712,8 +6765,8 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: 🇧🇪 比利时 | BEL 4
-  server: 82.152.192.20
+- name: ProxyPool | 🇩🇪 德国 | DEU 8
+  server: 151.242.31.52
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6725,8 +6778,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇨🇦 加拿大 | CAN 3
-  server: 178.93.212.16
+- name: 🇪🇸 西班牙 | ESP
+  server: 151.247.78.34
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6738,9 +6791,9 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: ProxyPool | 🇩🇪 德国 | DEU 7
-  server: 57.129.76.128
-  port: 8443
+- name: ProxyPool | 🇪🇸 西班牙 | ESP 3
+  server: 93.177.115.16
+  port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
@@ -6748,49 +6801,10 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
+  servername: cloudflare.com
+  client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇩🇪 德国 | DEU 8
-  server: 151.242.31.106
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇩🇪 德国 | DEU 14
-  server: 82.153.62.134
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇪🇸 西班牙 | ESP 3
-  server: 93.177.115.97
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
 - name: 🇬🇧 英国 | GBR 2
   server: 185.122.130.25
   port: 52014
@@ -6805,8 +6819,8 @@ proxies:
   client-fingerprint: random
   network: tcp
   udp: true
-- name: ProxyPool | 🇬🇧 英国 | GBR 3
-  server: 185.122.130.16
+- name: 🇬🇧 英国 | GBR 3
+  server: 87.82.61.61
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6817,10 +6831,62 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+  network: tcp
+- name: ProxyPool | 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.43
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇳🇿 新西兰 | NZL
+  server: 151.241.36.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🇺🇸 美国 | USA
+  server: 173.232.182.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: ProxyPool | 🇺🇸 美国 | USA 5
+  server: 40.27.216.52
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
   network: tcp
   udp: true
-- name: ProxyPool | 🇮🇹 意大利 | ITA
-  server: 185.164.175.70
+- name: 🇺🇸 美国 | USA 10
+  server: 173.232.182.7
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6832,9 +6898,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-  udp: true
-- name: 🇷🇸 塞尔维亚 | SRB
-  server: 87.86.210.16
+- name: 🇺🇸 美国 | USA 12
+  server: 76.9.109.52
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -6846,47 +6911,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: ProxyPool | 🇸🇪 瑞典 | SWE
-  server: 151.247.88.70
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇺🇸 美国 | USA 4
-  server: 82.153.62.161
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🇺🇸 美国 | USA 7
-  server: 68.67.199.34
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇺🇸 美国 | USA 9
+- name: 🇺🇸 美国 | USA 16
   server: 40.27.216.25
   port: 52014
   type: vless
@@ -30789,25 +30814,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: ov-france1.09vpn.com
-- name: 🇸🇬SG_226|272KB/s|B004-260618 [5fc2b60205e4]
-  client-fingerprint: chrome
-  network: ws
-  port: 627
-  server: 142.91.101.39
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: e0349148-dff8-47ef-a359-1453bca33b5b
-  ws-opts:
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; de-DE) AppleWebKit/534.17
-        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
 proxy-groups:
 - name: 节点选择
   type: select
@@ -30910,16 +30916,17 @@ proxy-groups:
   - 🇩🇪_DE_德国_IPV4
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🇩🇪15@exclavevpn
   - '@VPsave'
   - '@OutlineReleasedKey'
-  - '@canfingV2rayNG'
+  - '@VPsave #1'
+  - 🇰🇷247293 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
+  - 🇰🇷247294 | ⚡️Telegram = t.me/S...
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
@@ -30929,14 +30936,12 @@ proxy-groups:
   - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
-  - '@OutlineReleasedKey #2'
   - '@VPsave #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
@@ -30956,8 +30961,8 @@ proxy-groups:
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇷🇺RU_1|3.2MB/s
-  - 🇪🇪EE_1|2.2MB/s
+  - 🇺🇸US_6|1019KB/s
+  - 🇳🇱NL_8|1.1MB/s
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -31382,21 +31387,23 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (2)#2
   - 罗马尼亚(mibei77.com 米贝节点分享)#2
   - 爱尔兰(mibei77.com 米贝节点分享)
-  - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL 4
-  - 🇨🇦 加拿大 | CAN 3
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 14
-  - 🇪🇸 西班牙 | ESP 3
+  - 🇧🇪 比利时 | BEL 2
+  - 🇧🇪 比利时 | BEL 3
+  - 🇨🇭 瑞士 | CHE 2
+  - ProxyPool | 🇨🇭 瑞士 | CHE 3
+  - 🇩🇪 德国 | DEU 7
+  - ProxyPool | 🇩🇪 德国 | DEU 8
+  - 🇪🇸 西班牙 | ESP
+  - ProxyPool | 🇪🇸 西班牙 | ESP 3
   - 🇬🇧 英国 | GBR 2
-  - ProxyPool | 🇬🇧 英国 | GBR 3
-  - ProxyPool | 🇮🇹 意大利 | ITA
-  - 🇷🇸 塞尔维亚 | SRB
-  - ProxyPool | 🇸🇪 瑞典 | SWE
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
+  - 🇬🇧 英国 | GBR 3
+  - ProxyPool | 🇮🇹 意大利 | ITA 4
+  - 🇳🇿 新西兰 | NZL
+  - 🇺🇸 美国 | USA
+  - ProxyPool | 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 12
+  - 🇺🇸 美国 | USA 16
   - 🇯🇵 日本3|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
   - 🇯🇵 日本4|@ripaojiedian
@@ -32812,7 +32819,6 @@ proxy-groups:
   - 🇺🇸US_97|1.1MB/s|M003-260806 [5dbcb0c4b05a]
   - 🇬🇧GB_10|128KB/s|M003-260806 [5dc9a1ba7f18]
   - 🇫🇷FR_89|296KB/s|B007-260618 [5f3bcea13547]
-  - 🇸🇬SG_226|272KB/s|B004-260618 [5fc2b60205e4]
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -32917,16 +32923,17 @@ proxy-groups:
   - 🇩🇪_DE_德国_IPV4
   - 🇸🇬 16@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🇩🇪15@exclavevpn
   - '@VPsave'
   - '@OutlineReleasedKey'
-  - '@canfingV2rayNG'
+  - '@VPsave #1'
+  - 🇰🇷247293 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - '@appsooner کانال تلگرام 🕊️'
   - 🚹100@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
+  - 🇰🇷247294 | ⚡️Telegram = t.me/S...
   - 🩵+@Azarakhsh_Proxy+🩷
   - 🔰 @prrofile_purple (تلگرام)
   - '@prrofile_purple | ViP ⚡'
@@ -32936,14 +32943,12 @@ proxy-groups:
   - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
-  - '@OutlineReleasedKey #2'
   - '@VPsave #2'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
   - '@confiig_hub #1'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
@@ -32963,8 +32968,8 @@ proxy-groups:
   - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇷🇺RU_1|3.2MB/s
-  - 🇪🇪EE_1|2.2MB/s
+  - 🇺🇸US_6|1019KB/s
+  - 🇳🇱NL_8|1.1MB/s
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -33389,21 +33394,23 @@ proxy-groups:
   - DE德国(mibei77.com 米贝节点分享) (2)#2
   - 罗马尼亚(mibei77.com 米贝节点分享)#2
   - 爱尔兰(mibei77.com 米贝节点分享)
-  - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL 4
-  - 🇨🇦 加拿大 | CAN 3
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 14
-  - 🇪🇸 西班牙 | ESP 3
+  - 🇧🇪 比利时 | BEL 2
+  - 🇧🇪 比利时 | BEL 3
+  - 🇨🇭 瑞士 | CHE 2
+  - ProxyPool | 🇨🇭 瑞士 | CHE 3
+  - 🇩🇪 德国 | DEU 7
+  - ProxyPool | 🇩🇪 德国 | DEU 8
+  - 🇪🇸 西班牙 | ESP
+  - ProxyPool | 🇪🇸 西班牙 | ESP 3
   - 🇬🇧 英国 | GBR 2
-  - ProxyPool | 🇬🇧 英国 | GBR 3
-  - ProxyPool | 🇮🇹 意大利 | ITA
-  - 🇷🇸 塞尔维亚 | SRB
-  - ProxyPool | 🇸🇪 瑞典 | SWE
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 9
+  - 🇬🇧 英国 | GBR 3
+  - ProxyPool | 🇮🇹 意大利 | ITA 4
+  - 🇳🇿 新西兰 | NZL
+  - 🇺🇸 美国 | USA
+  - ProxyPool | 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 12
+  - 🇺🇸 美国 | USA 16
   - 🇯🇵 日本3|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
   - 🇯🇵 日本4|@ripaojiedian
@@ -34819,7 +34826,6 @@ proxy-groups:
   - 🇺🇸US_97|1.1MB/s|M003-260806 [5dbcb0c4b05a]
   - 🇬🇧GB_10|128KB/s|M003-260806 [5dc9a1ba7f18]
   - 🇫🇷FR_89|296KB/s|B007-260618 [5f3bcea13547]
-  - 🇸🇬SG_226|272KB/s|B004-260618 [5fc2b60205e4]
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
