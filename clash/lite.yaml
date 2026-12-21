@@ -1,4 +1,4 @@
-# lite 2026-12-21 15:00 (UTC+8)
+# lite 2026-12-21 20:44 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1568,9 +1568,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: 🔰 @prrofile_purple (تلگرام)
+- name: '@vmesskhodam'
   obfs: salamander
   obfs-password: jf1hn2edhv06cp6p
   password: StableInternet
@@ -1665,7 +1663,7 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: 🇹🇼 台湾3|@ripaojiedian
+- name: 🇹🇼TW_1|2.4MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1689,32 +1687,6 @@ proxies:
   server: 56481.df6h451rh.xin
   skip-cert-verify: true
   sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- auth: vn6ur865fuguzrhm
-  name: 🇯🇵 日本 | JPN
-  obfs: salamander
-  obfs-password: bstvav34c52yyiry
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
-  skip-cert-verify: true
-  type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  name: 🇹🇼 🇨🇳 台湾 | TWN
-  password: 06def026-5c0e-4161-b983-54c1d700964b
-  port: 27456
-  server: taiji.lol
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇻🇳 越南 | VNM
-  password: 1a265b66-318b-45dc-abc5-7d876c7d6cf1
-  port: 12344
-  server: see.dongliyun.click
-  skip-cert-verify: true
   type: anytls
   udp: true
 - name: 香港1|@ripaojiedian
@@ -1767,6 +1739,53 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
         Gecko) Chrome/26.0.1410.64 Safari/537.31
     path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
+- name: 🇩🇪 德国 | DEU 11
+  server: 2.26.178.42
+  port: 8443
+  type: hysteria2
+  password: 4a82826f-1721-4d9c-b654-2515983ee729
+  auth: 4a82826f-1721-4d9c-b654-2515983ee729
+  sni: dehys.federal-usa.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 🇯🇵 日本 | JPN
+  server: taiji.lol
+  port: 51299
+  type: anytls
+  password: 1aec6745-e793-4326-9b0a-486175a8adb8
+  udp: true
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+- name: 🇯🇵 日本 | JPN 2
+  server: taiji.lol
+  port: 11987
+  type: anytls
+  password: 06def026-5c0e-4161-b983-54c1d700964b
+  udp: true
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+- name: ProxyPool | 🇺🇸 美国 | USA 2
+  server: taiji.lol
+  port: 53044
+  type: anytls
+  password: 1aec6745-e793-4326-9b0a-486175a8adb8
+  udp: true
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+- name: ProxyPool | 🇺🇸 美国 | USA 4
+  server: see.dongliyun.click
+  port: 26558
+  type: anytls
+  password: df63cdeb-953c-48ee-acb6-9b090e9f19d0
+  udp: true
+  skip-cert-verify: true
 - name: 美国 047
   type: trojan
   network: ws
@@ -4719,31 +4738,6 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: 欧洲 001
-  type: trojan
-  network: ws
-  server: 141.101.90.101
-  port: 443
-  password: humanity
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  client-fingerprint: ios
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: 美国 234
-  type: trojan
-  network: ws
-  server: 159.223.41.212
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  sni: tjsp.hhxaf.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: tjsp.hhxaf.cc.cd
-    path: /
 - type: vmess
   name: 🇺🇸US美国丨yoyapai.com
   server: 158.173.4.208
@@ -6630,7 +6624,7 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
-  - 🔰 @prrofile_purple (تلگرام)
+  - '@vmesskhodam'
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -6640,16 +6634,18 @@ proxy-groups:
   - '@OutlineReleasedKey #1'
   - '@OutlineReleasedKey #2'
   - '@confiig_hub #1'
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|2.4MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇯🇵 日本 | JPN
-  - 🇹🇼 🇨🇳 台湾 | TWN
-  - 🇻🇳 越南 | VNM
   - 香港1|@ripaojiedian
   - 韩国|@ripaojiedian
   - 🇺🇸US_10|1.1MB/s
   - 🇳🇱NL_7|1.3MB/s
+  - 🇩🇪 德国 | DEU 11
+  - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN 2
+  - ProxyPool | 🇺🇸 美国 | USA 2
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 美国 047
   - 乌克兰 013
   - 其他 016
@@ -6922,8 +6918,6 @@ proxy-groups:
   - 美国 231
   - 美国 232
   - 美国 233
-  - 欧洲 001
-  - 美国 234
   - 🇺🇸US美国丨yoyapai.com
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
@@ -7186,7 +7180,7 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
-  - 🔰 @prrofile_purple (تلگرام)
+  - '@vmesskhodam'
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -7196,16 +7190,18 @@ proxy-groups:
   - '@OutlineReleasedKey #1'
   - '@OutlineReleasedKey #2'
   - '@confiig_hub #1'
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|2.4MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
-  - 🇯🇵 日本 | JPN
-  - 🇹🇼 🇨🇳 台湾 | TWN
-  - 🇻🇳 越南 | VNM
   - 香港1|@ripaojiedian
   - 韩国|@ripaojiedian
   - 🇺🇸US_10|1.1MB/s
   - 🇳🇱NL_7|1.3MB/s
+  - 🇩🇪 德国 | DEU 11
+  - 🇯🇵 日本 | JPN
+  - 🇯🇵 日本 | JPN 2
+  - ProxyPool | 🇺🇸 美国 | USA 2
+  - ProxyPool | 🇺🇸 美国 | USA 4
   - 美国 047
   - 乌克兰 013
   - 其他 016
@@ -7478,8 +7474,6 @@ proxy-groups:
   - 美国 231
   - 美国 232
   - 美国 233
-  - 欧洲 001
-  - 美国 234
   - 🇺🇸US美国丨yoyapai.com
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
