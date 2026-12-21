@@ -1,5 +1,5 @@
-# 自动生成 2026-12-21 08:44 (UTC+8)
-# 聚合 5732 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
+# 自动生成 2026-12-21 15:00 (UTC+8)
+# 聚合 5729 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1709,22 +1709,56 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-- name: 🇭🇰 香港1|@ripaojiedian
-  server: f01.fzvip1.com
+- name: 香港1|@ripaojiedian
+  network: tcp
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
-  type: trojan
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇰🇷 韩国|@ripaojiedian
   server: f01.fzvip1.com
-  port: 27190
-  type: trojan
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  sni: www.biliimg.com
   skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
+- name: 韩国|@ripaojiedian
+  network: tcp
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_10|1.1MB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
+  port: 443
+  server: 185.18.250.252
+  skip-cert-verify: false
+  sni: unnes.ac.id.r3xxe.eu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /au-mt
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇳🇱NL_7|1.3MB/s
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like
+        Gecko) Chrome/26.0.1410.64 Safari/537.31
+    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
 - name: 美国 047
   type: trojan
   network: ws
@@ -30683,62 +30717,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: v2ray1.dozapp.xyz
-- name: 🇺🇸US_1495|3.1MB/s|M003-260806 [4e05ed47dcad]
-  client-fingerprint: chrome
-  network: ws
-  port: 2053
-  server: 162.159.236.176
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: dfdgxdf.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: dfdgxdf.pages.dev
-- name: 🇰🇿KZ_2|296KB/s|M003-260806 [4fc34634ed71]
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  network: xhttp
-  port: 443
-  server: 138.249.18.115
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 17729394-3976-4dbb-afc9-4939d4d4fabf
-  xhttp-opts:
-    headers:
-      Accept: application/json
-      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
-      Cache-Control: no-cache
-      Pragma: no-cache
-    mode: packet-up
-    path: /sync/v2/
-    reuse-settings:
-      c-max-reuse-times: '8'
-      h-keep-alive-period: 30
-      max-concurrency: '2'
-      max-connections: '0'
-    seq-placement: query
-    session-placement: query
-    uplink-data-placement: body
-    uplink-http-method: POST
-    x-padding-bytes: 300-1500
-    x-padding-method: tokenish
-    x-padding-obfs-mode: false
-    x-padding-placement: queryInHeader
-  xudp: true
-  packet-encoding: xudp
-  servername: sea.eidoslab.cc
 proxy-groups:
 - name: 节点选择
   type: select
@@ -30886,8 +30864,10 @@ proxy-groups:
   - 🇯🇵 日本 | JPN
   - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇻🇳 越南 | VNM
-  - 🇭🇰 香港1|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
+  - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
+  - 🇺🇸US_10|1.1MB/s
+  - 🇳🇱NL_7|1.3MB/s
   - 美国 047
   - 乌克兰 013
   - 其他 016
@@ -32742,8 +32722,6 @@ proxy-groups:
   - ❓Other_28|228KB/s|B006-260618 [4bd68433061e]
   - 🇺🇸US_1456|391KB/s|B004-260618 [4bffa58521f4]
   - 🇺🇸US_1476|120KB/s|K001-260618 [4cb1498d4ca4]
-  - 🇺🇸US_1495|3.1MB/s|M003-260806 [4e05ed47dcad]
-  - 🇰🇿KZ_2|296KB/s|M003-260806 [4fc34634ed71]
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -32893,8 +32871,10 @@ proxy-groups:
   - 🇯🇵 日本 | JPN
   - 🇹🇼 🇨🇳 台湾 | TWN
   - 🇻🇳 越南 | VNM
-  - 🇭🇰 香港1|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
+  - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
+  - 🇺🇸US_10|1.1MB/s
+  - 🇳🇱NL_7|1.3MB/s
   - 美国 047
   - 乌克兰 013
   - 其他 016
@@ -34749,8 +34729,6 @@ proxy-groups:
   - ❓Other_28|228KB/s|B006-260618 [4bd68433061e]
   - 🇺🇸US_1456|391KB/s|B004-260618 [4bffa58521f4]
   - 🇺🇸US_1476|120KB/s|K001-260618 [4cb1498d4ca4]
-  - 🇺🇸US_1495|3.1MB/s|M003-260806 [4e05ed47dcad]
-  - 🇰🇿KZ_2|296KB/s|M003-260806 [4fc34634ed71]
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
