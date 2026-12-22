@@ -1,5 +1,5 @@
-# 自动生成 2026-12-22 08:37 (UTC+8)
-# 聚合 5714 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
+# 自动生成 2026-12-22 14:46 (UTC+8)
+# 聚合 5725 条 -> 全量输出 2000 条（未按海外视角筛选，请在手机端测速挑选）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1766,6 +1766,62 @@ proxies:
   password: a1af96a453698e684a4837a5112cb1b2
   auth: a1af96a453698e684a4837a5112cb1b2
   skip-cert-verify: true
+- name: '🇧🇷 巴西 | BRA #1'
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇫🇷 法国 | FRA #1'
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇭🇰 香港 | HKG #1'
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇮🇳 印度 | IND #1'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇮🇹 意大利 | ITA #1'
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇵🇱 波兰 | POL #1'
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇺🇦 乌克兰 | UKR #1'
+  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - name: 美国 034
   type: trojan
   network: ws
@@ -29845,124 +29901,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: 🇺🇸US_1159|713KB/s|B004-260618 [c0bb797c8d10]
-  network: ws
-  port: 8080
-  server: 104.18.109.147
-  sub_tag: B004-260618
-  type: vless
-  udp: true
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /Telegram-XV2ry2
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2048
-  xudp: true
-  packet-encoding: xudp
-- name: 🇸🇬SG_46|431KB/s|M003-260806 [c226adffebce]
-  alterId: 0
-  cipher: auto
-  network: ws
-  port: 54327
-  server: 8.222.172.146
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: 8.222.172.146
-    path: /pages
-  xudp: true
-  packet-encoding: xudp
-  servername: 8.222.172.146
-- name: 🇺🇸US_1132|2.4MB/s|B004-260618 [c24898b3a941]
-  client-fingerprint: edge
-  network: ws
-  port: 2096
-  server: 104.20.30.179
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: ahmad99hoseini.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-  servername: ahmad99hoseini.pages.dev
-- name: 🇩🇪DE_451|498KB/s|C001-260618 [c296b3f2b046]
-  alterId: 0
-  cipher: auto
-  port: 1270
-  server: 82.153.62.144
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇦🇺AU_20|480KB/s|A004-260618 [c38ba6e91c5d]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 158.173.18.208
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_1181|307KB/s|B004-260618 [c3f13c3b6703]
-  client-fingerprint: chrome
-  network: ws
-  port: 1916
-  server: 172.105.241.119
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3c51ed3f-8221-4cb1-9aaf-0d7542411695
-  ws-opts:
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /@Marisa_kristifp=chrome
-  xudp: true
-  packet-encoding: xudp
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: 🇸🇬SG_115|475KB/s|A004-260618 [c40f5b485bab]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 178.83.114.89
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 proxy-groups:
 - name: 节点选择
   type: select
@@ -30120,6 +30058,13 @@ proxy-groups:
   - 🇳🇴 挪威 | NOR
   - 🇹🇷 土耳其 | TUR
   - 🇺🇸 美国 | USA 2
+  - '🇧🇷 巴西 | BRA #1'
+  - '🇫🇷 法国 | FRA #1'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇮🇳 印度 | IND #1'
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇵🇱 波兰 | POL #1'
+  - '🇺🇦 乌克兰 | UKR #1'
   - 美国 034
   - 乌克兰 004
   - 其他 016
@@ -31961,13 +31906,6 @@ proxy-groups:
   - 🇺🇸US_1173|629KB/s|B004-260618 [c02b068e1632]
   - 🇸🇬SG_155|399KB/s|M003-260806 [c05b78686b95]
   - 🇫🇷FR_108|348KB/s|B004-260618 [c0a2679975b7]
-  - 🇺🇸US_1159|713KB/s|B004-260618 [c0bb797c8d10]
-  - 🇸🇬SG_46|431KB/s|M003-260806 [c226adffebce]
-  - 🇺🇸US_1132|2.4MB/s|B004-260618 [c24898b3a941]
-  - 🇩🇪DE_451|498KB/s|C001-260618 [c296b3f2b046]
-  - 🇦🇺AU_20|480KB/s|A004-260618 [c38ba6e91c5d]
-  - 🇺🇸US_1181|307KB/s|B004-260618 [c3f13c3b6703]
-  - 🇸🇬SG_115|475KB/s|A004-260618 [c40f5b485bab]
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -32127,6 +32065,13 @@ proxy-groups:
   - 🇳🇴 挪威 | NOR
   - 🇹🇷 土耳其 | TUR
   - 🇺🇸 美国 | USA 2
+  - '🇧🇷 巴西 | BRA #1'
+  - '🇫🇷 法国 | FRA #1'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇮🇳 印度 | IND #1'
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇵🇱 波兰 | POL #1'
+  - '🇺🇦 乌克兰 | UKR #1'
   - 美国 034
   - 乌克兰 004
   - 其他 016
@@ -33968,13 +33913,6 @@ proxy-groups:
   - 🇺🇸US_1173|629KB/s|B004-260618 [c02b068e1632]
   - 🇸🇬SG_155|399KB/s|M003-260806 [c05b78686b95]
   - 🇫🇷FR_108|348KB/s|B004-260618 [c0a2679975b7]
-  - 🇺🇸US_1159|713KB/s|B004-260618 [c0bb797c8d10]
-  - 🇸🇬SG_46|431KB/s|M003-260806 [c226adffebce]
-  - 🇺🇸US_1132|2.4MB/s|B004-260618 [c24898b3a941]
-  - 🇩🇪DE_451|498KB/s|C001-260618 [c296b3f2b046]
-  - 🇦🇺AU_20|480KB/s|A004-260618 [c38ba6e91c5d]
-  - 🇺🇸US_1181|307KB/s|B004-260618 [c3f13c3b6703]
-  - 🇸🇬SG_115|475KB/s|A004-260618 [c40f5b485bab]
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
