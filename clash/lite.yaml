@@ -1,4 +1,4 @@
-# lite 2026-12-23 02:35 (UTC+8)
+# lite 2026-12-23 08:34 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1288,6 +1288,17 @@ proxies:
   server: 91.211.27.231
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  name: 🇷🇺248987 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: '1798449136'
+  port: 443
+  server: 84.38.185.57
+  sni: us3.lumacache.com
+  tls: false
+  type: hysteria2
 - name: 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
@@ -1298,14 +1309,13 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  auth: 55sr4jfcmwvaddh4
-  name: 🇩🇪 德国 | DEU 13
+  name: '@meliproxyy'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
   port: 27822
   server: dl.shayanshopsoftnew.ir
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
@@ -1387,13 +1397,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🇺🇸US-🚀@VPNine1
-  password: a1af96a453698e684a4837a5112cb1b2
-  port: 443
-  server: 129.153.220.80
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
 - name: '@VPsave #1'
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
@@ -1401,16 +1404,6 @@ proxies:
   port: 443
   server: 48.102.166.185
   skip-cert-verify: false
-  tls: false
-  type: hysteria2
-- name: '@ConfigV2RayNG'
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-  password: b42d90fa667942aebc734d60
-  port: 20000
-  server: 159.13.55.48
-  skip-cert-verify: false
-  sni: hy2-au2.whuiy.xyz
   tls: false
   type: hysteria2
 - name: '@KAFING_2'
@@ -1452,9 +1445,17 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
+- name: '🇫🇷 法国 | FRA #1'
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -1471,7 +1472,7 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+- name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1525,39 +1526,50 @@ proxies:
   skip-cert-verify: true
   type: anytls
   udp: true
-- name: '🇧🇷 巴西 | BRA #1'
-  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
-  port: 55619
-  server: 152.175.12.244
+- alpn:
+  - h3
+  auth: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  name: 🇨🇿 捷克 | CZE
+  password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  port: 25002
+  server: dad711b3142c029c8dafed1a.excloud.fun
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- name: 🇩🇪 德国 | DEU 11
-  server: 157.180.7.55
-  port: 25285
+  sni: dad711b3142c029c8dafed1a.excloud.fun
   type: hysteria2
-  password: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
-  auth: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
-  sni: www.bing.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇯🇵 日本 | JPN
-  server: sclass-c2.catcat321.com
-  port: 20003
-  type: trojan
+- name: '🇩🇪 德国 | DEU #2'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
-  skip-cert-verify: true
+  type: trojan
   udp: true
-- name: 🇺🇸 美国 | USA
-  server: noded13.gykisjdcth.top
+- alpn:
+  - h3
+  auth: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  name: 🇩🇪 德国 | DEU 9
+  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  port: 443
+  server: 92.42.102.225
+  skip-cert-verify: true
+  sni: fn.acekai.ru
+  type: hysteria2
+- name: 🇺🇸 美国 | USA 10
+  password: c04f2d81-255f-454f-a27e-d5e671b9a807
   port: 10022
-  type: anytls
-  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
-  udp: true
-  sni: noded13.gykisjdcth.top
+  server: noded14.gykisjdcth.top
   skip-cert-verify: true
+  sni: noded14.gykisjdcth.top
+  type: anytls
+  udp: true
+- name: 🇺🇸 美国 | USA 15
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  port: 10022
+  server: noded13.gykisjdcth.top
+  skip-cert-verify: true
+  sni: noded13.gykisjdcth.top
+  type: anytls
+  udp: true
 - name: 美国 009
   type: trojan
   network: ws
@@ -4673,18 +4685,6 @@ proxies:
   password: 7e70223b-f331-41d5-9313-02b8d2df2885
   skip-cert-verify: true
   sni: d.usj1.cat.bilibili.com
-- name: 美国 202
-  type: trojan
-  network: ws
-  server: 104.18.152.229
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
 - name: 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   alterId: 0
   cipher: auto
@@ -6544,8 +6544,9 @@ proxy-groups:
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@VPsave'
   - '@OutlineReleasedKey'
+  - 🇷🇺248987 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
-  - 🇩🇪 德国 | DEU 13
+  - '@meliproxyy'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
@@ -6554,25 +6555,25 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - 🇺🇸US-🚀@VPNine1
   - '@VPsave #1'
-  - '@ConfigV2RayNG'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
   - '@confiig_hub #1'
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷 法国 | FRA #1'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰HK_1|1.1MB/s
   - 香港1|@ripaojiedian
   - 韩国|@ripaojiedian
   - 🇯🇵JP_1|1.5MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 11
-  - 🇯🇵 日本 | JPN
-  - 🇺🇸 美国 | USA
+  - 🇨🇿 捷克 | CZE
+  - '🇩🇪 德国 | DEU #2'
+  - 🇩🇪 德国 | DEU 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 15
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -6863,7 +6864,6 @@ proxy-groups:
   - 美国 200
   - 伊朗 052
   - 美国 201
-  - 美国 202
   - 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_1994|1.9MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_329|1.2MB/s|A004-260618 [018ad9b70ff7]
@@ -7100,8 +7100,9 @@ proxy-groups:
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@VPsave'
   - '@OutlineReleasedKey'
+  - 🇷🇺248987 | ⚡️Telegram = t.me/S...
   - 🚹97@v2ray_configs_pools
-  - 🇩🇪 德国 | DEU 13
+  - '@meliproxyy'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
@@ -7110,25 +7111,25 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - 🇺🇸US-🚀@VPNine1
   - '@VPsave #1'
-  - '@ConfigV2RayNG'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
   - '@confiig_hub #1'
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷 法国 | FRA #1'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇹🇼 🇨🇳 台湾 | TWN 2
+  - 🇹🇼 台湾3|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇭🇰HK_1|1.1MB/s
   - 香港1|@ripaojiedian
   - 韩国|@ripaojiedian
   - 🇯🇵JP_1|1.5MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 11
-  - 🇯🇵 日本 | JPN
-  - 🇺🇸 美国 | USA
+  - 🇨🇿 捷克 | CZE
+  - '🇩🇪 德国 | DEU #2'
+  - 🇩🇪 德国 | DEU 9
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 15
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -7419,7 +7420,6 @@ proxy-groups:
   - 美国 200
   - 伊朗 052
   - 美国 201
-  - 美国 202
   - 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_1994|1.9MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_329|1.2MB/s|A004-260618 [018ad9b70ff7]
