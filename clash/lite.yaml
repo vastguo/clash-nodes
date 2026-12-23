@@ -1,4 +1,4 @@
-# lite 2026-12-23 08:34 (UTC+8)
+# lite 2026-12-23 14:45 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -376,6 +376,365 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: anytls
+  name: 🇭🇰HK香港丨yoyapai.com
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+- type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com (2)
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
+- type: trojan
+  name: 🇫🇷FR法国丨yoyapai.com
+  server: 104.18.152.152
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com
+  server: 104.18.152.50
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com (2)
+  server: 104.18.152.77
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: ❓未知丨yoyapai.com (4)
+  server: 104.18.152.108
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇺🇸US美國丨yoyapai.com
+  server: 104.16.174.22
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: //assignment
+- type: trojan
+  name: 🇺🇸US美国丨yoyapai.com
+  server: 104.16.174.6
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 美國丨yoyapai.com
+  server: www.ignitelimit.com
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: FR法国丨yoyapai.com
+  server: 104.16.174.36
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (5)
+  server: 104.18.152.225
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  server: 104.18.152.219
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇹🇷TR土耳其丨yoyapai.com (2)
+  server: 86.38.214.205
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (8)
+  server: 104.18.152.140
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (9)
+  server: 104.16.174.44
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (10)
+  server: 104.18.152.204
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (11)
+  server: 104.16.174.117
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com (3)
+  server: www.speedtest.org
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com (4)
+  server: 104.26.15.137
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇮🇷IR伊朗丨yoyapai.com
+  server: 2.144.21.112
+  port: 40443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 美國丨yoyapai.com (2)
+  server: blackshadow.dpdns.org
+  port: 443
+  password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  servername: blackshadow.dpdns.org
+  sni: blackshadow.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /195.123.218.174-443
+    headers:
+      Host: blackshadow.dpdns.org
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (12)
+  server: 104.18.152.208
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (13)
+  server: 104.18.152.133
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇭🇰HK香港丨yoyapai.com (9)
+  server: sclass-00.catcat321.com
+  port: 20103
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- type: anytls
+  name: 🇭🇰HK香港丨yoyapai.com (10)
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: anytls
+  name: 🇹🇼TW台湾丨yoyapai.com (3)
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: false
 - name: 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
   client-fingerprint: chrome
   password: UX82473651
@@ -908,365 +1267,6 @@ proxies:
   network: ws
   ws-opts:
     path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
-- type: trojan
-  name: 🇫🇷FR法国丨yoyapai.com
-  server: 104.18.152.152
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇫🇷FR法國丨yoyapai.com
-  server: 104.18.152.50
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇫🇷FR法國丨yoyapai.com (2)
-  server: 104.18.152.77
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: ❓未知丨yoyapai.com (41)
-  server: 104.18.152.108
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇺🇸US美國丨yoyapai.com
-  server: 104.16.174.22
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: //assignment
-- type: trojan
-  name: 🇺🇸US美国丨yoyapai.com (2)
-  server: 104.16.174.6
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 美國丨yoyapai.com
-  server: www.ignitelimit.com
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: FR法国丨yoyapai.com
-  server: 104.16.174.36
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (5)
-  server: 104.18.152.225
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (6)
-  server: 104.18.152.219
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇹🇷TR土耳其丨yoyapai.com
-  server: 86.38.214.205
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (8)
-  server: 104.18.152.140
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (9)
-  server: 104.16.174.44
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (10)
-  server: 104.18.152.204
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (11)
-  server: 104.16.174.117
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 🇫🇷FR法國丨yoyapai.com (3)
-  server: www.speedtest.org
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇫🇷FR法國丨yoyapai.com (4)
-  server: 104.26.15.137
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇮🇷IR伊朗丨yoyapai.com
-  server: 2.144.21.112
-  port: 40443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.ignitelimit.com
-- type: trojan
-  name: 美國丨yoyapai.com (2)
-  server: blackshadow.dpdns.org
-  port: 443
-  password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  servername: blackshadow.dpdns.org
-  sni: blackshadow.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /195.123.218.174-443
-    headers:
-      Host: blackshadow.dpdns.org
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (12)
-  server: 104.18.152.208
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (13)
-  server: 104.18.152.133
-  port: 443
-  password: humanity
-  udp: true
-  tls: true
-  servername: www.ignitelimit.com
-  sni: www.ignitelimit.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assignment
-- type: trojan
-  name: 🇭🇰HK香港丨yoyapai.com (7)
-  server: sclass-00.catcat321.com
-  port: 20103
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  udp: true
-  tls: true
-  servername: hk.catxstar.com
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- type: anytls
-  name: 🇭🇰HK香港丨yoyapai.com (8)
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- type: anytls
-  name: 🇭🇰HK香港丨yoyapai.com (9)
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: false
-- type: anytls
-  name: 🇹🇼TW台湾丨yoyapai.com
-  server: a54ge.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- type: anytls
-  name: 🇹🇼TW台湾丨yoyapai.com (2)
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: false
-- type: anytls
-  name: 🇹🇼TW台湾丨yoyapai.com (3)
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
-  skip-cert-verify: false
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -1569,6 +1569,15 @@ proxies:
   skip-cert-verify: true
   sni: noded13.gykisjdcth.top
   type: anytls
+  udp: true
+- name: 香港|@ripaojiedian
+  network: tcp
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
+  port: 36778
+  server: 177.2.20.83
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: trojan
   udp: true
 - name: 美国 009
   type: trojan
@@ -4677,14 +4686,153 @@ proxies:
   password: 4f4d1167-ef14-4304-9bce-0740472503ef
   skip-cert-verify: true
   sni: de.01.naiun.bilibili.com
-- name: 美国 201
-  type: trojan
-  network: tcp
-  server: d1.catcat321.com
-  port: 44304
-  password: 7e70223b-f331-41d5-9313-02b8d2df2885
-  skip-cert-verify: true
-  sni: d.usj1.cat.bilibili.com
+- type: vmess
+  name: 🇺🇸US美国
+  server: 158.173.6.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: 🇮🇹IT意大利
+  server: 202.50.253.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: 🇨🇦CA加拿大
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: 🇺🇸US美国 (2)
+  server: 76.9.109.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: 🇺🇸 US美國
+  server: cindy52.ceoiii.com
+  port: 36803
+  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: ajax.microsoft.com
+- type: vmess
+  name: 🇲🇽 墨西哥
+  server: cindy50.ceoiii.com
+  port: 36801
+  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: ajax.microsoft.com
+- type: vmess
+  name: 🇸🇬 SG新加坡
+  server: 2001:bc8:32d7:225::3
+  port: 55009
+  uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /0zNW56sF
+- type: vmess
+  name: 🇨🇦CA加拿大 (2)
+  server: hk2.998998.best
+  port: 443
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: server15.9966338.xyz
+  sni: server15.9966338.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /asivewritten
+    headers:
+      Host: server15.9966338.xyz
+- type: vmess
+  name: 🇰🇷KR韩国
+  server: dp8yk.xiaoyan.io
+  port: 16616
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+- type: vmess
+  name: 🇪🇸ES西班牙
+  server: 151.247.78.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: 🇺🇸US美国 (4)
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   alterId: 0
   cipher: auto
@@ -5585,19 +5733,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇺🇸US_1544|1.3MB/s|C001-260618 [16887e54ef9a]
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 76.9.109.15
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  network: tcp
-  servername: xmfhlpy.com
 - name: 🇨🇦CA_82|900KB/s|R002-260618 [16a325215834]
   alterId: 0
   cipher: auto
@@ -6285,151 +6420,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇺🇸US_308|1.1MB/s|A001-260618 [22c02fe8b2d0]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 207.210.125.24
-  skip-cert-verify: false
-  sub_tag: A001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_1042|1.9MB/s|A004-260618 [2348e306277a]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 173.232.182.132
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_1483|2.0MB/s|A004-260618 [2378102f15d4]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 173.232.182.35
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_690|795KB/s|C001-260618 [238c4970dd76]
-  alterId: 0
-  cipher: auto
-  port: 1270
-  server: 169.197.141.189
-  skip-cert-verify: true
-  sub_tag: C001-260618
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_2120|2.2MB/s|A004-260618 [23da3a72de8f]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 45.86.50.17
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_1637|1.6MB/s|A004-260618 [24729c84a669]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 173.232.182.177
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_994|999KB/s|A001-260618 [254523adc589]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 169.197.140.220
-  skip-cert-verify: false
-  sub_tag: A001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇨🇦CA_102|1.1MB/s|R002-260618 [2556522e2e37]
-  alterId: 0
-  cipher: auto
-  port: 11371
-  server: 178.93.212.51
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  udp: true
-  network: tcp
-- name: 🇺🇸US_1533|1.3MB/s|A004-260618 [256f4893cace]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 68.67.199.188
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
-- name: 🇺🇸US_373|1.2MB/s|A004-260618 [263199eb7a4f]
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 68.67.199.87
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 proxy-groups:
 - name: 节点选择
   type: select
@@ -6481,6 +6471,33 @@ proxy-groups:
   - ★16 🇮🇱IL 628ms
   - ★17 🇮🇱IL 698ms
   - ★18 🇨🇦CA 700ms
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇫🇷FR法国丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (4)
+  - 🇺🇸US美國丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com
+  - 美國丨yoyapai.com
+  - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (6)
+  - 🇹🇷TR土耳其丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
+  - 🇨🇦CA加拿大丨yoyapai.com (9)
+  - 🇨🇦CA加拿大丨yoyapai.com (10)
+  - 🇨🇦CA加拿大丨yoyapai.com (11)
+  - 🇫🇷FR法國丨yoyapai.com (3)
+  - 🇫🇷FR法國丨yoyapai.com (4)
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 美國丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (12)
+  - 🇨🇦CA加拿大丨yoyapai.com (13)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (3)
   - 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
   - 🇺🇸US_2061|1.0MB/s|B004-260618 [053dc9ed168c]
   - 🇺🇸US_1804|784KB/s|F003-260618 [0fb219986dc9]
@@ -6514,33 +6531,6 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (106)
   - US美国(mibei77.com 米贝节点分享) (164)
   - US美国(mibei77.com 米贝节点分享) (165)
-  - 🇫🇷FR法国丨yoyapai.com
-  - 🇫🇷FR法國丨yoyapai.com
-  - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (41)
-  - 🇺🇸US美國丨yoyapai.com
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 美國丨yoyapai.com
-  - FR法国丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (5)
-  - 🇨🇦CA加拿大丨yoyapai.com (6)
-  - 🇹🇷TR土耳其丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (8)
-  - 🇨🇦CA加拿大丨yoyapai.com (9)
-  - 🇨🇦CA加拿大丨yoyapai.com (10)
-  - 🇨🇦CA加拿大丨yoyapai.com (11)
-  - 🇫🇷FR法國丨yoyapai.com (3)
-  - 🇫🇷FR法國丨yoyapai.com (4)
-  - 🇮🇷IR伊朗丨yoyapai.com
-  - 美國丨yoyapai.com (2)
-  - 🇨🇦CA加拿大丨yoyapai.com (12)
-  - 🇨🇦CA加拿大丨yoyapai.com (13)
-  - 🇭🇰HK香港丨yoyapai.com (7)
-  - 🇭🇰HK香港丨yoyapai.com (8)
-  - 🇭🇰HK香港丨yoyapai.com (9)
-  - 🇹🇼TW台湾丨yoyapai.com
-  - 🇹🇼TW台湾丨yoyapai.com (2)
-  - 🇹🇼TW台湾丨yoyapai.com (3)
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@VPsave'
   - '@OutlineReleasedKey'
@@ -6574,6 +6564,7 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 15
+  - 香港|@ripaojiedian
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -6863,7 +6854,17 @@ proxy-groups:
   - 伊朗 051
   - 美国 200
   - 伊朗 052
-  - 美国 201
+  - 🇺🇸US美国
+  - 🇮🇹IT意大利
+  - 🇨🇦CA加拿大
+  - 🇺🇸US美国 (2)
+  - 🇺🇸 US美國
+  - 🇲🇽 墨西哥
+  - 🇸🇬 SG新加坡
+  - 🇨🇦CA加拿大 (2)
+  - 🇰🇷KR韩国
+  - 🇪🇸ES西班牙
+  - 🇺🇸US美国 (4)
   - 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_1994|1.9MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_329|1.2MB/s|A004-260618 [018ad9b70ff7]
@@ -6926,7 +6927,6 @@ proxy-groups:
   - 🇯🇵JP_95|610KB/s|A004-260618 [15ea083ee749]
   - 🇺🇸US_327|1012KB/s|A004-260618 [16028f0a15de]
   - 🇺🇸US_1367|2.1MB/s|A004-260618 [1658c1ea881a]
-  - 🇺🇸US_1544|1.3MB/s|C001-260618 [16887e54ef9a]
   - 🇨🇦CA_82|900KB/s|R002-260618 [16a325215834]
   - 🇨🇦CA_173|1.0MB/s|A004-260618 [16aafeac4970]
   - 🇺🇸US_1322|1008KB/s|A004-260618 [16c24472a8ce]
@@ -6974,16 +6974,6 @@ proxy-groups:
   - 🇺🇸US_790|781KB/s|A004-260618 [225d0c094170]
   - 🇺🇸US_317|1.5MB/s|A004-260618 [22a14c4db350]
   - 🇺🇸US_1166|1.5MB/s|A004-260618 [22aa6f29ba0e]
-  - 🇺🇸US_308|1.1MB/s|A001-260618 [22c02fe8b2d0]
-  - 🇺🇸US_1042|1.9MB/s|A004-260618 [2348e306277a]
-  - 🇺🇸US_1483|2.0MB/s|A004-260618 [2378102f15d4]
-  - 🇺🇸US_690|795KB/s|C001-260618 [238c4970dd76]
-  - 🇺🇸US_2120|2.2MB/s|A004-260618 [23da3a72de8f]
-  - 🇺🇸US_1637|1.6MB/s|A004-260618 [24729c84a669]
-  - 🇺🇸US_994|999KB/s|A001-260618 [254523adc589]
-  - 🇨🇦CA_102|1.1MB/s|R002-260618 [2556522e2e37]
-  - 🇺🇸US_1533|1.3MB/s|A004-260618 [256f4893cace]
-  - 🇺🇸US_373|1.2MB/s|A004-260618 [263199eb7a4f]
 - name: 自动选择
   type: url-test
   url: https://www.google.com/generate_204
@@ -7037,6 +7027,33 @@ proxy-groups:
   - ★16 🇮🇱IL 628ms
   - ★17 🇮🇱IL 698ms
   - ★18 🇨🇦CA 700ms
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇫🇷FR法国丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (4)
+  - 🇺🇸US美國丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com
+  - 美國丨yoyapai.com
+  - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (6)
+  - 🇹🇷TR土耳其丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
+  - 🇨🇦CA加拿大丨yoyapai.com (9)
+  - 🇨🇦CA加拿大丨yoyapai.com (10)
+  - 🇨🇦CA加拿大丨yoyapai.com (11)
+  - 🇫🇷FR法國丨yoyapai.com (3)
+  - 🇫🇷FR法國丨yoyapai.com (4)
+  - 🇮🇷IR伊朗丨yoyapai.com
+  - 美國丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (12)
+  - 🇨🇦CA加拿大丨yoyapai.com (13)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - 🇭🇰HK香港丨yoyapai.com (10)
+  - 🇹🇼TW台湾丨yoyapai.com (3)
   - 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
   - 🇺🇸US_2061|1.0MB/s|B004-260618 [053dc9ed168c]
   - 🇺🇸US_1804|784KB/s|F003-260618 [0fb219986dc9]
@@ -7070,33 +7087,6 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (106)
   - US美国(mibei77.com 米贝节点分享) (164)
   - US美国(mibei77.com 米贝节点分享) (165)
-  - 🇫🇷FR法国丨yoyapai.com
-  - 🇫🇷FR法國丨yoyapai.com
-  - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (41)
-  - 🇺🇸US美國丨yoyapai.com
-  - 🇺🇸US美国丨yoyapai.com (2)
-  - 美國丨yoyapai.com
-  - FR法国丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (5)
-  - 🇨🇦CA加拿大丨yoyapai.com (6)
-  - 🇹🇷TR土耳其丨yoyapai.com
-  - 🇨🇦CA加拿大丨yoyapai.com (8)
-  - 🇨🇦CA加拿大丨yoyapai.com (9)
-  - 🇨🇦CA加拿大丨yoyapai.com (10)
-  - 🇨🇦CA加拿大丨yoyapai.com (11)
-  - 🇫🇷FR法國丨yoyapai.com (3)
-  - 🇫🇷FR法國丨yoyapai.com (4)
-  - 🇮🇷IR伊朗丨yoyapai.com
-  - 美國丨yoyapai.com (2)
-  - 🇨🇦CA加拿大丨yoyapai.com (12)
-  - 🇨🇦CA加拿大丨yoyapai.com (13)
-  - 🇭🇰HK香港丨yoyapai.com (7)
-  - 🇭🇰HK香港丨yoyapai.com (8)
-  - 🇭🇰HK香港丨yoyapai.com (9)
-  - 🇹🇼TW台湾丨yoyapai.com
-  - 🇹🇼TW台湾丨yoyapai.com (2)
-  - 🇹🇼TW台湾丨yoyapai.com (3)
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@VPsave'
   - '@OutlineReleasedKey'
@@ -7130,6 +7120,7 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 15
+  - 香港|@ripaojiedian
   - 美国 009
   - 乌克兰 001
   - 其他 006
@@ -7419,7 +7410,17 @@ proxy-groups:
   - 伊朗 051
   - 美国 200
   - 伊朗 052
-  - 美国 201
+  - 🇺🇸US美国
+  - 🇮🇹IT意大利
+  - 🇨🇦CA加拿大
+  - 🇺🇸US美国 (2)
+  - 🇺🇸 US美國
+  - 🇲🇽 墨西哥
+  - 🇸🇬 SG新加坡
+  - 🇨🇦CA加拿大 (2)
+  - 🇰🇷KR韩国
+  - 🇪🇸ES西班牙
+  - 🇺🇸US美国 (4)
   - 🇺🇸US_1223|1.0MB/s|A004-260618 [00212c77f2b7]
   - 🇺🇸US_1994|1.9MB/s|A004-260618 [00c42e0272cf]
   - 🇺🇸US_329|1.2MB/s|A004-260618 [018ad9b70ff7]
@@ -7482,7 +7483,6 @@ proxy-groups:
   - 🇯🇵JP_95|610KB/s|A004-260618 [15ea083ee749]
   - 🇺🇸US_327|1012KB/s|A004-260618 [16028f0a15de]
   - 🇺🇸US_1367|2.1MB/s|A004-260618 [1658c1ea881a]
-  - 🇺🇸US_1544|1.3MB/s|C001-260618 [16887e54ef9a]
   - 🇨🇦CA_82|900KB/s|R002-260618 [16a325215834]
   - 🇨🇦CA_173|1.0MB/s|A004-260618 [16aafeac4970]
   - 🇺🇸US_1322|1008KB/s|A004-260618 [16c24472a8ce]
@@ -7530,16 +7530,6 @@ proxy-groups:
   - 🇺🇸US_790|781KB/s|A004-260618 [225d0c094170]
   - 🇺🇸US_317|1.5MB/s|A004-260618 [22a14c4db350]
   - 🇺🇸US_1166|1.5MB/s|A004-260618 [22aa6f29ba0e]
-  - 🇺🇸US_308|1.1MB/s|A001-260618 [22c02fe8b2d0]
-  - 🇺🇸US_1042|1.9MB/s|A004-260618 [2348e306277a]
-  - 🇺🇸US_1483|2.0MB/s|A004-260618 [2378102f15d4]
-  - 🇺🇸US_690|795KB/s|C001-260618 [238c4970dd76]
-  - 🇺🇸US_2120|2.2MB/s|A004-260618 [23da3a72de8f]
-  - 🇺🇸US_1637|1.6MB/s|A004-260618 [24729c84a669]
-  - 🇺🇸US_994|999KB/s|A001-260618 [254523adc589]
-  - 🇨🇦CA_102|1.1MB/s|R002-260618 [2556522e2e37]
-  - 🇺🇸US_1533|1.3MB/s|A004-260618 [256f4893cace]
-  - 🇺🇸US_373|1.2MB/s|A004-260618 [263199eb7a4f]
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,节点选择

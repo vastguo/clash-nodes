@@ -1,4 +1,4 @@
-# router 2026-12-23 08:34 (UTC+8)
+# router 2026-12-23 14:45 (UTC+8)
 # 60 nodes
 mixed-port: 7890
 redir-port: 7892
@@ -393,224 +393,202 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
-  client-fingerprint: chrome
-  password: UX82473651
+- type: trojan
+  name: 🇫🇷FR法国丨yoyapai.com
+  server: 104.18.152.152
   port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  type: trojan
+  password: humanity
   udp: true
-  network: tcp
-  sni: logical-kodiak.otter826.click
-- name: 🇺🇸US_2061|1.0MB/s|B004-260618 [053dc9ed168c]
-  alpn:
-  - h3
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.5.57
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: B004-260618
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: 🇺🇸US_1804|784KB/s|F003-260618 [0fb219986dc9]
+    path: /assignment
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com
+  server: 104.18.152.50
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: zhs000666
-  port: 443
-  server: 172.66.0.118
-  skip-cert-verify: false
-  sni: 666-4sd.pages.dev
-  sub_tag: F003-260618
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.99 Safari/537.36
-    path: /
-- name: 🇺🇸US_2302|2.1MB/s|M003-260806 [22a76c6ea113]
+    path: /assignment
+- type: trojan
+  name: 🇫🇷FR法國丨yoyapai.com (2)
+  server: 104.18.152.77
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  port: 443
-  server: 104.18.41.217
-  skip-cert-verify: false
-  sni: musetest.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
-    path: /
-- name: 🇺🇸US_1974|1.2MB/s|M003-260806 [37259734a892]
+    path: /assignment
+- type: trojan
+  name: ❓未知丨yoyapai.com (4)
+  server: 104.18.152.108
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇺🇸US美國丨yoyapai.com
+  server: 104.16.174.22
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  port: 443
-  server: 172.67.69.156
-  skip-cert-verify: false
-  sni: musetest.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /
-- name: 🇺🇸US_1721|1.1MB/s|M003-260806 [382077d3750b]
-  alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    path: //assignment
+- type: trojan
+  name: 🇺🇸US美国丨yoyapai.com
+  server: 104.16.174.6
   port: 443
-  server: 188.114.98.0
-  skip-cert-verify: false
-  sni: jiangjc.pages.dev
-  sub_tag: M003-260806
-  type: trojan
+  password: humanity
   udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/58.0.3029.81 Safari/537.36
-    path: /
-- name: 🇺🇸US_2016|574KB/s|M003-260806 [484af7931486]
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: '123456'
-  port: 2096
-  server: 104.18.35.86
-  skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/53.0.2785.143 Safari/537.36
-    path: /
-- name: 🇺🇸US_964|2.5MB/s|M003-260806 [4bce9e8919a0]
-  client-fingerprint: chrome
-  password: dHv013vydkcElOjBP24jhj
-  port: 8443
-  server: 107.174.218.92
-  skip-cert-verify: false
-  sni: 107.174.218.92
-  sub_tag: M003-260806
-  type: trojan
+    path: /assignment
+- type: trojan
+  name: 美國丨yoyapai.com
+  server: www.ignitelimit.com
+  port: 443
+  password: humanity
   udp: true
-  network: tcp
-- name: 🇺🇸US_1910|810KB/s|M003-260806 [599fbfd1025c]
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+- type: trojan
+  name: FR法国丨yoyapai.com
+  server: 104.16.174.36
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (5)
+  server: 104.18.152.225
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  server: 104.18.152.219
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: xhl549341
-  port: 443
-  server: 172.64.144.82
-  skip-cert-verify: false
-  sni: tro.baiyi.cloudns.org
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.118 Safari/537.36
-    path: /
-- name: 🇺🇸US_1710|1.0MB/s|B004-260618 [792a1cd4eee8]
-  client-fingerprint: chrome
-  network: tcp
-  password: 7791bb300c8e7840b29e95b062148425
-  port: 8444
-  server: 154.23.160.126
-  skip-cert-verify: true
-  sni: 154.23.160.126
-  sub_tag: B004-260618
-  type: trojan
+    path: /assignment
+- type: trojan
+  name: 🇹🇷TR土耳其丨yoyapai.com (2)
+  server: 86.38.214.205
+  port: 443
+  password: humanity
   udp: true
-- name: 🇺🇸US_1973|1.5MB/s|M003-260806 [7d5c3285e2b0]
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
-  port: 443
-  server: 172.64.155.112
-  skip-cert-verify: false
-  sni: musetest.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
+    path: /assignment
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (8)
+  server: 104.18.152.140
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/50.0.2661.102 Safari/537.36
-    path: /
-- name: 🇺🇸US_1823|1.1MB/s|M003-260806 [7da7e65d9b9a]
-  alpn:
-  - h3
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (9)
+  server: 104.16.174.44
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.ignitelimit.com
+- type: trojan
+  name: 🇨🇦CA加拿大丨yoyapai.com (10)
+  server: 104.18.152.204
+  port: 443
+  password: humanity
+  udp: true
+  tls: true
+  servername: www.ignitelimit.com
+  sni: www.ignitelimit.com
+  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
-  password: bpb-trojan
-  port: 443
-  server: russia.com
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
   ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: 🇺🇸US_2281|803KB/s|B006-260618 [8399bea2b7db]
-  alpn:
-  - h3
-  client-fingerprint: chrome
-  network: ws
-  password: xhl549341
-  port: 443
-  server: 104.18.42.98
-  skip-cert-verify: false
-  sni: tro.baiyi.cloudns.org
-  sub_tag: B006-260618
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: 🇯🇵JP_92|583KB/s|M003-260806 [8ac1dc0f9623]
-  client-fingerprint: chrome
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
-  skip-cert-verify: true
-  sni: 193.123.160.109
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  network: tcp
+    path: /assignment
 proxy-groups:
 - name: 节点选择
   type: select
@@ -662,20 +640,20 @@ proxy-groups:
   - ★16 🇮🇱IL 628ms
   - ★17 🇮🇱IL 698ms
   - ★18 🇨🇦CA 700ms
-  - 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
-  - 🇺🇸US_2061|1.0MB/s|B004-260618 [053dc9ed168c]
-  - 🇺🇸US_1804|784KB/s|F003-260618 [0fb219986dc9]
-  - 🇺🇸US_2302|2.1MB/s|M003-260806 [22a76c6ea113]
-  - 🇺🇸US_1974|1.2MB/s|M003-260806 [37259734a892]
-  - 🇺🇸US_1721|1.1MB/s|M003-260806 [382077d3750b]
-  - 🇺🇸US_2016|574KB/s|M003-260806 [484af7931486]
-  - 🇺🇸US_964|2.5MB/s|M003-260806 [4bce9e8919a0]
-  - 🇺🇸US_1910|810KB/s|M003-260806 [599fbfd1025c]
-  - 🇺🇸US_1710|1.0MB/s|B004-260618 [792a1cd4eee8]
-  - 🇺🇸US_1973|1.5MB/s|M003-260806 [7d5c3285e2b0]
-  - 🇺🇸US_1823|1.1MB/s|M003-260806 [7da7e65d9b9a]
-  - 🇺🇸US_2281|803KB/s|B006-260618 [8399bea2b7db]
-  - 🇯🇵JP_92|583KB/s|M003-260806 [8ac1dc0f9623]
+  - 🇫🇷FR法国丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (4)
+  - 🇺🇸US美國丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com
+  - 美國丨yoyapai.com
+  - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (6)
+  - 🇹🇷TR土耳其丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
+  - 🇨🇦CA加拿大丨yoyapai.com (9)
+  - 🇨🇦CA加拿大丨yoyapai.com (10)
 - name: 自动选择
   type: url-test
   url: https://www.google.com/generate_204
@@ -729,20 +707,20 @@ proxy-groups:
   - ★16 🇮🇱IL 628ms
   - ★17 🇮🇱IL 698ms
   - ★18 🇨🇦CA 700ms
-  - 🇯🇵JP_43|709KB/s|B007-260618 [0032af7b15b0]
-  - 🇺🇸US_2061|1.0MB/s|B004-260618 [053dc9ed168c]
-  - 🇺🇸US_1804|784KB/s|F003-260618 [0fb219986dc9]
-  - 🇺🇸US_2302|2.1MB/s|M003-260806 [22a76c6ea113]
-  - 🇺🇸US_1974|1.2MB/s|M003-260806 [37259734a892]
-  - 🇺🇸US_1721|1.1MB/s|M003-260806 [382077d3750b]
-  - 🇺🇸US_2016|574KB/s|M003-260806 [484af7931486]
-  - 🇺🇸US_964|2.5MB/s|M003-260806 [4bce9e8919a0]
-  - 🇺🇸US_1910|810KB/s|M003-260806 [599fbfd1025c]
-  - 🇺🇸US_1710|1.0MB/s|B004-260618 [792a1cd4eee8]
-  - 🇺🇸US_1973|1.5MB/s|M003-260806 [7d5c3285e2b0]
-  - 🇺🇸US_1823|1.1MB/s|M003-260806 [7da7e65d9b9a]
-  - 🇺🇸US_2281|803KB/s|B006-260618 [8399bea2b7db]
-  - 🇯🇵JP_92|583KB/s|M003-260806 [8ac1dc0f9623]
+  - 🇫🇷FR法国丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com
+  - 🇫🇷FR法國丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (4)
+  - 🇺🇸US美國丨yoyapai.com
+  - 🇺🇸US美国丨yoyapai.com
+  - 美國丨yoyapai.com
+  - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
+  - 🇨🇦CA加拿大丨yoyapai.com (6)
+  - 🇹🇷TR土耳其丨yoyapai.com (2)
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
+  - 🇨🇦CA加拿大丨yoyapai.com (9)
+  - 🇨🇦CA加拿大丨yoyapai.com (10)
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
