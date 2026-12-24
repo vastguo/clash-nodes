@@ -1,4 +1,4 @@
-# lite 2026-12-24 12:42 (UTC+8)
+# lite 2026-12-24 21:09 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1326,7 +1326,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: 🇫🇮249726 | ⚡️Telegram = t.me/S...
+  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -1468,12 +1468,19 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: '🇦🇪 阿联酋 | ARE #1'
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
+  type: trojan
+- name: '🇯🇵 日本 | JPN #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
   type: trojan
   udp: true
 - alpn:
@@ -1504,7 +1511,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 台湾|@ripaojiedian
+  name: 🇹🇼 🇨🇳 台湾 | TWN
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1521,14 +1528,32 @@ proxies:
   sni: www.lamer.com
   type: trojan
   udp: true
-- name: 🇺🇸 美国 | USA 7
-  password: a490467c-f9cc-48a8-a70f-cee03377b971
-  port: 10022
-  server: noded10.gykisjdcth.top
+- auth: f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7
+  name: 🇧🇷 巴西 | BRA
+  password: f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7
+  port: 33000
+  ports: 33000-39000
+  server: hy1.kipfel.dev
   skip-cert-verify: true
-  sni: noded10.gykisjdcth.top
+  sni: hy1.kipfel.dev
+  type: hysteria2
+  udp: true
+- name: 🇩🇪 德国 | DEU 12
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
   type: anytls
   udp: true
+- auth: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  name: '🇭🇰 香港 | HKG #1'
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 8443
+  server: 204.115.18.151
+  skip-cert-verify: true
+  sni: hk01.static-s3.org
+  tls: false
+  type: hysteria2
 - name: 美国 028
   type: trojan
   network: ws
@@ -4656,33 +4681,6 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: /assignment
-- name: 美国 222
-  type: trojan
-  network: ws
-  server: 172.67.155.199
-  port: 443
-  password: humanity
-  sni: www.calmloud.com
-  client-fingerprint: ios
-  ws-opts:
-    headers:
-      Host: www.calmloud.com
-    path: /assignment
-- name: 中国 007
-  type: trojan
-  network: tcp
-  server: 119.246.1.143
-  port: 443
-  password: BxceQaOe
-  skip-cert-verify: true
-  sni: t.me/ripaojiedian
-- name: 英国 016
-  type: trojan
-  network: tcp
-  server: 185.137.157.135
-  port: 443
-  password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
-  skip-cert-verify: true
 - type: vmess
   name: 🇺🇸 US美國
   server: cindy52.ceoiii.com
@@ -6493,7 +6491,7 @@ proxy-groups:
   - '@meliproxyy'
   - 🚹97@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
-  - 🇫🇮249726 | ⚡️Telegram = t.me/S...
+  - ' ⚜️Join ->[Telegram:tik7net_vp...'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
@@ -6508,13 +6506,16 @@ proxy-groups:
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@confiig_hub #1'
-  - '🇦🇪 阿联酋 | ARE #1'
+  - 🇦🇪[www.v2nodes.com] trojan-AE-...
+  - '🇯🇵 日本 | JPN #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
+  - 🇹🇼 🇨🇳 台湾 | TWN
   - 香港|@ripaojiedian
-  - 🇺🇸 美国 | USA 7
+  - 🇧🇷 巴西 | BRA
+  - 🇩🇪 德国 | DEU 12
+  - '🇭🇰 香港 | HKG #1'
   - 美国 028
   - 乌克兰 001
   - 其他 016
@@ -6806,9 +6807,6 @@ proxy-groups:
   - 伊朗 057
   - 美国 220
   - 美国 221
-  - 美国 222
-  - 中国 007
-  - 英国 016
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 🇸🇬 SG新加坡
@@ -7049,7 +7047,7 @@ proxy-groups:
   - '@meliproxyy'
   - 🚹97@v2ray_configs_pools
   - '@OutlineReleasedKey #1'
-  - 🇫🇮249726 | ⚡️Telegram = t.me/S...
+  - ' ⚜️Join ->[Telegram:tik7net_vp...'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
@@ -7064,13 +7062,16 @@ proxy-groups:
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@confiig_hub #1'
-  - '🇦🇪 阿联酋 | ARE #1'
+  - 🇦🇪[www.v2nodes.com] trojan-AE-...
+  - '🇯🇵 日本 | JPN #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
+  - 🇹🇼 🇨🇳 台湾 | TWN
   - 香港|@ripaojiedian
-  - 🇺🇸 美国 | USA 7
+  - 🇧🇷 巴西 | BRA
+  - 🇩🇪 德国 | DEU 12
+  - '🇭🇰 香港 | HKG #1'
   - 美国 028
   - 乌克兰 001
   - 其他 016
@@ -7362,9 +7363,6 @@ proxy-groups:
   - 伊朗 057
   - 美国 220
   - 美国 221
-  - 美国 222
-  - 中国 007
-  - 英国 016
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
   - 🇸🇬 SG新加坡
