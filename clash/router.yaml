@@ -1,4 +1,4 @@
-# router 2026-12-24 21:09 (UTC+8)
+# router 2026-12-25 06:27 (UTC+8)
 # 60 nodes
 mixed-port: 7890
 redir-port: 7892
@@ -436,7 +436,7 @@ proxies:
   ws-opts:
     path: /assignment
 - type: trojan
-  name: ❓未知丨yoyapai.com (4)
+  name: ❓未知丨yoyapai.com (11)
   server: 104.18.152.108
   port: 443
   password: humanity
@@ -463,7 +463,7 @@ proxies:
   ws-opts:
     path: //assignment
 - type: trojan
-  name: 🇺🇸US美国丨yoyapai.com (2)
+  name: 🇺🇸US美国丨yoyapai.com
   server: 104.16.174.6
   port: 443
   password: humanity
@@ -643,9 +643,9 @@ proxy-groups:
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (4)
+  - ❓未知丨yoyapai.com (11)
   - 🇺🇸US美國丨yoyapai.com
-  - 🇺🇸US美国丨yoyapai.com (2)
+  - 🇺🇸US美国丨yoyapai.com
   - 美國丨yoyapai.com
   - FR法国丨yoyapai.com
   - 🇨🇦CA加拿大丨yoyapai.com (6)
@@ -710,9 +710,9 @@ proxy-groups:
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (4)
+  - ❓未知丨yoyapai.com (11)
   - 🇺🇸US美國丨yoyapai.com
-  - 🇺🇸US美国丨yoyapai.com (2)
+  - 🇺🇸US美国丨yoyapai.com
   - 美國丨yoyapai.com
   - FR法国丨yoyapai.com
   - 🇨🇦CA加拿大丨yoyapai.com (6)
