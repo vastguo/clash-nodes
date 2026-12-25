@@ -176,11 +176,14 @@ jobs:
           print("router nodes:", len(rt))
           PY
 
+      - name: build universal
+        run: python make_universal.py
+
       - name: commit
         run: |
           git config user.name "nodes-bot"
           git config user.email "nodes-bot@users.noreply.github.com"
-          git add clash/latest.yaml clash/lite.yaml clash/router.yaml clash/sources.json
+          git add clash/latest.yaml clash/lite.yaml clash/router.yaml clash/sources.json clash/universal.txt clash/nodes.txt
           git commit -m "chore: update nodes $(date -u +%Y-%m-%d)" || echo "no change"
           git pull --rebase origin main || true
           git push || (sleep 5 && git pull --rebase origin main && git push)
