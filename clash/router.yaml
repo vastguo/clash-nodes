@@ -1,4 +1,4 @@
-# router 2026-12-25 20:58 (UTC+8)
+# router 2026-12-26 05:52 (UTC+8)
 # 60 nodes
 mixed-port: 7890
 redir-port: 7892
@@ -436,7 +436,7 @@ proxies:
   ws-opts:
     path: /assignment
 - type: trojan
-  name: ❓未知丨yoyapai.com (11)
+  name: ❓未知丨yoyapai.com (7)
   server: 104.18.152.108
   port: 443
   password: humanity
@@ -503,7 +503,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
 - type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  name: 🇨🇦CA加拿大丨yoyapai.com (5)
   server: 104.18.152.225
   port: 443
   password: humanity
@@ -518,7 +518,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
 - type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (7)
+  name: 🇨🇦CA加拿大丨yoyapai.com (6)
   server: 104.18.152.219
   port: 443
   password: humanity
@@ -546,7 +546,7 @@ proxies:
   ws-opts:
     path: /assignment
 - type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (9)
+  name: 🇨🇦CA加拿大丨yoyapai.com (8)
   server: 104.18.152.140
   port: 443
   password: humanity
@@ -561,7 +561,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
 - type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (10)
+  name: 🇨🇦CA加拿大丨yoyapai.com (9)
   server: 104.16.174.44
   port: 443
   password: humanity
@@ -576,7 +576,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
 - type: trojan
-  name: 🇨🇦CA加拿大丨yoyapai.com (11)
+  name: 🇨🇦CA加拿大丨yoyapai.com (10)
   server: 104.18.152.204
   port: 443
   password: humanity
@@ -643,17 +643,17 @@ proxy-groups:
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (11)
+  - ❓未知丨yoyapai.com (7)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
   - 美國丨yoyapai.com
   - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
   - 🇨🇦CA加拿大丨yoyapai.com (6)
-  - 🇨🇦CA加拿大丨yoyapai.com (7)
   - 🇹🇷TR土耳其丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
   - 🇨🇦CA加拿大丨yoyapai.com (9)
   - 🇨🇦CA加拿大丨yoyapai.com (10)
-  - 🇨🇦CA加拿大丨yoyapai.com (11)
 - name: 自动选择
   type: url-test
   url: https://www.google.com/generate_204
@@ -710,17 +710,17 @@ proxy-groups:
   - 🇫🇷FR法国丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com
   - 🇫🇷FR法國丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (11)
+  - ❓未知丨yoyapai.com (7)
   - 🇺🇸US美國丨yoyapai.com
   - 🇺🇸US美国丨yoyapai.com
   - 美國丨yoyapai.com
   - FR法国丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (5)
   - 🇨🇦CA加拿大丨yoyapai.com (6)
-  - 🇨🇦CA加拿大丨yoyapai.com (7)
   - 🇹🇷TR土耳其丨yoyapai.com
+  - 🇨🇦CA加拿大丨yoyapai.com (8)
   - 🇨🇦CA加拿大丨yoyapai.com (9)
   - 🇨🇦CA加拿大丨yoyapai.com (10)
-  - 🇨🇦CA加拿大丨yoyapai.com (11)
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
