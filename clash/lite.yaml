@@ -1,4 +1,4 @@
-# lite 2026-12-25 06:27 (UTC+8)
+# lite 2026-12-25 12:24 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -1475,11 +1475,13 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇯🇵 日本 | JPN #1'
+- client-fingerprint: chrome
+  name: 🇩🇪DE_3|1.7MB/s
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: hk.catxstar.com
   type: trojan
   udp: true
@@ -1511,7 +1513,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1528,9 +1530,9 @@ proxies:
   sni: www.lamer.com
   type: trojan
   udp: true
-- auth: f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7
+- auth: 21a94b87-449a-4542-8537-af5f97599d5b
   name: 🇧🇷 巴西 | BRA
-  password: f4d39393-f6ab-473b-83fe-fe7bd3cbc5d7
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
   port: 33000
   ports: 33000-39000
   server: hy1.kipfel.dev
@@ -1538,22 +1540,6 @@ proxies:
   sni: hy1.kipfel.dev
   type: hysteria2
   udp: true
-- name: 🇩🇪 德国 | DEU 12
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- auth: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  name: '🇭🇰 香港 | HKG #1'
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  port: 8443
-  server: 204.115.18.151
-  skip-cert-verify: true
-  sni: hk01.static-s3.org
-  tls: false
-  type: hysteria2
 - name: 🇩🇪 德国 | DEU 5
   network: ws
   password: f0ebd662-288e-42cd-b679-87c4b4f587e4
@@ -1593,7 +1579,17 @@ proxies:
     headers:
       Host: djdjdj-7wo.pages.dev
     path: /?ed=2560
-- name: 🇺🇸 美国 | USA#2
+- auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  name: 🇹🇭 泰国 | THA
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  port: 33000
+  ports: 33000-39000
+  server: hy0.kipfel.dev
+  skip-cert-verify: true
+  sni: hy0.kipfel.dev
+  type: hysteria2
+  udp: true
+- name: 🇺🇸 美国 | USA
   network: ws
   password: f0ebd662-288e-42cd-b679-87c4b4f587e4
   port: 443
@@ -1606,6 +1602,76 @@ proxies:
     headers:
       Host: djdjdj-7wo.pages.dev
     path: /?ed=2560
+- name: 🇺🇸 美国 | USA 13
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: ProxyPool | 🇫🇷 法国 | FRA
+  server: ip5.934618.xyz
+  port: 45550
+  type: anytls
+  password: dongtaiwang.com
+  udp: true
+  sni: ip5.934618.xyz
+  skip-cert-verify: true
+- name: 🇯🇵 日本 | JPN
+  server: hy2.kipfel.dev
+  port: 33000
+  type: hysteria2
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: hy2.kipfel.dev
+  skip-cert-verify: true
+  ports: 33000-39000
+  udp: true
+- name: 🇰🇷 韩国 | KOR
+  server: 52.79.200.27
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | SGP 6
+  server: 13.229.94.83
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 美国5|@ripaojiedian
+  network: tcp
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
+  udp: true
+- name: 🇰🇷 韩国|@ripaojiedian
+  server: 177.2.20.245
+  port: 36779
+  type: anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  client-fingerprint: random
+  udp: true
+  sni: www.lamer.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港2|@ripaojiedian
+  server: 177.2.20.245
+  port: 35754
+  type: anytls
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  client-fingerprint: chrome
+  udp: true
+  sni: www.lamer.com
+  skip-cert-verify: true
 - name: 美国 022
   type: trojan
   network: ws
@@ -4641,62 +4707,6 @@ proxies:
   password: 4f4d1167-ef14-4304-9bce-0740472503ef
   skip-cert-verify: true
   sni: ch.01.naiun.bilibili.com
-- name: 伊朗 047
-  type: trojan
-  network: tcp
-  server: 188.253.12.92
-  port: 46424
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: de.01.naiun.bilibili.com
-- name: 伊朗 048
-  type: trojan
-  network: tcp
-  server: 188.253.12.15
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 049
-  type: trojan
-  network: tcp
-  server: 188.253.12.97
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 050
-  type: trojan
-  network: tcp
-  server: 188.253.12.99
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 051
-  type: trojan
-  network: tcp
-  server: 188.253.12.95
-  port: 47909
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: is.01.naiun.bilibili.com
-- name: 伊朗 052
-  type: trojan
-  network: tcp
-  server: 188.253.12.98
-  port: 45553
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: ch.01.naiun.bilibili.com
-- name: 伊朗 053
-  type: trojan
-  network: tcp
-  server: 188.253.12.94
-  port: 46424
-  password: 4f4d1167-ef14-4304-9bce-0740472503ef
-  skip-cert-verify: true
-  sni: de.01.naiun.bilibili.com
 - type: vmess
   name: 🇮🇹IT意大利
   server: 202.50.253.96
@@ -6570,19 +6580,26 @@ proxy-groups:
   - '@OutlineReleasedKey #3'
   - '@confiig_hub #1'
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - '🇯🇵 日本 | JPN #1'
+  - 🇩🇪DE_3|1.7MB/s
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 台湾|@ripaojiedian
   - 香港|@ripaojiedian
   - 🇧🇷 巴西 | BRA
-  - 🇩🇪 德国 | DEU 12
-  - '🇭🇰 香港 | HKG #1'
   - 🇩🇪 德国 | DEU 5
   - 🇸🇬 新加坡 | SGP
   - 🇸🇬 新加坡 | SGP 8
-  - 🇺🇸 美国 | USA#2
+  - 🇹🇭 泰国 | THA
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 13
+  - ProxyPool | 🇫🇷 法国 | FRA
+  - 🇯🇵 日本 | JPN
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 6
+  - 美国5|@ripaojiedian
+  - 🇰🇷 韩国|@ripaojiedian
+  - 🇭🇰 香港2|@ripaojiedian
   - 美国 022
   - 乌克兰 001
   - 其他 016
@@ -6863,13 +6880,6 @@ proxy-groups:
   - 英国 016
   - 伊朗 045
   - 伊朗 046
-  - 伊朗 047
-  - 伊朗 048
-  - 伊朗 049
-  - 伊朗 050
-  - 伊朗 051
-  - 伊朗 052
-  - 伊朗 053
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
@@ -7126,19 +7136,26 @@ proxy-groups:
   - '@OutlineReleasedKey #3'
   - '@confiig_hub #1'
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - '🇯🇵 日本 | JPN #1'
+  - 🇩🇪DE_3|1.7MB/s
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇹🇼 台湾3|@ripaojiedian
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼 台湾|@ripaojiedian
   - 香港|@ripaojiedian
   - 🇧🇷 巴西 | BRA
-  - 🇩🇪 德国 | DEU 12
-  - '🇭🇰 香港 | HKG #1'
   - 🇩🇪 德国 | DEU 5
   - 🇸🇬 新加坡 | SGP
   - 🇸🇬 新加坡 | SGP 8
-  - 🇺🇸 美国 | USA#2
+  - 🇹🇭 泰国 | THA
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 13
+  - ProxyPool | 🇫🇷 法国 | FRA
+  - 🇯🇵 日本 | JPN
+  - 🇰🇷 韩国 | KOR
+  - 🇸🇬 新加坡 | SGP 6
+  - 美国5|@ripaojiedian
+  - 🇰🇷 韩国|@ripaojiedian
+  - 🇭🇰 香港2|@ripaojiedian
   - 美国 022
   - 乌克兰 001
   - 其他 016
@@ -7419,13 +7436,6 @@ proxy-groups:
   - 英国 016
   - 伊朗 045
   - 伊朗 046
-  - 伊朗 047
-  - 伊朗 048
-  - 伊朗 049
-  - 伊朗 050
-  - 伊朗 051
-  - 伊朗 052
-  - 伊朗 053
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
