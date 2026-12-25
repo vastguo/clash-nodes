@@ -143,7 +143,12 @@ def collect():
     return all_p
 
 
-KEEP_TYPES = {"ss", "ssr", "vmess", "vless", "trojan", "hysteria", "hysteria2", "tuic", "anytls"}
+# 只保留旧版 mihomo 内核（含 FlClash 内置内核）能识别的协议。
+# anytls 需 mihomo 1.19+，hysteria(v1) 从来不被 mihomo 支持；只要混进一条，
+# 整份配置就 factory 失败，客户端表现为「订阅里一个节点都没有」。
+KEEP_TYPES = {"ss", "ssr", "vmess", "vless", "trojan", "hysteria2", "tuic"}
+# 兼容性最强的一批，给 FlClash / 手机端用
+SAFE_TYPES = {"ss", "vmess", "trojan", "vless", "hysteria2"}
 
 
 def _sanitize(p):
@@ -285,7 +290,7 @@ def _priority(p):
         return -1
     t = p.get("type")
     txt = json.dumps(p, ensure_ascii=False).lower()
-    if t in ("trojan", "hysteria2", "tuic", "anytls"):
+    if t in ("trojan", "hysteria2", "tuic"):
         return 0
     if "reality" in txt:
         return 1
