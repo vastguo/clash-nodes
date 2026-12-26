@@ -1,4 +1,4 @@
-# lite 2026-12-26 12:22 (UTC+8)
+# lite 2026-12-26 20:20 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -883,14 +883,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@monix_shop8 🇳🇱'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 171.22.183.158
-  skip-cert-verify: false
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
 - name: '@OutlineReleasedKey'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -912,7 +904,7 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #1'
+- name: '@OutlineReleasedKey #3'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
@@ -951,18 +943,12 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 🇸🇬SG-🚀@VPNine1
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #5'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 13.229.94.83
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 52.79.200.27
+  server: 54.251.208.165
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
@@ -1015,16 +1001,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 🇦🇺250578 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-  password: b42d90fa667942aebc734d60
-  port: 20000
-  server: 159.13.55.48
-  skip-cert-verify: false
-  sni: hy2-au2.whuiy.xyz
-  tls: false
-  type: hysteria2
 - name: '@KAFING_2'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -1045,28 +1021,38 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@bored_vpn'
-  obfs: salamander
-  obfs-password: fe48bbe32a51b1d698dcd26fda33dcb3
-  password: cust-2530ca
-  port: 443
-  server: 193.24.105.201
-  skip-cert-verify: true
-  sni: dl.google.com
+- name: 🇺🇸251192 | ⚡️Telegram = t.me/S...
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: false
+  sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
+- name: '@OutlineReleasedKey #4'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #5'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '@V2rayNPVTConfig'
+  obfs: salamander
+  obfs-password: 6geq0safp8dq46zn
+  password: fyxh5a8xc6d1myq5
+  port: 34966
+  server: 135.126.121.90
+  skip-cert-verify: false
+  sni: www.cloudwave.solutions
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -1079,19 +1065,24 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  name: JP_speednode_0047
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  tls: true
+  skip-cert-verify: false
+  sni: hk.catxstar.com
   type: trojan
   udp: true
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -1103,7 +1094,7 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇲🇾[www.v2nodes.com] trojan-MY-...
+- name: 🏳[www.v2nodes.com] trojan-
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
@@ -1117,13 +1108,16 @@ proxies:
   sni: qwec35.sadmartini.com
   type: trojan
   udp: true
-- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  port: 55619
-  server: 152.175.12.244
+- auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  name: 🇳🇱 荷兰 | NLD
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.91
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  sni: api.push.apple.com
+  type: hysteria2
 - name: 美国 028
   type: trojan
   network: ws
@@ -4510,6 +4504,18 @@ proxies:
   password: 7e70223b-f331-41d5-9313-02b8d2df2885
   skip-cert-verify: true
   sni: d.usj1.cat.bilibili.com
+- name: 美国 240
+  type: trojan
+  network: ws
+  server: 104.16.174.34
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
 - type: vmess
   name: 🇳🇬NG尼日利亚
   server: 31.57.98.15
@@ -6307,33 +6313,32 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (40)#2
   - US美国(mibei77.com 米贝节点分享) (43)#2
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@monix_shop8 🇳🇱'
   - '@OutlineReleasedKey'
   - '@VPsave'
   - 🚹97@v2ray_configs_pools
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
-  - 🇸🇬SG-🚀@VPNine1
-  - 🇰🇷KR-🚀@VPNine1
+  - '🇸🇬 新加坡 | SGP #5'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - 🇦🇺250578 | ⚡️Telegram = t.me/S...
   - '@KAFING_2'
   - '@KAFING_2 #1'
-  - '@bored_vpn'
-  - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #3'
+  - 🇺🇸251192 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #4'
+  - '@OutlineReleasedKey #5'
+  - '@V2rayNPVTConfig'
   - '@confiig_hub #1'
-  - JP_speednode_0047
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 美国5|@ripaojiedian
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
+  - JP_speednode_0046
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 🏳[www.v2nodes.com] trojan-
+  - 美国5|@ripaojiedian
+  - 🇳🇱 荷兰 | NLD
   - 美国 028
   - 乌克兰 005
   - 其他 016
@@ -6652,6 +6657,7 @@ proxy-groups:
   - 美国 236
   - 美国 237
   - 美国 239
+  - 美国 240
   - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
@@ -6863,33 +6869,32 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (40)#2
   - US美国(mibei77.com 米贝节点分享) (43)#2
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@monix_shop8 🇳🇱'
   - '@OutlineReleasedKey'
   - '@VPsave'
   - 🚹97@v2ray_configs_pools
-  - '@OutlineReleasedKey #1'
+  - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
-  - 🇸🇬SG-🚀@VPNine1
-  - 🇰🇷KR-🚀@VPNine1
+  - '🇸🇬 新加坡 | SGP #5'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
-  - 🇦🇺250578 | ⚡️Telegram = t.me/S...
   - '@KAFING_2'
   - '@KAFING_2 #1'
-  - '@bored_vpn'
-  - '@OutlineReleasedKey #2'
-  - '@OutlineReleasedKey #3'
+  - 🇺🇸251192 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #4'
+  - '@OutlineReleasedKey #5'
+  - '@V2rayNPVTConfig'
   - '@confiig_hub #1'
-  - JP_speednode_0047
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 美国5|@ripaojiedian
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
+  - JP_speednode_0046
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 🏳[www.v2nodes.com] trojan-
+  - 美国5|@ripaojiedian
+  - 🇳🇱 荷兰 | NLD
   - 美国 028
   - 乌克兰 005
   - 其他 016
@@ -7208,6 +7213,7 @@ proxy-groups:
   - 美国 236
   - 美国 237
   - 美国 239
+  - 美国 240
   - 🇳🇬NG尼日利亚
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
