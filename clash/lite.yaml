@@ -1,4 +1,4 @@
-# lite 2026-12-28 12:30 (UTC+8)
+# lite 2026-12-28 23:27 (UTC+8)
 # 549 nodes
 mixed-port: 7890
 allow-lan: false
@@ -869,212 +869,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: برای اتصال دائمی جوین شو🎐 Tele...
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
-- name: '@VPsave'
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
-  server: 134.65.224.86
-  sni: hy1.kipfel.dev
-  tls: false
-  type: hysteria2
-- name: 🚹97@v2ray_configs_pools
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  port: 443
-  server: 108.181.9.242
-  skip-cert-verify: true
-  sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #2'
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  port: 37447
-  server: 31.56.184.37
-  sni: sin.wolfrzb.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
-  obfs: salamander
-  obfs-password: eqzkfwjlso4xl4dn
-  password: 55sr4jfcmwvaddh4
-  port: 27822
-  server: dl.shayanshopsoftnew.ir
-  skip-cert-verify: false
-  sni: dl.shayanshopsoftnew.ir
-  tls: false
-  type: hysteria2
-- name: 🇩🇪251948 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
-- name: Telegram:@v2rayng3
-  obfs: salamander
-  obfs-password: uw9b2qq5rx
-  password: 6aab8efdf13945829ae3699c342be406
-  port: 443
-  server: 31.76.80.69
-  skip-cert-verify: false
-  sni: fiproxy1.lockdwn.com
-  tls: false
-  type: hysteria2
-- name: '@EXPRESSVPN_420'
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
-  password: 71rv8razg7dylovi
-  port: 30000
-  server: 128.140.7.223
-  skip-cert-verify: false
-  sni: dash.mahdighofran.xyz
-  tls: false
-  type: hysteria2
-- name: 🚹100@v2ray_configs_pools
-  password: AJ02ZEa6nTedX4HpVsdk
-  port: 8444
-  server: 176.122.142.220
-  skip-cert-verify: true
-  sni: www.lovelive-anime.jp
-  tls: false
-  type: hysteria2
-- name: 🇷🇴252049 | ⚡️Telegram = t.me/S...
-  password: Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0
-  port: 8080
-  server: 85.204.107.178
-  skip-cert-verify: true
-  sni: hopp-romania-new.roxa.org
-  tls: false
-  type: hysteria2
-- name: 🇷🇴252050 | ⚡️Telegram = t.me/S...
-  password: Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0
-  port: 8080
-  server: 85.204.107.181
-  skip-cert-verify: true
-  sni: hopp-romania-new.roxa.org
-  tls: false
-  type: hysteria2
-- name: 🩵+@Azarakhsh_Proxy+🩷
-  obfs: salamander
-  obfs-password: KevinZakarian
-  password: KevinZakarian
-  port: 8443
-  server: 179.61.132.96
-  skip-cert-verify: true
-  sni: 179.61.132.96
-  tls: false
-  type: hysteria2
-- name: Tel-@ProxyMtAlpha🪆 5
-  obfs: salamander
-  obfs-password: SalamanderNL2026
-  password: NL2026hy
-  port: 8443
-  server: 147.45.149.88
-  skip-cert-verify: false
-  sni: nl.nobelchat.ru
-  tls: false
-  type: hysteria2
-- name: '@prrofile_purple | ViP ⚡'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: Telegram
-  port: 443
-  server: 179.61.138.145
-  skip-cert-verify: false
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: Telegram@vpnjey
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VpNJEy
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #1'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VpNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '@KAFING_2'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 181.214.99.162
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '@KAFING_2 #2'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 5.175.249.174
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #3'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 23.82.99.162
-  skip-cert-verify: true
-  sni: dal3.freeguard.org
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #4'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 51.81.87.73
-  sni: rs6.freeguard.org
-  tls: false
-  type: hysteria2
-- name: '@OutlineReleasedKey #5'
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: 50.7.38.243
-  sni: promo.betust.net
-  tls: false
-  type: hysteria2
-- name: 🇫🇷FR-🚀@VPNine1
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: '@confiig_hub #1'
-  obfs: salamander
-  obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
-  password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
-  port: 443
-  server: 130.49.161.70
-  skip-cert-verify: false
-  sni: hy2.aspidnet.xyz
-  tls: false
-  type: hysteria2
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1121,12 +916,66 @@ proxies:
   sni: qwec35.sadmartini.com
   type: trojan
   udp: true
-- name: 🇳🇱NL_14|3.3MB/s
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+- alpn:
+  - h3
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  down: 200
+  name: 🇳🇱 荷兰 | NLD 6
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.94
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  udp: true
+  up: 100
+- name: 🇫🇷FR_1|3.9MB/s
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 212.34.137.105
-  skip-cert-verify: false
-  sni: shorts.blog-forme.ru
+  server: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-fr-001.fastervpn.world
+  type: hysteria2
+- name: 🇫🇷FR_3|1.8MB/s
+  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  port: 8443
+  server: 135.126.18.11
+  sni: fr.static-s3.org
+  type: hysteria2
+  x-toolall-mihomo: true
+- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  name: 🇩🇪 德国 | DEU 14
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  port: 8444
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇨🇦CA_1|2.5MB/s
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  x-toolall-mihomo: true
+- name: '🇩🇪 德国 | DEU #13'
+  obfs: salamander
+  obfs-password: salamander
+  password: capadm541bb988
+  port: 443
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
   type: hysteria2
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
@@ -1136,54 +985,6 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: 🇰🇷 韩国 | KOR
-  server: 3.38.185.207
-  port: 443
-  type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  sni: 3.38.185.207
-  skip-cert-verify: true
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 2
-  server: deltakronecker.loc.cc
-  port: 443
-  type: hysteria2
-  password: user1:aVN6rsjMMHis_sml6kkRb_BWyxxhXbSGsPk51R2zQnY
-  auth: user1:aVN6rsjMMHis_sml6kkRb_BWyxxhXbSGsPk51R2zQnY
-  sni: deltakronecker.loc.cc
-  skip-cert-verify: true
-  alpn:
-  - h3
-  obfs: gecko
-  obfs-password: gd30JyKpLwHx7nLenfvr
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 172.235.164.147
-  port: 47751
-  type: hysteria2
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  sni: api.push.apple.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇳🇱NL_23|2.8MB/s
-  network: ws
-  password: vP!XvZBNdw.e*ddSgmH!
-  port: 2096
-  server: 188.114.96.0
-  skip-cert-verify: false
-  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
 - name: 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
   alpn:
   - h3
@@ -1530,7 +1331,7 @@ proxies:
     path: /tvpn-trojan/bg
     headers:
       Host: orbylume.my.to
-- name: 🇰🇷KR-43.200.1.210-0406 | 0.0MB
+- name: 🇰🇷KR-43.200.1.210-0406 | 93.459MB
   server: 43.200.1.210
   port: 443
   type: trojan
@@ -3267,7 +3068,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
 - name: 🇧🇪 比利时 | BEL
-  server: 82.152.192.192
+  server: 212.135.82.7
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -3279,9 +3080,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-  udp: true
-- name: ProxyPool | 🇧🇷 巴西 | BRA 6
-  server: 151.244.213.16
+- name: 🇨🇭 瑞士 | CHE
+  server: 178.83.209.160
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -3293,146 +3093,77 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-  udp: true
-- name: 🇨🇿 捷克 | CZE
-  server: 46.28.70.173
+- name: 🇩🇪 德国 | DEU 11
+  server: de2.lalibobi.online
   port: 443
   type: vless
-  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
-    short-id: 2c15383bd35ced09
-  servername: www.ubuntu.com
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇪🇪 爱沙尼亚 | EST
+  server: 144.31.34.176
+  port: 443
+  type: vless
+  uuid: da2eb7cb-3d82-597a-80de-ddde254f8b0e
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aOSsn0B4042rLVuAjStrz6tpQDVwqtQ619j9FO7t120
+    short-id: 8f014b41474a5b8f
+  servername: e6.cookiesvpn.top
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: ProxyPool | 🇩🇪 德国 | DEU 2
-  server: 27septgerm.site
-  port: 443
+- name: 🇫🇷 法国 | FRA 2
+  server: 51.159.222.34
+  port: 8620
   type: vless
-  uuid: 095b6e01-7358-4704-b3fe-8602840d03fb
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: cRcMHBINYhopxGeYOT1E4LPSyrsdLCd7DM3Gvns1PCU
-    short-id: ae4e275e5d113779
-  servername: 27septgerm.site
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /475773b5b7fa/a8c60ea7
-    host: 27septgerm.site
-    mode: auto
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: nongm.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: ProxyPool | 🇩🇪 德国 | DEU 6
-  server: 45.88.182.244
+- name: 🇫🇷 法国 | FRA 4
+  server: 51.158.54.192
+  port: 5510
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: asperioresaz.biz
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇭🇰 香港 | HKG 3
+  server: 8.217.1.203
   port: 8443
   type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: stream.study.golangwikito.cfd
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
-- name: 🇩🇪 德国 | DEU 19
-  server: 85.192.31.110
-  port: 11443
-  type: vless
-  uuid: 05522c21-2c05-47eb-824c-75aaa8f2b718
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0
-    short-id: c51cb1633e08f229
-  servername: library.noralvio.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: ProxyPool | 🇪🇸 西班牙 | ESP
-  server: 151.247.78.70
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇮🇱 以色列 | ISR
-  server: ee09a3g.uk1.hopnode.icu
-  port: 443
-  type: vless
-  uuid: 79b7083f-5117-4c74-8e8a-46ae995ba202
-  tls: true
-  reality-opts:
-    public-key: lBabYhDV4bAD5nUjrADZlWu3GZFdeRKSEqlHoO0B8QQ
-    short-id: ae9f520a4c99a90a
-  servername: ee09a3g.uk1.hopnode.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: ee09a3g.uk1.hopnode.icu
-    mode: auto
-  udp: true
-- name: 🇮🇳 印度 | IND
-  server: 103.227.210.196
-  port: 443
-  type: vless
-  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
-    short-id: 8a3e55808583dedd
-  servername: www.ubuntu.com
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇰🇿 哈萨克斯坦 | KAZ
-  server: 136.176.125.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: 🇱🇻 拉脱维亚 | LVA
-  server: 302fe5g.lv2.velvetoak.icu
-  port: 443
-  type: vless
-  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
-  tls: true
-  reality-opts:
-    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
-    short-id: 2c7761afdc8e0830
-  servername: 302fe5g.lv2.velvetoak.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: 302fe5g.lv2.velvetoak.icu
-    mode: auto
-  udp: true
-- name: 🇳🇱 荷兰 | NLD
+- name: 🇳🇱 荷兰 | NLD 3
   server: 164.37.224.249
   port: 443
   type: vless
@@ -3450,338 +3181,131 @@ proxies:
     mode: auto
   udp: true
 - name: 🇳🇱 荷兰 | NLD 4
-  server: nlroutes.space
+  server: newnetherpodhod.best
   port: 443
   type: vless
   uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
   tls: true
   reality-opts:
-    public-key: bV8KvHq11uZPILrT8kjURC1meaePUbgx1ura6-tIFgQ
-    short-id: 5b19333c92ebbbd5
-  servername: nlroutes.space
+    public-key: -zXmPx7HTK3H0L0Vsn8QUZKbgI6yjkt8s1rwdpdtP2A
+    short-id: ecf3f2708ffb70c4
+  servername: newnetherpodhod.best
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
-    path: /69cfabef9488/24a2e1fa
-    host: nlroutes.space
+    path: /f7428e295948/ad843a25
+    host: newnetherpodhod.best
     mode: auto
   udp: true
-- name: 🇸🇪 瑞典 | SWE
-  server: 6d0d3ct.se5.h1clayd.shop
+- name: 🇳🇱 荷兰 | NLD 5
+  server: 13.141.36.33
   port: 443
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  servername: 80cb66x.nl13.h1clayd.click
   client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /d610f026b146
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+  udp: true
+- name: 🇵🇱 波兰 | POL
+  server: 19636dx.pl15.hollins.pics
+  port: 443
+  type: vless
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  tls: true
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
+  servername: 19636dx.pl15.hollins.pics
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /b8781628721c
+    host: 19636dx.pl15.hollins.pics
+    mode: auto
+  udp: true
+- name: 🇵🇱 波兰 | POL 2
+  server: 736ad4x.pl9.pellwick.top
+  port: 443
+  type: vless
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  tls: true
+  reality-opts:
+    public-key: FMPEWEAKuMAf6ctTBsJsbyBcOOQUEaCg8q1sTPyMelY
+    short-id: 28fcf2c0380198f5
+  servername: 736ad4x.pl9.pellwick.top
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /ddc52d57ac92
+    host: 736ad4x.pl9.pellwick.top
+    mode: auto
+  udp: true
+- name: 🇵🇱 波兰 | POL 3
+  server: 79.182.72.100
+  port: 443
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 5
+  server: 121.127.34.133
+  port: 443
+  type: vless
+  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
+    short-id: 1008dc7c
+  servername: addons.mozilla.org
+  client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇯🇵 日本3|@ripaojiedian
-  server: 139.162.91.182
+- name: 🇺🇸 美国 | USA 10
+  server: 137.175.6.37
   port: 443
   type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 6750c192-ebcb-4e03-9e1f-b4d5576f7222
   tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国1|@ripaojiedian
-  server: 172.233.129.172
-  port: 443
-  type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国|@ripaojiedian
-  server: 172.235.51.71
-  port: 443
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇯🇵 日本2|@ripaojiedian
-  server: 139.162.91.137
-  port: 443
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇯🇵 日本|@ripaojiedian
-  server: 45.63.127.213
-  port: 443
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇺🇸 美国2|@ripaojiedian
-  server: 172.235.50.209
-  port: 443
-  type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇹🇼 台湾2|@ripaojiedian
-  server: 130.94.36.68
-  port: 443
-  type: vless
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  tls: true
-  tfo: false
   flow: xtls-rprx-vision
-  skip-cert-verify: true
   reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: 5d8f27f6f68c50ed
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇩🇪 德国2|@ripaojiedian
-  server: 47.254.173.61
-  port: 443
-  type: vless
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: ed01ae834922b965
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港|@ripaojiedian
-  server: hk-2.fzvip1.com
-  port: 24131
-  type: vless
-  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-    short-id: '88112784'
-  servername: www.lamer.com.hk
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇮🇳 印度|@ripaojiedian
-  server: 217.217.250.170
-  port: 443
-  type: vless
-  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
-    short-id: 79ce32eef8138ae8
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本1|@ripaojiedian
-  server: 107.148.1.50
-  port: 443
-  type: vless
-  uuid: e44d8223-c60d-46bc-a883-582d46c10901
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇰🇷 韩国|@ripaojiedian
-  server: 107.149.126.46
-  port: 443
-  type: vless
-  uuid: c5b9a993-f3f2-422d-a98c-eee34a9ed187
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本4|@ripaojiedian
-  server: 172.105.239.77
-  port: 443
-  type: vless
-  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
-    short-id: a7b8e87d
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇲🇾 马来西亚|@ripaojiedian
-  server: 104.233.251.176
-  port: 443
-  type: vless
-  uuid: 6cff39a6-1e07-4cb4-b899-0059e31ca7ed
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-    short-id: 8bf0455972fa9141
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 新加坡|@ripaojiedian
-  server: 107.149.188.183
-  port: 443
-  type: vless
-  uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇹🇼 台湾|@ripaojiedian
-  server: 104.192.82.65
-  port: 443
-  type: vless
-  uuid: 77825f08-71aa-4ddc-9890-526d3d26ce60
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
   servername: www.apple.com
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇺🇸 美国3|@ripaojiedian
-  server: 172.233.137.94
-  port: 443
+- name: 🇺🇸 美国 | USA 17
+  server: 169.197.141.182
+  port: 52014
   type: vless
-  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  tfo: false
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
-    short-id: 9ff1b261
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
   udp: true
 - type: vless
   name: US美国(mibei77.com 米贝节点分享) (15)#3
@@ -5961,6 +5485,699 @@ proxies:
     path: /
     headers:
       Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+- type: vless
+  name: US美国(mibei77.com 米贝节点分享) (32)
+  server: 104.21.33.59
+  port: 443
+  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
+  udp: true
+  tls: true
+  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  sni: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
+    headers:
+      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+- type: vless
+  name: SG新加坡(mibei77.com 米贝节点分享)
+  server: specialforces.asia
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  servername: microsoft.com
+  sni: microsoft.com
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: PL波兰(mibei77.com 米贝节点分享) (9)
+  server: 27.50.48.102
+  port: 443
+  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+  udp: true
+  tls: true
+  servername: vless2-8vx.pages.dev
+  sni: vless2-8vx.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vless2-8vx.pages.dev
+- type: vless
+  name: PL波兰(mibei77.com 米贝节点分享) (10)
+  server: 104.24.225.89
+  port: 443
+  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  udp: true
+  tls: true
+  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+  sni: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vl/c5r0drvdsoezo90ujw3stijxlpfwzod?ed=2560
+    headers:
+      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+- type: vless
+  name: PL波兰(mibei77.com 米贝节点分享) (11)
+  server: 172.67.141.182
+  port: 443
+  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
+  udp: true
+  tls: true
+  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+  sni: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vl/kspdmco70dfoxfs292o2nv6ypt?ed=2560#telegram---planb_net---planb_net---planb_net---planb_net
+    headers:
+      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+- type: vless
+  name: PL波兰(mibei77.com 米贝节点分享) (12)
+  server: 172.66.44.124
+  port: 8443
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  udp: true
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  sni: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /9boznyvq8vdrvsyx?ed=2560fp=randomized
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- type: vless
+  name: NL荷兰(mibei77.com 米贝节点分享)
+  server: saas.sin.fan
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  udp: true
+  tls: true
+  servername: v1-24z.pages.dev
+  sni: v1-24z.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: v1-24z.pages.dev
+- type: vless
+  name: JP日本(mibei77.com 米贝节点分享) (2)
+  server: 154.31.112.237
+  port: 26418
+  uuid: ab2a5cc0-11d1-4bc4-a9d4-b5654ad18dc4
+  udp: true
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  sni: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (22)
+  server: 162.159.152.69
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: xx.jimobenpao.com
+  sni: xx.jimobenpao.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (24)
+  server: 217.217.235.15
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: v1n3.11676767.xyz
+  sni: v1n3.11676767.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (25)
+  server: 194.180.191.200
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: v2n5.11676767.xyz
+  sni: v2n5.11676767.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /doujin/channels/cb
+    headers:
+      Host: v2n5.11676767.xyz
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (26)
+  server: 193.180.209.28
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: v1n3.11676767.xyz
+  sni: v1n3.11676767.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /go.php/products
+    headers:
+      Host: v1n3.11676767.xyz
+- type: vless
+  name: DE德国(mibei77.com 米贝节点分享) (27)
+  server: 93.115.240.120
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: vp4.1145678.xyz
+  sni: vp4.1145678.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wenku/comics
+    headers:
+      Host: vp4.1145678.xyz
+- type: vless
+  name: CA加拿大(mibei77.com 米贝节点分享)
+  server: 172.64.149.88
+  port: 443
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  udp: true
+  tls: true
+  servername: top-e4s.pages.dev
+  sni: top-e4s.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: top-e4s.pages.dev
+- type: vless
+  name: 乌克兰(mibei77.com 米贝节点分享)
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  servername: uk1.connectsuite.org
+  sni: uk1.connectsuite.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇺🇸US_2364|1.6MB/s|A004-260618 [030914171556]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 172.64.145.110
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.117 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2387|1.7MB/s|M003-260806 [04d6e0df5676]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: www.garmin.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2497|822KB/s|M003-260806 [0b048b2ebe4d]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 100.62.176.71
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto C Build/NRD90M.059) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
+  xudp: true
+  packet-encoding: xudp
+  servername: aws26-31bb.ir-learn.com
+- name: 🇺🇸US_2478|1.5MB/s|M003-260806 [0be7fec7c2f6]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.16.20.118
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.17
+        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2458|1.4MB/s|B007-260618 [0eb1c12009c3]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.17.31.117
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/31.0.1650.57 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2303|805KB/s|A004-260618 [0fe680fcf307]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: xx.jimobenpao.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇨🇦CA_243|732KB/s|M003-260806 [10e861c1565b]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 16.52.223.57
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
+  xudp: true
+  packet-encoding: xudp
+  servername: aws12-4383.ir-learn.com
+- name: 🇨🇦CA_239|712KB/s|M003-260806 [19caae2bd77e]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: aws12-4383.ir-learn.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+        (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
+  xudp: true
+  packet-encoding: xudp
+  servername: aws12-4383.ir-learn.com
+- name: 🇺🇸US_2547|1.0MB/s|M003-260806 [19e0f26aadef]
+  alpn:
+  - http/1.1
+  client-fingerprint: edge
+  encryption: none
+  network: ws
+  port: 443
+  server: 104.17.134.117
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2347|640KB/s|A004-260618 [19fcf989a41a]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.18.94.107
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇨🇦CA_232|733KB/s|B007-260618 [1aaac8d54906]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: aws21-d83b.ir-learn.com
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+  xudp: true
+  packet-encoding: xudp
+  servername: aws21-d83b.ir-learn.com
+- name: 🇺🇸US_1866|2.0MB/s|P002-260618 [1c76daa0e74a]
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  network: xhttp
+  port: 443
+  server: usir.vgs.net.tr
+  sub_tag: P002-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  xhttp-opts:
+    host: usir.vgs.net.tr
+    mode: auto
+    path: /requestdatasources
+    x-padding-bytes: 100-1000
+  servername: digikala.vgs.net.tr
+- name: 🇨🇦CA_230|729KB/s|B007-260618 [2156eab8b748]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 15.175.80.35
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.76 Safari/537.36
+    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
+  xudp: true
+  packet-encoding: xudp
+  servername: aws75-bc96.ir-learn.com
+- name: 🇺🇸US_2379|572KB/s|M003-260806 [219cb7a0deb1]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.17.205.68
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.111 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2486|742KB/s|M003-260806 [28e2e840d949]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 162.159.153.144
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2299|1.5MB/s|A004-260618 [29b41a1f9771]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: www.musinsa.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/64.0.3282.186 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2306|1.3MB/s|A004-260618 [3176b1416554]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: cloudflare.182682.xyz
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/42.0.2311.135 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2477|1.6MB/s|M003-260806 [33be8f53af70]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 104.16.117.219
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇺🇸US_2093|1.5MB/s|M003-260806 [374390b958cb]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: aws27-a0b2.ir-learn.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/68.0.3440.106 Safari/537.36
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+  xudp: true
+  packet-encoding: xudp
+  servername: aws27-a0b2.ir-learn.com
+- name: 🇺🇸US_2363|699KB/s|A004-260618 [3cd4e1dc5918]
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 162.159.153.209
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
+- name: 🇨🇦CA_244|592KB/s|M003-260806 [3edb4adf2601]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 16.54.198.13
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+  xudp: true
+  packet-encoding: xudp
+  servername: aws48-a255.ir-learn.com
+- name: 🇺🇸US_2549|1.5MB/s|M003-260806 [48e827613f10]
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 172.67.161.104
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: xx.jimobenpao.com
 - type: vmess
   name: 🇮🇹IT意大利
   server: 202.50.253.69
@@ -7737,40 +7954,18 @@ proxy-groups:
   - 🇺🇸US_2194|532KB/s|M003-260806 [1c69d6f80096]
   - 🇯🇵JP_31|718KB/s|A004-260618 [dfe9d78ddcae]
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - برای اتصال دائمی جوین شو🎐 Tele...
-  - '@VPsave'
-  - 🚹97@v2ray_configs_pools
-  - '@OutlineReleasedKey #2'
-  - ' ⚜️Join ->[Telegram:tik7net_vp...'
-  - 🇩🇪251948 | ⚡️Telegram = t.me/S...
-  - Telegram:@v2rayng3
-  - '@EXPRESSVPN_420'
-  - 🚹100@v2ray_configs_pools
-  - 🇷🇴252049 | ⚡️Telegram = t.me/S...
-  - 🇷🇴252050 | ⚡️Telegram = t.me/S...
-  - 🩵+@Azarakhsh_Proxy+🩷
-  - Tel-@ProxyMtAlpha🪆 5
-  - '@prrofile_purple | ViP ⚡'
-  - Telegram@vpnjey
-  - 'Telegram@vpnjey #1'
-  - '@KAFING_2'
-  - '@KAFING_2 #2'
-  - '@OutlineReleasedKey #3'
-  - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - 🇫🇷FR-🚀@VPNine1
-  - '@confiig_hub #1'
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_14|3.3MB/s
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇫🇷FR_1|3.9MB/s
+  - 🇫🇷FR_3|1.8MB/s
+  - 🇩🇪 德国 | DEU 14
+  - 🇨🇦CA_1|2.5MB/s
+  - '🇩🇪 德国 | DEU #13'
   - JP_speednode_0046
-  - 🇰🇷 韩国 | KOR
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇳🇱NL_23|2.8MB/s
   - 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
   - 🇺🇸US_687|934KB/s|F003-260618 [0fb219986dc9]
   - 🇺🇸US_2019|1.8MB/s|M003-260806 [37259734a892]
@@ -7791,7 +7986,7 @@ proxy-groups:
   - 🇺🇸US_199|661KB/s|M003-260806 [e7838015d398]
   - 🇺🇸US_109|931KB/s|B004-260618 [fbd74336103e]
   - 🇩🇪_DE_德国_IPV4
-  - 🇰🇷KR-43.200.1.210-0406 | 0.0MB
+  - 🇰🇷KR-43.200.1.210-0406 | 93.459MB
   - ❓未知丨yoyapai.com
   - ❓未知丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
@@ -7907,36 +8102,21 @@ proxy-groups:
   - 土耳其(mibei77.com 米贝节点分享)
   - JP日本(mibei77.com 米贝节点分享) (5)
   - 🇧🇪 比利时 | BEL
-  - ProxyPool | 🇧🇷 巴西 | BRA 6
-  - 🇨🇿 捷克 | CZE
-  - ProxyPool | 🇩🇪 德国 | DEU 2
-  - ProxyPool | 🇩🇪 德国 | DEU 6
-  - 🇩🇪 德国 | DEU 19
-  - ProxyPool | 🇪🇸 西班牙 | ESP
-  - 🇮🇱 以色列 | ISR
-  - 🇮🇳 印度 | IND
-  - 🇰🇿 哈萨克斯坦 | KAZ
-  - 🇱🇻 拉脱维亚 | LVA
-  - 🇳🇱 荷兰 | NLD
+  - 🇨🇭 瑞士 | CHE
+  - 🇩🇪 德国 | DEU 11
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇫🇷 法国 | FRA 2
+  - 🇫🇷 法国 | FRA 4
+  - 🇭🇰 香港 | HKG 3
+  - 🇳🇱 荷兰 | NLD 3
   - 🇳🇱 荷兰 | NLD 4
-  - 🇸🇪 瑞典 | SWE
-  - 🇯🇵 日本3|@ripaojiedian
-  - 🇺🇸 美国1|@ripaojiedian
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇯🇵 日本2|@ripaojiedian
-  - 🇯🇵 日本|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇹🇼 台湾2|@ripaojiedian
-  - 🇩🇪 德国2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇮🇳 印度|@ripaojiedian
-  - 🇯🇵 日本1|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - 🇯🇵 日本4|@ripaojiedian
-  - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇸🇬 新加坡|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
+  - 🇳🇱 荷兰 | NLD 5
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 17
   - US美国(mibei77.com 米贝节点分享) (15)#3
   - US美国(mibei77.com 米贝节点分享) (16)#3
   - US美国(mibei77.com 米贝节点分享) (17)#2
@@ -8083,6 +8263,43 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (26)
   - US美国(mibei77.com 米贝节点分享) (28)
   - US美国(mibei77.com 米贝节点分享) (31)
+  - US美国(mibei77.com 米贝节点分享) (32)
+  - SG新加坡(mibei77.com 米贝节点分享)
+  - PL波兰(mibei77.com 米贝节点分享) (9)
+  - PL波兰(mibei77.com 米贝节点分享) (10)
+  - PL波兰(mibei77.com 米贝节点分享) (11)
+  - PL波兰(mibei77.com 米贝节点分享) (12)
+  - NL荷兰(mibei77.com 米贝节点分享)
+  - JP日本(mibei77.com 米贝节点分享) (2)
+  - DE德国(mibei77.com 米贝节点分享) (22)
+  - DE德国(mibei77.com 米贝节点分享) (24)
+  - DE德国(mibei77.com 米贝节点分享) (25)
+  - DE德国(mibei77.com 米贝节点分享) (26)
+  - DE德国(mibei77.com 米贝节点分享) (27)
+  - CA加拿大(mibei77.com 米贝节点分享)
+  - 乌克兰(mibei77.com 米贝节点分享)
+  - 🇺🇸US_2364|1.6MB/s|A004-260618 [030914171556]
+  - 🇺🇸US_2387|1.7MB/s|M003-260806 [04d6e0df5676]
+  - 🇺🇸US_2497|822KB/s|M003-260806 [0b048b2ebe4d]
+  - 🇺🇸US_2478|1.5MB/s|M003-260806 [0be7fec7c2f6]
+  - 🇺🇸US_2458|1.4MB/s|B007-260618 [0eb1c12009c3]
+  - 🇺🇸US_2303|805KB/s|A004-260618 [0fe680fcf307]
+  - 🇨🇦CA_243|732KB/s|M003-260806 [10e861c1565b]
+  - 🇨🇦CA_239|712KB/s|M003-260806 [19caae2bd77e]
+  - 🇺🇸US_2547|1.0MB/s|M003-260806 [19e0f26aadef]
+  - 🇺🇸US_2347|640KB/s|A004-260618 [19fcf989a41a]
+  - 🇨🇦CA_232|733KB/s|B007-260618 [1aaac8d54906]
+  - 🇺🇸US_1866|2.0MB/s|P002-260618 [1c76daa0e74a]
+  - 🇨🇦CA_230|729KB/s|B007-260618 [2156eab8b748]
+  - 🇺🇸US_2379|572KB/s|M003-260806 [219cb7a0deb1]
+  - 🇺🇸US_2486|742KB/s|M003-260806 [28e2e840d949]
+  - 🇺🇸US_2299|1.5MB/s|A004-260618 [29b41a1f9771]
+  - 🇺🇸US_2306|1.3MB/s|A004-260618 [3176b1416554]
+  - 🇺🇸US_2477|1.6MB/s|M003-260806 [33be8f53af70]
+  - 🇺🇸US_2093|1.5MB/s|M003-260806 [374390b958cb]
+  - 🇺🇸US_2363|699KB/s|A004-260618 [3cd4e1dc5918]
+  - 🇨🇦CA_244|592KB/s|M003-260806 [3edb4adf2601]
+  - 🇺🇸US_2549|1.5MB/s|M003-260806 [48e827613f10]
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
@@ -8293,40 +8510,18 @@ proxy-groups:
   - 🇺🇸US_2194|532KB/s|M003-260806 [1c69d6f80096]
   - 🇯🇵JP_31|718KB/s|A004-260618 [dfe9d78ddcae]
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - برای اتصال دائمی جوین شو🎐 Tele...
-  - '@VPsave'
-  - 🚹97@v2ray_configs_pools
-  - '@OutlineReleasedKey #2'
-  - ' ⚜️Join ->[Telegram:tik7net_vp...'
-  - 🇩🇪251948 | ⚡️Telegram = t.me/S...
-  - Telegram:@v2rayng3
-  - '@EXPRESSVPN_420'
-  - 🚹100@v2ray_configs_pools
-  - 🇷🇴252049 | ⚡️Telegram = t.me/S...
-  - 🇷🇴252050 | ⚡️Telegram = t.me/S...
-  - 🩵+@Azarakhsh_Proxy+🩷
-  - Tel-@ProxyMtAlpha🪆 5
-  - '@prrofile_purple | ViP ⚡'
-  - Telegram@vpnjey
-  - 'Telegram@vpnjey #1'
-  - '@KAFING_2'
-  - '@KAFING_2 #2'
-  - '@OutlineReleasedKey #3'
-  - '@OutlineReleasedKey #4'
-  - '@OutlineReleasedKey #5'
-  - 🇫🇷FR-🚀@VPNine1
-  - '@confiig_hub #1'
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_14|3.3MB/s
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇫🇷FR_1|3.9MB/s
+  - 🇫🇷FR_3|1.8MB/s
+  - 🇩🇪 德国 | DEU 14
+  - 🇨🇦CA_1|2.5MB/s
+  - '🇩🇪 德国 | DEU #13'
   - JP_speednode_0046
-  - 🇰🇷 韩国 | KOR
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇳🇱NL_23|2.8MB/s
   - 🇺🇸US_1091|966KB/s|B004-260618 [053dc9ed168c]
   - 🇺🇸US_687|934KB/s|F003-260618 [0fb219986dc9]
   - 🇺🇸US_2019|1.8MB/s|M003-260806 [37259734a892]
@@ -8347,7 +8542,7 @@ proxy-groups:
   - 🇺🇸US_199|661KB/s|M003-260806 [e7838015d398]
   - 🇺🇸US_109|931KB/s|B004-260618 [fbd74336103e]
   - 🇩🇪_DE_德国_IPV4
-  - 🇰🇷KR-43.200.1.210-0406 | 0.0MB
+  - 🇰🇷KR-43.200.1.210-0406 | 93.459MB
   - ❓未知丨yoyapai.com
   - ❓未知丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (3)
@@ -8463,36 +8658,21 @@ proxy-groups:
   - 土耳其(mibei77.com 米贝节点分享)
   - JP日本(mibei77.com 米贝节点分享) (5)
   - 🇧🇪 比利时 | BEL
-  - ProxyPool | 🇧🇷 巴西 | BRA 6
-  - 🇨🇿 捷克 | CZE
-  - ProxyPool | 🇩🇪 德国 | DEU 2
-  - ProxyPool | 🇩🇪 德国 | DEU 6
-  - 🇩🇪 德国 | DEU 19
-  - ProxyPool | 🇪🇸 西班牙 | ESP
-  - 🇮🇱 以色列 | ISR
-  - 🇮🇳 印度 | IND
-  - 🇰🇿 哈萨克斯坦 | KAZ
-  - 🇱🇻 拉脱维亚 | LVA
-  - 🇳🇱 荷兰 | NLD
+  - 🇨🇭 瑞士 | CHE
+  - 🇩🇪 德国 | DEU 11
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇫🇷 法国 | FRA 2
+  - 🇫🇷 法国 | FRA 4
+  - 🇭🇰 香港 | HKG 3
+  - 🇳🇱 荷兰 | NLD 3
   - 🇳🇱 荷兰 | NLD 4
-  - 🇸🇪 瑞典 | SWE
-  - 🇯🇵 日本3|@ripaojiedian
-  - 🇺🇸 美国1|@ripaojiedian
-  - 🇺🇸 美国|@ripaojiedian
-  - 🇯🇵 日本2|@ripaojiedian
-  - 🇯🇵 日本|@ripaojiedian
-  - 🇺🇸 美国2|@ripaojiedian
-  - 🇹🇼 台湾2|@ripaojiedian
-  - 🇩🇪 德国2|@ripaojiedian
-  - 🇭🇰 香港|@ripaojiedian
-  - 🇮🇳 印度|@ripaojiedian
-  - 🇯🇵 日本1|@ripaojiedian
-  - 🇰🇷 韩国|@ripaojiedian
-  - 🇯🇵 日本4|@ripaojiedian
-  - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇸🇬 新加坡|@ripaojiedian
-  - 🇹🇼 台湾|@ripaojiedian
-  - 🇺🇸 美国3|@ripaojiedian
+  - 🇳🇱 荷兰 | NLD 5
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
+  - 🇺🇸 美国 | USA 5
+  - 🇺🇸 美国 | USA 10
+  - 🇺🇸 美国 | USA 17
   - US美国(mibei77.com 米贝节点分享) (15)#3
   - US美国(mibei77.com 米贝节点分享) (16)#3
   - US美国(mibei77.com 米贝节点分享) (17)#2
@@ -8639,6 +8819,43 @@ proxy-groups:
   - US美国(mibei77.com 米贝节点分享) (26)
   - US美国(mibei77.com 米贝节点分享) (28)
   - US美国(mibei77.com 米贝节点分享) (31)
+  - US美国(mibei77.com 米贝节点分享) (32)
+  - SG新加坡(mibei77.com 米贝节点分享)
+  - PL波兰(mibei77.com 米贝节点分享) (9)
+  - PL波兰(mibei77.com 米贝节点分享) (10)
+  - PL波兰(mibei77.com 米贝节点分享) (11)
+  - PL波兰(mibei77.com 米贝节点分享) (12)
+  - NL荷兰(mibei77.com 米贝节点分享)
+  - JP日本(mibei77.com 米贝节点分享) (2)
+  - DE德国(mibei77.com 米贝节点分享) (22)
+  - DE德国(mibei77.com 米贝节点分享) (24)
+  - DE德国(mibei77.com 米贝节点分享) (25)
+  - DE德国(mibei77.com 米贝节点分享) (26)
+  - DE德国(mibei77.com 米贝节点分享) (27)
+  - CA加拿大(mibei77.com 米贝节点分享)
+  - 乌克兰(mibei77.com 米贝节点分享)
+  - 🇺🇸US_2364|1.6MB/s|A004-260618 [030914171556]
+  - 🇺🇸US_2387|1.7MB/s|M003-260806 [04d6e0df5676]
+  - 🇺🇸US_2497|822KB/s|M003-260806 [0b048b2ebe4d]
+  - 🇺🇸US_2478|1.5MB/s|M003-260806 [0be7fec7c2f6]
+  - 🇺🇸US_2458|1.4MB/s|B007-260618 [0eb1c12009c3]
+  - 🇺🇸US_2303|805KB/s|A004-260618 [0fe680fcf307]
+  - 🇨🇦CA_243|732KB/s|M003-260806 [10e861c1565b]
+  - 🇨🇦CA_239|712KB/s|M003-260806 [19caae2bd77e]
+  - 🇺🇸US_2547|1.0MB/s|M003-260806 [19e0f26aadef]
+  - 🇺🇸US_2347|640KB/s|A004-260618 [19fcf989a41a]
+  - 🇨🇦CA_232|733KB/s|B007-260618 [1aaac8d54906]
+  - 🇺🇸US_1866|2.0MB/s|P002-260618 [1c76daa0e74a]
+  - 🇨🇦CA_230|729KB/s|B007-260618 [2156eab8b748]
+  - 🇺🇸US_2379|572KB/s|M003-260806 [219cb7a0deb1]
+  - 🇺🇸US_2486|742KB/s|M003-260806 [28e2e840d949]
+  - 🇺🇸US_2299|1.5MB/s|A004-260618 [29b41a1f9771]
+  - 🇺🇸US_2306|1.3MB/s|A004-260618 [3176b1416554]
+  - 🇺🇸US_2477|1.6MB/s|M003-260806 [33be8f53af70]
+  - 🇺🇸US_2093|1.5MB/s|M003-260806 [374390b958cb]
+  - 🇺🇸US_2363|699KB/s|A004-260618 [3cd4e1dc5918]
+  - 🇨🇦CA_244|592KB/s|M003-260806 [3edb4adf2601]
+  - 🇺🇸US_2549|1.5MB/s|M003-260806 [48e827613f10]
   - 🇮🇹IT意大利
   - 🇺🇸 US美國
   - 🇲🇽 墨西哥
