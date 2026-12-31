@@ -3,8 +3,7 @@ name: update-nodes
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "0 */6 * * *"
+  # 定时自动聚合已于 2027-01-01 应用户要求停用；需要更新时到 Actions 页手动 Run workflow
   workflow_dispatch:
 
 permissions:
@@ -34,7 +33,7 @@ jobs:
         run: |
           tag=$(curl -sL https://github.com/MetaCubeX/mihomo/releases.atom | grep -oE 'Repository/[0-9]+/[^<]+' | head -1 | sed 's|.*/||')
           echo "tag=$tag"
-          url=$(curl -sL "https://github.com/MetaCubeX/mihomo/releases/expanded_assets/$tag" | grep -oE 'href="[^"]*mihomo-linux-amd64-[^"]*\.gz"' | head -1 | cut -d'"' -f2)
+          url=$(curl -sL "https://github.com/MetaCubeX/mihomo/releases/expanded_assets/$tag" | grep -oE 'href="[^"]*mihomo-linux-amd64-[^"]*[.]gz"' | head -1 | cut -d'"' -f2)
           curl -sL "https://github.com$url" -o mihomo.gz
           gunzip -f mihomo.gz
           chmod +x mihomo
@@ -52,7 +51,7 @@ jobs:
           def pri(p):
               t = p.get("type")
               s = str(p).lower()
-              if str(p.get("name", "")).startswith("\u2605"):
+              if str(p.get("name", "")).startswith("★"):
                   return 0
               if t in ("trojan", "hysteria2", "tuic", "anytls"):
                   return 1
@@ -106,15 +105,15 @@ jobs:
                          "fallback": ["8.8.8.8", "1.1.1.1"]},
                  "proxies": sel,
                  "proxy-groups": [
-                     {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + names},
-                     {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
+                     {"name": "节点选择", "type": "select", "proxies": ["自动选择"] + names},
+                     {"name": "自动选择", "type": "url-test",
                       "url": "https://www.google.com/generate_204",
                       "interval": 600, "tolerance": 80, "lazy": False, "proxies": names}],
-                 "rules": ["GEOIP,CN,DIRECT", "MATCH,\u8282\u70b9\u9009\u62e9"]}
+                 "rules": ["GEOIP,CN,DIRECT", "MATCH,节点选择"]}
           now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
           os.makedirs("clash", exist_ok=True)
           with open("clash/lite.yaml", "w", encoding="utf-8") as f:
-              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)\n# {len(sel)} nodes\n")
+              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)" +chr(10)+ "# {len(sel)} nodes" +chr(10)+ "")
               yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
           print("lite nodes:", len(sel))
 
@@ -154,9 +153,9 @@ jobs:
                                         "path": "/etc/mihomo/cn.yaml"}},
               "proxies": rt,
               "proxy-groups": [
-                  {"name": "\u8282\u70b9\u9009\u62e9", "type": "select", "proxies": ["\u81ea\u52a8\u9009\u62e9"] + rnames},
+                  {"name": "节点选择", "type": "select", "proxies": ["自动选择"] + rnames},
                   # lazy: true + 半小时间隔：弱 CPU 路由器上频繁测速会把 CPU 压满，整网卡颈
-                  {"name": "\u81ea\u52a8\u9009\u62e9", "type": "url-test",
+                  {"name": "自动选择", "type": "url-test",
                    "url": "https://www.google.com/generate_204",
                    "interval": 1800, "tolerance": 150, "lazy": True, "proxies": rnames}],
               "rules": ["IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
@@ -168,10 +167,10 @@ jobs:
                         "DOMAIN-SUFFIX,lan,DIRECT", "DOMAIN-SUFFIX,local,DIRECT",
                         "DOMAIN-SUFFIX,cn,DIRECT"]
                        + [f"DOMAIN-SUFFIX,{x},DIRECT" for x in direct_domains]
-                       + ["RULE-SET,cn,DIRECT", "MATCH,\u8282\u70b9\u9009\u62e9"],
+                       + ["RULE-SET,cn,DIRECT", "MATCH,节点选择"],
           }
           with open("clash/router.yaml", "w", encoding="utf-8") as f:
-              f.write(f"# router {now:%Y-%m-%d %H:%M} (UTC+8)\n# {len(rt)} nodes\n")
+              f.write(f"# router {now:%Y-%m-%d %H:%M} (UTC+8)" +chr(10)+ "# {len(rt)} nodes" +chr(10)+ "")
               yaml.safe_dump(rcfg, f, allow_unicode=True, sort_keys=False)
           print("router nodes:", len(rt))
           PY
