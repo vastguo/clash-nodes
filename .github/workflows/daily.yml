@@ -46,6 +46,7 @@ jobs:
         run: |
           python - <<'PY'
           import yaml, datetime as dt, os, json
+          NL = chr(10)
           d = yaml.safe_load(open("clash/latest.yaml", encoding="utf-8"))
           ps = d.get("proxies") or []
           def pri(p):
@@ -113,7 +114,7 @@ jobs:
           now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
           os.makedirs("clash", exist_ok=True)
           with open("clash/lite.yaml", "w", encoding="utf-8") as f:
-              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8)" +chr(10)+ "# {len(sel)} nodes" +chr(10)+ "")
+              f.write(f"# lite {now:%Y-%m-%d %H:%M} (UTC+8){NL}# {len(sel)} nodes{NL}")
               yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
           print("lite nodes:", len(sel))
 
@@ -170,7 +171,7 @@ jobs:
                        + ["RULE-SET,cn,DIRECT", "MATCH,节点选择"],
           }
           with open("clash/router.yaml", "w", encoding="utf-8") as f:
-              f.write(f"# router {now:%Y-%m-%d %H:%M} (UTC+8)" +chr(10)+ "# {len(rt)} nodes" +chr(10)+ "")
+              f.write(f"# router {now:%Y-%m-%d %H:%M} (UTC+8){NL}# {len(rt)} nodes{NL}")
               yaml.safe_dump(rcfg, f, allow_unicode=True, sort_keys=False)
           print("router nodes:", len(rt))
           PY
